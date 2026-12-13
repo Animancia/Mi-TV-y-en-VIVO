@@ -1,0 +1,203 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" url-tvg="https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
+#EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Colombia",Caracol TV
+http://209.14.98.47:8000/play/CanalCaracol/index.m3u8?hls
+#EXTINF:-1 tvg-id="CanalRCN.co" tvg-name="Canal RCN" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Colombia",Canal RCN
+http://190.61.42.218:9000/play/a0a2/index.m3u8
+#EXTINF:-1 tvg-id="Canal1.co" tvg-name="Canal 1" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Colombia",Canal 1
+http://190.61.42.218:9000/play/a04u/index.m3u8
+#EXTINF:-1 tvg-id="CitytvBogota.co" tvg-name="CityTV" tvg-logo="https://i.imgur.com/h7K9EW9.png" group-title="Colombia",CityTV
+http://190.61.42.218:9000/play/a074/index.m3u8
+#EXTINF:-1 tvg-id="SenalColombia.co" tvg-name="Señal Colombia" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="Colombia",Señal Colombia
+http://190.61.42.218:9000/play/a04s/index.m3u8
+#EXTINF:-1 tvg-id="CanalCapital.co" tvg-name="Canal Capital" tvg-logo="https://i.imgur.com/zAYtbYi.png" group-title="Colombia",Canal Capital
+http://190.61.42.218:9000/play/a075/index.m3u8
+#EXTINF:-1 tvg-id="CanalInstitucional.co" tvg-name="Canal Institucional" tvg-logo="https://i.imgur.com/hqfQVrU.png" group-title="Colombia",Canal Institucional
+http://190.61.42.218:9000/play/a04t/index.m3u8
+#EXTINF:-1 tvg-id="CanalTRO.co" tvg-name="Canal TRO" tvg-logo="https://i.imgur.com/ZS5WTCd.png" group-title="Colombia",Canal TRO
+http://190.61.42.218:9000/play/a072/index.m3u8
+#EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Colombia",Teleantioquia
+http://190.61.42.218:9000/play/a06g/index.m3u8
+#EXTINF:-1 tvg-id="Telecafe.co" tvg-name="Telecafé" tvg-logo="https://i.imgur.com/28XmS1J.png" group-title="Colombia",Telecafé
+http://190.61.42.218:9000/play/a01z/index.m3u8
+#EXTINF:-1 tvg-id="Telecaribe.co" tvg-name="Telecaribe" tvg-logo="https://i.imgur.com/E35cXHt.png" group-title="Colombia",Telecaribe
+http://190.61.42.218:9000/play/a01y/index.m3u8
+#EXTINF:-1 tvg-id="Telepacifico.co" tvg-name="Telepacífico" tvg-logo="https://i.imgur.com/39hy97J.png" group-title="Colombia",Telepacífico
+http://190.61.42.218:9000/play/a01t/index.m3u8
+#EXTINF:-1 tvg-id="Telemedellin.co" tvg-name="Telemedellín" tvg-logo="https://i.imgur.com/6NGOIhH.png" group-title="Colombia",Telemedellín
+http://190.61.42.218:9000/play/a07k/index.m3u8
+#EXTINF:-1 tvg-id="Trece.co" tvg-name="Canal Trece" tvg-logo="https://i.imgur.com/jsuXXIg.png" group-title="Colombia",Canal Trece
+http://209.14.98.47:8000/play/a0ve/index.m3u8?hls
+#EXTINF:-1 tvg-id="ElTiempoTV.co" tvg-name="Canal El Tiempo" tvg-logo="https://i.imgur.com/qKC1NJI.png" group-title="Colombia",Canal El Tiempo
+http://190.61.46.92:8009/play/a0fo/index.m3u8
+#EXTINF:-1 tvg-id="NTN24.co" tvg-name="NTN24" tvg-logo="https://i.imgur.com/UoKmSAP.png" group-title="Colombia",NTN24
+http://190.61.42.218:9000/play/a0aq/index.m3u8
+#EXTINF:-1 tvg-id="RCNNovelas.co" tvg-name="RCN Novelas" tvg-logo="https://i.imgur.com/9wxdWNQ.png" group-title="Colombia",RCN Novelas
+http://190.61.42.218:9000/play/a07c/index.m3u8
+#EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co" tvg-name="La Kalle" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Colombia",La Kalle
+http://190.61.42.218:9000/play/a04j/index.m3u8
+#EXTINF:-1 tvg-id="CanalCongreso.co" tvg-name="Canal del Congreso" tvg-logo="https://i.imgur.com/erJDwtY.jpeg" group-title="Colombia",Canal del Congreso
+http://190.61.42.218:9000/play/a07j/index.m3u8
+#EXTINF:-1 tvg-id="DSports.us" tvg-name="DSports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/dsports-lam.png" group-title="Deportes",DSports
+http://201.240.104.137:8000/play/a0c8/index.m3u8
+#EXTINF:-1 tvg-id="DSportsPlus.us" tvg-name="DSports Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/dsports-plus-lam.png" group-title="Deportes",DSports Plus
+http://201.240.104.137:8000/play/dtvmas/index.m3u8
+#EXTINF:-1 tvg-id="ESPNLatinAmerica.us" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN
+http://190.61.42.218:9000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="I291.10180.schedulesdirect.org" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2
+http://190.61.42.218:9000/play/a05n/index.m3u8
+#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Deportes",ESPN 3
+http://190.61.42.218:9000/play/a061/index.m3u8
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="Deportes",ESPN 4
+http://190.61.42.218:9000/play/a07f/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="Deportes",ESPN 5
+http://190.61.42.218:9000/play/a082/index.m3u8
+#EXTINF:-1 tvg-id="I299.79923.schedulesdirect.org" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-6-lam.png" group-title="Deportes",ESPN 6
+http://190.61.42.218:9000/play/a062/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 7" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="Deportes",ESPN 7
+http://190.61.42.218:9000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-id="WinPlusFutbol.co" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="Deportes",Win Sports+
+http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports.ar" tvg-name="TNT Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-sports-lam.png" group-title="Deportes",TNT Sports
+http://209.14.98.47:8000/play/a0x5/index.m3u8?hls
+#EXTINF:-1 tvg-id="I382.14899.schedulesdirect.org" tvg-name="Golf Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/golf-channel-ar.png" group-title="Deportes",Golf Channel
+http://209.14.98.47:8000/play/a0u4/index.m3u8?hls
+#EXTINF:-1 tvg-id="DSports2.us" tvg-name="DSports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png" group-title="Deportes",DSports 2
+http://201.240.104.137:8000/play/dtv2/index.m3u8
+#EXTINF:-1 tvg-id="I338.61704.schedulesdirect.org" tvg-name="Fox Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fox-sports-hd-lam.png" group-title="Deportes",Fox Sports
+http://138.59.227.20:8000/play/a085/index.m3u8
+#EXTINF:-1 tvg-id="DeporTV.ar" tvg-name="DeporTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/deportv-ar.png" group-title="Deportes",DeporTV
+http://158.172.155.130:8000/play/a09y/index.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us" tvg-name="beIN Sports Xtra en Español" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="Deportes",beIN Sports Xtra en Español
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="I181.72291.schedulesdirect.org" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="Deportes",Claro Sports
+https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDeportes.us" tvg-name="Pluto TV Deportes" tvg-logo="https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG_1766080575034.png" group-title="Deportes",Pluto TV Deportes
+https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8
+#EXTINF:-1 tvg-id="ClaroSports.mx" tvg-name="Claro Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-1-lam.png" group-title="Deportes",Claro Sports 1 HD
+http://181.119.215.61:8000/play/a07o/index.m3u8
+#EXTINF:-1 tvg-id="I1028.118937.schedulesdirect.org" tvg-name="Claro Sports 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-2-lam.png" group-title="Deportes",Claro Sports 2 HD
+http://181.119.215.61:8000/play/a07p/index.m3u8
+#EXTINF:-1 tvg-id="I717.38683.schedulesdirect.org" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="Deportes",TUDN
+http://181.78.106.127:5000/play/ca025/index.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFutbol.us" tvg-name="Pluto TV Fútbol" tvg-logo="https://images.pluto.tv/channels/63c6e37e636b7e0007ccb635/colorLogoPNG_1777492822828.png" group-title="Deportes",Pluto TV Fútbol
+https://jmp2.uk/plu-63c6e37e636b7e0007ccb635.m3u8
+#EXTINF:-1 tvg-id="WinSports.co" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Deportes",Win Sports
+http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="I95.142411.schedulesdirect.org" tvg-name="Azteca Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Aztecadeporteslogo.png" group-title="Deportes",Azteca Deportes
+http://181.78.21.171:8000/play/a00f/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Claro Sports 3 HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6b/ClaroSports1.png/revision/latest?cb=20180803141651" group-title="Deportes",Claro Sports 3 HD
+http://181.119.215.61:8000/play/a07i/index.m3u8
+#EXTINF:-1 tvg-id="ElCanaldelFutbol.ec" tvg-name="El Canal del Fútbol (ECDF)" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="Deportes",El Canal del Fútbol (ECDF)
+http://45.224.150.120:8000/play/a0vo/index.m3u8
+#EXTINF:-1 tvg-id="ESPNLatinAmerica.us" tvg-name="ESPN Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/ESPN_logo.png" group-title="Deportes",ESPN Colombia
+http://152.231.29.114:8000/play/a0qi/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN México" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/ESPN_logo.png" group-title="Deportes",ESPN México
+http://38.224.22.255:8000/play/a078/index.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Deportes",FIFA+
+https://jmp2.uk/plu-66997d18a1b69e00082ee85f.m3u8
+#EXTINF:-1 tvg-id="I343.112239.schedulesdirect.org" tvg-name="Fox Sports 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fox-sports-3-hd-lam.png" group-title="Deportes",FOX SPORTS 3 HD
+http://181.119.215.61:8000/play/a0kj/index.m3u8
+#EXTINF:-1 tvg-id="ITVDeportes.mx" tvg-name="ITV Deportes" tvg-logo="https://iili.io/J1kV1Bn.png" group-title="Deportes",ITV Deportes
+http://181.78.21.171:8000/play/a09f/index.m3u8
+#EXTINF:-1 tvg-id="DeportesporMovistarPlusPlus.es" tvg-name="Movistar Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Movistar_Deportes.svg/500px-Movistar_Deportes.svg.png" group-title="Deportes",Movistar Deportes
+http://45.224.150.120:8000/play/a0wm/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MOVISTAR LA LIGA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/LaLigaTV_por_Movistar_Plus%2B_2023_Logo.svg/500px-LaLigaTV_por_Movistar_Plus%2B_2023_Logo.svg.png" group-title="Deportes",MOVISTAR LA LIGA
+http://181.78.106.127:5000/play/ca027/index.m3u8
+#EXTINF:-1 tvg-id="NFLChannel.us" tvg-name="NFL Channel" tvg-logo="https://i.imgur.com/mPGtwAP.png" group-title="Deportes",NFL Channel
+https://jmp2.uk/plu-6a68cb5a116cd6d17dba0b95.m3u8
+#EXTINF:-1 tvg-id="PFLMMA.us" tvg-name="PFL MMA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png" group-title="Deportes",PFL MMA
+https://jmp2.uk/plu-64f6163a30ab3300083d870e.m3u8
+#EXTINF:-1 tvg-id="PlutoTVESports.us" tvg-name="Pluto TV E-Sports" tvg-logo="https://images.pluto.tv/channels/5ff3934600d4c7000733ff49/colorLogoPNG.png" group-title="Deportes",Pluto TV E-Sports
+https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8
+#EXTINF:-1 tvg-id="I548.72625.schedulesdirect.org" tvg-name="PX Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/px-sports-ar.png" group-title="Deportes",PX Sports
+http://187.245.231.227:8000/play/a0si/index.m3u8
+#EXTINF:-1 tvg-id="SkySportBundesliga.de" tvg-name="SKY BUNDESLIGA" tvg-logo="https://i.imgur.com/UXtjFtd.png" group-title="Deportes",SKY BUNDESLIGA
+http://181.78.106.127:5000/play/ca028/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky Sports La Liga" tvg-logo="" group-title="Deportes",Sky Sports La Liga
+http://181.119.215.61:8000/play/a07q/index.m3u8
+#EXTINF:-1 tvg-id="TigoSports.bo" tvg-name="Tigo Sports HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Deportes",Tigo Sports HD
+http://181.119.215.61:8000/play/a02v/index.m3u8
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-name="TNT Sports Premium" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-sports-premium-lam.png" group-title="Deportes",TNT Sports Premium
+http://38.224.22.255:8000/play/a0b8/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TUDN USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tudn-us.png" group-title="Deportes",TUDN USA
+http://181.78.106.127:5000/play/ca036/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TyC Sports Internacional" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b5/Tycsports2026.svg/revision/latest?cb=20260602013902" group-title="Deportes",TyC Sports Internacional
+http://45.186.254.75:8000/play/a08n/index.m3u8
+#EXTINF:-1 tvg-id="I506.84532.schedulesdirect.org" tvg-name="NBA TV International (Spanish)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="Deportes",NBA TV
+http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-id="I506.84532.schedulesdirect.org" tvg-name="NBA TV International (Spanish)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="Deportes",NBA TV (alterno)
+http://rezofoot.tv/NBATV/index.m3u8
+#EXTINF:-1 tvg-id="TheNBAChannel.us" tvg-name="The NBA Channel" tvg-logo="" group-title="Deportes",The NBA Channel
+https://jmp2.uk/plu-6792c30abc03978b9b8bb832.m3u8
+#EXTINF:-1 tvg-id="I427.15969.schedulesdirect.org" tvg-name="HTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/htv-ar.png" group-title="Música",HTV
+http://190.61.42.218:9000/play/a0ax/index.m3u8
+#EXTINF:-1 tvg-id="I478.12712.schedulesdirect.org" tvg-name="MTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/mtv-ar.png" group-title="Música",MTV
+https://streaming.onnethn.com/MTV/playlist.m3u8
+#EXTINF:-1 tvg-id="MTVFlowLatino.us" tvg-name="MTV Flow Latino" tvg-logo="https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png" group-title="Música",MTV Flow Latino
+https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
+#EXTINF:-1 tvg-id="VevoLatino.us" tvg-name="Vevo Latino" tvg-logo="https://i.imgur.com/D7SwmuB.png" group-title="Música",Vevo Latino
+https://d1vgg34wqvwdqj.cloudfront.net/Vevo_Latino.m3u8
+#EXTINF:-1 tvg-id="I687.15211.schedulesdirect.org" tvg-name="Telehit" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/telehit-lam.png" group-title="Música",Telehit
+http://186.148.196.100:8000/play/a01s
+#EXTINF:-1 tvg-id="I688.15210.schedulesdirect.org" tvg-name="Telehit Musica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/telehit-musica-mx.png" group-title="Música",Telehit Música
+http://190.61.55.34:2401/play/a06t/index.m3u8
+#EXTINF:-1 tvg-id="I108.18101.schedulesdirect.org" tvg-name="Bandamax" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/bandamax-lam.png" group-title="Música",Bandamax
+http://181.78.106.127:5000/play/ca064/index.m3u8
+#EXTINF:-1 tvg-id="ClaroMusicaTV.co" tvg-name="Claro Música TV" tvg-logo="https://i.imgur.com/vrSFUwv.png" group-title="Música",Claro Música TV
+http://45.171.64.30:6060/play/a010
+#EXTINF:-1 tvg-id="Radionica.co" tvg-name="Radionica" tvg-logo="https://i.imgur.com/fMThEZ2.png" group-title="Música",Radionica
+https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8
+#EXTINF:-1 tvg-id="RadiolaTV.co" tvg-name="Radiola TV" tvg-logo="https://i.imgur.com/3AXjotA.jpg" group-title="Música",Radiola TV
+http://158.172.217.18:8000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-id="RanchenatoTV.co" tvg-name="Ranchenato TV" tvg-logo="https://i.imgur.com/TCv5NqN.png" group-title="Música",Ranchenato TV
+http://181.78.12.119:16123/play/ch15/index.m3u8
+#EXTINF:-1 tvg-id="RumbaTV.co" tvg-name="Rumba TV" tvg-logo="https://i.imgur.com/WtVpWwI.png" group-title="Música",Rumba TV
+http://38.134.250.110:8000/play/a01p/index.m3u8
+#EXTINF:-1 tvg-id="SalsaGordaTelevision.co" tvg-name="Salsa Gorda TV" tvg-logo="https://i.imgur.com/3IhYd7G.jpg" group-title="Música",Salsa Gorda TV
+https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8
+#EXTINF:-1 tvg-id="ParrandaVallenata.co" tvg-name="Parranda Vallenata" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg" group-title="Música",Parranda Vallenata
+https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
+#EXTINF:-1 tvg-id="SupermusicaTV.co" tvg-name="Supermúsica TV" tvg-logo="https://i.imgur.com/MiVs42N.jpeg" group-title="Música",Supermúsica TV
+https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
+#EXTINF:-1 tvg-id="MemoriasTVClassic.co" tvg-name="Memorias TV Classic" tvg-logo="https://i.imgur.com/tLTQLnv.png" group-title="Música",Memorias TV Classic
+http://190.60.41.52:25000/play/a050/index.m3u8
+#EXTINF:-1 tvg-id="MemoriasdelCorazon.co" tvg-name="Memorias del Corazón" tvg-logo="https://i.imgur.com/sVLDzzM.png" group-title="Música",Memorias del Corazón
+http://190.60.41.52:25000/play/a051/index.m3u8
+#EXTINF:-1 tvg-id="MemoriasTVTropical.co" tvg-name="Memorias TV Tropical" tvg-logo="https://i.imgur.com/Y9GFDcV.png" group-title="Música",Memorias TV Tropical
+http://190.60.41.52:25000/play/a055/index.m3u8
+#EXTINF:-1 tvg-id="MiMusicaReggaeton.us" tvg-name="Mi Música Reggaeton" tvg-logo="https://i.imgur.com/MMb9u4u.png" group-title="Música",Mi Música Reggaeton
+http://181.78.12.119:16123/play/ch53/index.m3u8
+#EXTINF:-1 tvg-id="MiMusicaSalsa.us" tvg-name="Mi Música Salsa" tvg-logo="https://i.imgur.com/sT91t83.png" group-title="Música",Mi Música Salsa
+http://38.134.250.110:8000/play/a02m/index.m3u8
+#EXTINF:-1 tvg-id="MiMusicaRomantica.us" tvg-name="Mi Música Romántica" tvg-logo="https://i.imgur.com/eIaRv0U.png" group-title="Música",Mi Música Romántica
+http://168.228.44.241:9999/play/a054/index.m3u8
+#EXTINF:-1 tvg-id="MiMusicaPopular.us" tvg-name="Mi Música Popular" tvg-logo="https://i.imgur.com/auW6Ve1.png" group-title="Música",Mi Música Popular
+http://45.226.205.96:48000/play/a0f8/index.m3u8
+#EXTINF:-1 tvg-id="ConcertChannel.us" tvg-name="Concert Channel" tvg-logo="https://i.imgur.com/u2irADf.png" group-title="Música",Concert Channel
+http://181.119.215.61:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="MTVBiggestPop.us" tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" group-title="Música",MTV Biggest Pop
+https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8
+#EXTINF:-1 tvg-id="MTVClassic.us" tvg-name="MTV Classic" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-classic-us.png" group-title="Música",MTV Classic
+https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8
+#EXTINF:-1 tvg-id="MTVRocks.us" tvg-name="MTV Rocks" tvg-logo="https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png" group-title="Música",MTV Rocks
+https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Telehit Latino" tvg-logo="https://i.imgur.com/NVxHxJn.png" group-title="Música",Telehit Latino
+http://181.78.21.171:8000/play/a005/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Quiero Música TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/64/QuieroTV.png/revision/latest?cb=20250224230310" group-title="Música",Quiero Música TV
+http://138.59.227.20:8000/play/a06s/index.m3u8
+#EXTINF:-1 tvg-id="TopLatinoTV.pe" tvg-name="Top Latino TV" tvg-logo="https://i.imgur.com/VRl8nPZ.png" group-title="Música",Top Latino TV
+http://38.87.224.20:2220/play/a02b/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Al Ritmo del Jaripeo" tvg-logo="" group-title="Música",Al Ritmo del Jaripeo
+https://jmp2.uk/plu-68ba0910e1d03fec7d5c084f.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Free Banda" tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="Música",Free Banda
+http://181.78.21.171:8000/play/a07j/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Free Clásico" tvg-logo="" group-title="Música",Free Clásico
+http://181.78.21.171:8000/play/a07k/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Memorias Clásica" tvg-logo="https://i.imgur.com/tLTQLnv.png" group-title="Música",Memorias Clásica
+http://190.60.39.221:8000/play/a020/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Memorias Pop" tvg-logo="https://i.imgur.com/tLTQLnv.png" group-title="Música",Memorias Pop
+http://190.60.39.221:8000/play/a023/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Memorias Salsa" tvg-logo="https://i.imgur.com/tLTQLnv.png" group-title="Música",Memorias Salsa
+http://190.60.39.221:8000/play/a024/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Pop Mexicano 80's" tvg-logo="" group-title="Música",Stingray Pop Mexicano 80's
+https://jmp2.uk/plu-6a73b9032cf3064bdf7d3b4e.m3u8
