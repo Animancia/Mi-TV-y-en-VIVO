@@ -1,22 +1,12 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" url-tvg="https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="I95.142411.schedulesdirect.org" tvg-name="Azteca Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Aztecadeporteslogo.png" group-title="LIVE NOW",⚽ Azteca Deportes · Fútbol Brasileirao (hasta 04:00)
-http://181.78.21.171:8000/play/a00f/index.m3u8
-#EXTINF:-1 tvg-id="ESPNLatinAmerica.us" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="LIVE NOW",⚽ ESPN · UEFA ⚽🏆 [UCL] Champions League Weekly (hasta 04:20)
-http://190.61.42.218:9000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="I291.10180.schedulesdirect.org" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",⚽ ESPN 2 · UEFA Champions League Weekly (hasta 04:20)
-http://190.61.42.218:9000/play/a05n/index.m3u8
-#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",⚽ ESPN 3 · Fútbol Americano Universitario (hasta 05:00)
+#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",⚽ ESPN 3 · Fútbol EFL Championship (hasta 07:00)
 http://190.61.42.218:9000/play/a061/index.m3u8
-#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",⚽ ESPN 4 · Fútbol Americano Universitario (hasta 05:00)
-http://190.61.42.218:9000/play/a07f/index.m3u8
-#EXTINF:-1 tvg-id="I299.79923.schedulesdirect.org" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-6-lam.png" group-title="LIVE NOW",🏀 ESPN 6 · Baloncesto NBA (hasta 04:30)
-http://190.61.42.218:9000/play/a062/index.m3u8
-#EXTINF:-1 tvg-id="I343.112239.schedulesdirect.org" tvg-name="FOX SPORTS 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fox-sports-3-hd-lam.png" group-title="LIVE NOW",🏀 FOX SPORTS 3 HD · Baloncesto NBA (hasta 04:30)
-http://181.119.215.61:8000/play/a0kj/index.m3u8
-#EXTINF:-1 tvg-id="I506.84532.schedulesdirect.org" tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="LIVE NOW",🏀 NBA TV · Full Court (hasta 04:00)
-http://23.237.104.106:8080/USA_NBA/index.m3u8
-#EXTINF:-1 tvg-id="I506.84532.schedulesdirect.org" tvg-name="NBA TV (alterno)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="LIVE NOW",🏀 NBA TV (alterno) · Full Court (hasta 04:00)
-http://rezofoot.tv/NBATV/index.m3u8
+#EXTINF:-1 tvg-id="I717.38683.schedulesdirect.org" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="LIVE NOW",⚽ TUDN · Fútbol Mexicano Primera División (hasta 06:00)
+http://181.78.106.127:5000/play/ca025/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TUDN USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tudn-us.png" group-title="LIVE NOW",⚽ TUDN USA · Fútbol Mexicano Primera División (hasta 06:00)
+http://181.78.106.127:5000/play/ca036/index.m3u8
+#EXTINF:-1 tvg-id="I291.10180.schedulesdirect.org" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",🏀 ESPN 2 · NBA Basketball (hasta 06:00)
+http://190.61.42.218:9000/play/a05n/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Colombia",Caracol TV
 http://209.14.98.47:8000/play/CanalCaracol/index.m3u8?hls
 #EXTINF:-1 tvg-id="CanalRCN.co" tvg-name="Canal RCN" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Colombia",Canal RCN
