@@ -3,25 +3,27 @@
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx" tvg-name="Claro Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-1-lam.png" group-title="LIVE NOW",⚽ Claro Sports 1 HD · Live: Fútbol Griego Superliga (hasta 12:00)
 http://181.119.215.61:8000/play/a07o/index.m3u8
-#EXTINF:-1 tvg-id="ESPNLatinAmerica.us" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="LIVE NOW",⚽ ESPN · Fútbol ⚽ [Serie A] Serie A (hasta 11:00)
+#EXTINF:-1 tvg-id="ESPNLatinAmerica.us" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="LIVE NOW",⚽ ESPN · Fútbol ⚽ [EPL] Premier League (hasta 13:25)
 http://190.61.42.218:9000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="I291.10180.schedulesdirect.org" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",⚽ ESPN 2 · Live: Fútbol Premier League (hasta 10:55)
+#EXTINF:-1 tvg-id="I291.10180.schedulesdirect.org" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",⚽ ESPN 2 · Live: Fútbol Premier League (hasta 13:25)
 http://190.61.42.218:9000/play/a05n/index.m3u8
 #EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",⚽ ESPN 3 · Fútbol Eredivisie (hasta 12:45)
 http://190.61.42.218:9000/play/a061/index.m3u8
-#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",⚽ ESPN 4 · Sunday NFL Countdown (hasta 10:50)
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",⚽ ESPN 4 · Fútbol Turco Superliga (hasta 13:00)
 http://190.61.42.218:9000/play/a07f/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 · Fútbol Ligue 1 (hasta 11:00)
-http://190.61.42.218:9000/play/a082/index.m3u8
 #EXTINF:-1 tvg-id="I299.79923.schedulesdirect.org" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-6-lam.png" group-title="LIVE NOW",⚽ ESPN 6 · Fútbol EFL Championship (hasta 12:00)
 http://190.61.42.218:9000/play/a062/index.m3u8
 #EXTINF:-1 tvg-id="I343.112239.schedulesdirect.org" tvg-name="FOX SPORTS 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fox-sports-3-hd-lam.png" group-title="LIVE NOW",⚽ FOX SPORTS 3 HD · Fútbol EFL Championship (hasta 12:00)
 http://181.119.215.61:8000/play/a0kj/index.m3u8
 #EXTINF:-1 tvg-id="I548.72625.schedulesdirect.org" tvg-name="PX Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/px-sports-ar.png" group-title="LIVE NOW",⚽ PX Sports · Gibraltar Football League (hasta 12:30)
 http://187.245.231.227:8000/play/a0si/index.m3u8
-#EXTINF:-1 tvg-id="I506.84532.schedulesdirect.org" tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="LIVE NOW",🏀 NBA TV · Full Court (hasta 11:00)
+#EXTINF:-1 tvg-id="I717.38683.schedulesdirect.org" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="LIVE NOW",⚽ TUDN · Copa Mundial Sub-17 de la FIFA 2026 (hasta 13:30)
+http://181.78.106.127:5000/play/ca025/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TUDN USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tudn-us.png" group-title="LIVE NOW",⚽ TUDN USA · Copa Mundial Sub-17 de la FIFA 2026 (hasta 13:30)
+http://181.78.106.127:5000/play/ca036/index.m3u8
+#EXTINF:-1 tvg-id="I506.84532.schedulesdirect.org" tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="LIVE NOW",🏀 NBA TV · Full Court (hasta 12:00)
 http://23.237.104.106:8080/USA_NBA/index.m3u8
-#EXTINF:-1 tvg-id="I506.84532.schedulesdirect.org" tvg-name="NBA TV (alterno)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="LIVE NOW",🏀 NBA TV (alterno) · Full Court (hasta 11:00)
+#EXTINF:-1 tvg-id="I506.84532.schedulesdirect.org" tvg-name="NBA TV (alterno)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="LIVE NOW",🏀 NBA TV (alterno) · Full Court (hasta 12:00)
 http://rezofoot.tv/NBATV/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Colombia",Caracol TV
 http://209.14.98.47:8000/play/CanalCaracol/index.m3u8?hls
