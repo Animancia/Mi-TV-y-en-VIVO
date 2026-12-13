@@ -1,10 +1,13 @@
 name: LIVE NOW
 on:
   schedule:
-    - cron: "*/30 * * * *"   # cada 30 minutos
+    - cron: "*/10 * * * *"   # cada 10 minutos (GitHub puede retrasarlo unos minutos)
   workflow_dispatch: {}
 permissions:
   contents: write
+concurrency:
+  group: live-now
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -13,11 +16,45 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Generar lista con LIVE NOW
+
+      # La guía de Colombia (mi.tv) pesa y tarda: solo se regenera cada 6 horas.
+      - name: ¿Toca regenerar la guía?
+        id: guia
+        run: |
+          ahora=$(date +%s)
+          ult=$(cat guia_hora.txt 2>/dev/null || echo 0)
+          if [ ! -f guia_colombia.xml ] || [ $((ahora - ult)) -gt 21600 ]; then
+            echo "hacer=si" >> "$GITHUB_OUTPUT"
+            echo "$ahora" > guia_hora.txt
+          else
+            echo "hacer=no" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.guia.outputs.hacer == 'si'
+        with:
+          node-version: "22"
+
+      - name: Generar guia_colombia.xml (mi.tv, 7 días)
+        if: steps.guia.outputs.hacer == 'si'
+        continue-on-error: true
+        run: |
+          git clone --depth 1 https://github.com/iptv-org/epg.git epg-tool
+          cd epg-tool
+          npm install --no-audit --no-fund
+          npm run grab --- --channels=../canales_mitv.xml --output=../guia_colombia.xml --days=7 --maxConnections=3 --delay=300 --timeout=40000
+          cd ..
+          rm -rf epg-tool
+
+      # LIVE NOW + COMING SOON
+      - name: Generar lista
         run: python live_now.py lista_base.m3u lista.m3u
+
       - name: Publicar cambios
         run: |
           git config user.name "live-now-bot"
           git config user.email "live-now-bot@users.noreply.github.com"
-          git add lista.m3u
-          git diff --cached --quiet || (git commit -m "LIVE NOW" && git push)
+          git add lista.m3u guia_hora.txt
+          [ -f guia_colombia.xml ] && git add guia_colombia.xml || true
+          git diff --cached --quiet || (git commit -m "Actualizar lista" && git pull --rebase -q && git push)
+
