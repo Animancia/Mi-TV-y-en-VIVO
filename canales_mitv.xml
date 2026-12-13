@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="mi.tv" site_id="co#caracol-hd" lang="es" xmltv_id="CaracolTV.co">Caracol TV</channel>
+  <channel site="mi.tv" site_id="co#rcn" lang="es" xmltv_id="CanalRCN.co">Canal RCN</channel>
+  <channel site="mi.tv" site_id="co#canal-uno" lang="es" xmltv_id="Canal1.co">Canal 1</channel>
+  <channel site="mi.tv" site_id="co#citytv" lang="es" xmltv_id="CitytvBogota.co">CityTV</channel>
+  <channel site="mi.tv" site_id="co#senal-colombia" lang="es" xmltv_id="SenalColombia.co">Señal Colombia</channel>
+  <channel site="mi.tv" site_id="co#canal-capital" lang="es" xmltv_id="CanalCapital.co">Canal Capital</channel>
+  <channel site="mi.tv" site_id="co#senal-institucional-rtvc" lang="es" xmltv_id="CanalInstitucional.co">Canal Institucional</channel>
+  <channel site="mi.tv" site_id="co#tro" lang="es" xmltv_id="CanalTRO.co">Canal TRO</channel>
+  <channel site="mi.tv" site_id="co#teleantioquia-hd" lang="es" xmltv_id="Teleantioquia.co">Teleantioquia</channel>
+  <channel site="mi.tv" site_id="co#telecaribe" lang="es" xmltv_id="Telecaribe.co">Telecaribe</channel>
+  <channel site="mi.tv" site_id="co#telepacifico" lang="es" xmltv_id="Telepacifico.co">Telepacífico</channel>
+  <channel site="mi.tv" site_id="co#telemedellin-hd" lang="es" xmltv_id="Telemedellin.co">Telemedellín</channel>
+  <channel site="mi.tv" site_id="co#canal-tr3ce" lang="es" xmltv_id="Trece.co">Canal Trece</channel>
+  <channel site="mi.tv" site_id="co#rcn-novelas" lang="es" xmltv_id="RCNNovelas.co">RCN Novelas</channel>
+  <channel site="mi.tv" site_id="co#espn" lang="es" xmltv_id="ESPN.co">ESPN Colombia</channel>
+  <channel site="mi.tv" site_id="co#espn-2" lang="es" xmltv_id="ESPN2.co">ESPN 2</channel>
+  <channel site="mi.tv" site_id="co#espn-3" lang="es" xmltv_id="ESPN3.co">ESPN 3</channel>
+  <channel site="mi.tv" site_id="co#win-sports-hd" lang="es" xmltv_id="WinSports.co">Win Sports</channel>
+</channels>
