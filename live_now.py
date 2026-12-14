@@ -19,6 +19,13 @@ import sys
 import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
+import hashlib
+import textwrap
+
+try:
+    from PIL import Image, ImageDraw, ImageFont
+except Exception:  # sin Pillow no hay posters; las entradas usan el logo del canal
+    Image = None
 
 ENTRADA = sys.argv[1] if len(sys.argv) > 1 else "lista_base.m3u"
 SALIDA = sys.argv[2] if len(sys.argv) > 2 else "lista.m3u"
@@ -145,7 +152,7 @@ for c in canales:
         if c["tvgid"] and c["tvgid"] in ids:
             c["guia"] = gi
             break
-    if c["guia"] is None and c["nombre"] not in SIN_AUTO and c["grupo"] in ("Deportes", "Música", "Colombia"):
+    if c["guia"] is None and c["nombre"] not in SIN_AUTO and c["grupo"] not in (GRUPO_AHORA, GRUPO_PROX):
         for clave in (norm(c["nombre"]), norm(c["tvgname"])):
             hit = por_nombre.get(clave)
             if hit:
@@ -209,14 +216,105 @@ for gi, (url, buf, ids) in enumerate(guias):
             el.clear()
 
 
-def entrada(c, grupo, texto):
-    attrs = f'tvg-id="{c["tvgid"]}" tvg-name="{c["nombre"]}" tvg-logo="{c["logo"]}" group-title="{grupo}"'
+
+# --- posters 16:9 para cada evento ----------------------------------------------------------
+REPO = os.environ.get("GITHUB_REPOSITORY", "Animancia/Mi-TV-y-en-VIVO")
+RAMA = os.environ.get("GITHUB_REF_NAME", "main")
+CARPETA_POSTERS = "posters"
+POSTERS_USADOS, _LOGOS = set(), {}
+FUENTES = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf",
+           "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"]
+COLORES = {"⚽": ((10, 92, 58), (4, 18, 14), "FÚTBOL"), "🏀": ((196, 82, 12), (30, 12, 6), "NBA")}
+
+
+def _fuente(tam):
+    for f in FUENTES:
+        if os.path.exists(f):
+            return ImageFont.truetype(f, tam)
+    return ImageFont.load_default()
+
+
+def _logo(url):
+    if url in _LOGOS:
+        return _LOGOS[url]
+    img = None
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        img = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=8).read())).convert("RGBA")
+    except Exception:  # noqa: BLE001
+        pass
+    _LOGOS[url] = img
+    return img
+
+
+def poster(emoji, titulo, canal, etiqueta, en_vivo, logo_url, clave):
+    """Crea posters/<hash>.jpg (800x450) y devuelve su URL pública; '' si no se pudo."""
+    if Image is None:
+        return ""
+    try:
+        nombre = hashlib.sha1(clave.encode("utf-8")).hexdigest()[:14] + ".jpg"
+        ruta = os.path.join(CARPETA_POSTERS, nombre)
+        POSTERS_USADOS.add(nombre)
+        url = f"https://raw.githubusercontent.com/{REPO}/{RAMA}/{CARPETA_POSTERS}/{nombre}"
+        if os.path.exists(ruta):
+            return url
+        os.makedirs(CARPETA_POSTERS, exist_ok=True)
+        W, H = 800, 450
+        arriba, abajo, deporte_txt = COLORES.get(emoji, COLORES["⚽"])
+        img = Image.new("RGB", (W, H))
+        px = ImageDraw.Draw(img)
+        for y in range(H):                                   # degradado vertical
+            k = y / (H - 1)
+            px.line([(0, y), (W, y)], fill=tuple(int(arriba[i] * (1 - k) + abajo[i] * k) for i in range(3)))
+        d = ImageDraw.Draw(img, "RGBA")
+        d.ellipse([W - 330, -120, W + 120, 330], fill=(255, 255, 255, 14))   # adorno suave
+        # etiqueta de arriba: EN VIVO (rojo) o fecha (azul)
+        f_tag = _fuente(30)
+        txt = ("● EN VIVO" if en_vivo else etiqueta).upper()
+        w = d.textlength(txt, font=f_tag)
+        d.rounded_rectangle([36, 34, 36 + w + 40, 34 + 56], radius=14, fill=(214, 40, 40, 255) if en_vivo else (28, 100, 200, 255))
+        d.text((56, 42), txt, font=f_tag, fill="white")
+        f_dep = _fuente(26)
+        d.text((W - 36 - d.textlength(deporte_txt, font=f_dep), 46), deporte_txt, font=f_dep, fill=(255, 255, 255, 190))
+        # título (hasta 3 líneas, se achica si no cabe)
+        for tam in (58, 50, 44, 38):
+            f_t = _fuente(tam)
+            lineas_t = []
+            for parrafo in textwrap.wrap(titulo, width=max(8, int(720 / (tam * 0.58)))):
+                lineas_t.append(parrafo)
+            if len(lineas_t) <= 3:
+                break
+        lineas_t = lineas_t[:3]
+        if len(textwrap.wrap(titulo, width=max(8, int(720 / (tam * 0.58))))) > 3:
+            lineas_t[-1] = lineas_t[-1][:-1].rstrip() + "…"
+        alto = len(lineas_t) * int(tam * 1.25)
+        y0 = 120 + (230 - alto) // 2
+        for n, ln in enumerate(lineas_t):
+            d.text((40, y0 + n * int(tam * 1.25)), ln, font=f_t, fill="white")
+        # barra inferior: canal + logo
+        d.rectangle([0, H - 96, W, H], fill=(0, 0, 0, 150))
+        d.text((40, H - 70), canal, font=_fuente(34), fill="white")
+        lg = _logo(logo_url) if logo_url else None
+        if lg is not None:
+            lg.thumbnail((92, 70))
+            caja = Image.new("RGBA", (lg.width + 20, 74), (255, 255, 255, 235))
+            caja.paste(lg, (10, (74 - lg.height) // 2), lg)
+            img.paste(caja, (W - 40 - caja.width, H - 85), caja)
+        img.save(ruta, "JPEG", quality=84, optimize=True)
+        return url
+    except Exception as e:  # noqa: BLE001
+        print("! poster:", e)
+        return ""
+
+def entrada(c, grupo, texto, logo=None):
+    attrs = f'tvg-id="{c["tvgid"]}" tvg-name="{c["nombre"]}" tvg-logo="{logo or c["logo"]}" group-title="{grupo}"'
     return [f"#EXTINF:-1 {attrs},{texto}", c["url"]]
 
 
 ahora_l = []
 for emoji, c, titulo, hasta in sorted(en_vivo.values(), key=lambda x: (x[0], x[1]["nombre"])):
-    ahora_l += entrada(c, GRUPO_AHORA, f'{emoji} {c["nombre"]} · {titulo} (hasta {hasta:%H:%M})')
+    p = poster(emoji, titulo, c["nombre"], "", True, c["logo"], f"vivo|{c['url']}|{titulo}|{hasta:%Y%m%d%H%M}")
+    ahora_l += entrada(c, GRUPO_AHORA, f'{emoji} {c["nombre"]} · {titulo} (hasta {hasta:%H:%M})', p)
 
 prox_l, eventos, por_dia = [], [], {}
 for e in sorted(proximos.values(), key=lambda e: e["inicio"]):
@@ -230,7 +328,8 @@ for e in eventos:
     loc = e["inicio"].astimezone(ZONA)
     n = len(e["canales"]) - 1
     otros = "" if n == 0 else (" (+1 canal)" if n == 1 else f" (+{n} canales)")
-    prox_l += entrada(c, GRUPO_PROX, f'{e["emoji"]} {DIAS[loc.weekday()]} {loc:%d/%m %H:%M} · {c["nombre"]}{otros} · {e["titulo"]}')
+    p = poster(e["emoji"], e["titulo"], c["nombre"], f"{DIAS[loc.weekday()]} {loc:%d/%m} · {loc:%H:%M}", False, c["logo"], f"prox|{c['url']}|{e['titulo']}|{e['inicio']:%Y%m%d%H%M}")
+    prox_l += entrada(c, GRUPO_PROX, f'{e["emoji"]} {DIAS[loc.weekday()]} {loc:%d/%m %H:%M} · {c["nombre"]}{otros} · {e["titulo"]}', p)
 
 # --- escribir la lista final (con los tvg-id corregidos) --------------------------------
 resto, i, k = [], 1, 0
@@ -247,4 +346,8 @@ while i < len(lineas):
     resto.append(ln)
     i += 1
 open(SALIDA, "w", encoding="utf-8").write("\n".join([cabecera] + ahora_l + prox_l + resto) + "\n")
+if Image is not None and os.path.isdir(CARPETA_POSTERS):
+    for f in os.listdir(CARPETA_POSTERS):
+        if f.endswith(".jpg") and f not in POSTERS_USADOS:
+            os.remove(os.path.join(CARPETA_POSTERS, f))
 print(f"LIVE NOW: {len(ahora_l)//2} en vivo | COMING SOON: {len(prox_l)//2} próximos ({AHORA:%Y-%m-%d %H:%M} UTC)")
