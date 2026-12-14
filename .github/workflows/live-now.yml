@@ -35,6 +35,10 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Guardar la guía anterior
+        if: steps.guia.outputs.hacer == 'si'
+        run: '[ -f guia_colombia.xml ] && cp guia_colombia.xml guia_prev.xml || true'
+
       - name: Generar guia_colombia.xml (mi.tv, 7 días)
         if: steps.guia.outputs.hacer == 'si'
         continue-on-error: true
@@ -46,7 +50,14 @@ jobs:
           cd ..
           rm -rf epg-tool
 
-      # LIVE NOW + COMING SOON
+      - name: Rellenar huecos de la noche con la guía anterior
+        if: steps.guia.outputs.hacer == 'si'
+        continue-on-error: true
+        run: |
+          [ -f guia_prev.xml ] && [ -f guia_colombia.xml ] && python merge_guia.py guia_prev.xml guia_colombia.xml || true
+          rm -f guia_prev.xml
+
+      # LIVE NOW + COMING SOON + guías por nombre
       - name: Generar lista
         run: python live_now.py lista_base.m3u lista.m3u
 
@@ -54,7 +65,6 @@ jobs:
         run: |
           git config user.name "live-now-bot"
           git config user.email "live-now-bot@users.noreply.github.com"
-          git add lista.m3u guia_hora.txt
+          git add lista.m3u guia_hora.txt reporte_guia.txt
           [ -f guia_colombia.xml ] && git add guia_colombia.xml || true
           git diff --cached --quiet || (git commit -m "Actualizar lista" && git pull --rebase -q && git push)
-
