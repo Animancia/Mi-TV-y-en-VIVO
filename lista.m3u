@@ -1,14 +1,12 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_colombia.xml,https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_colombia.xml,https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="DSports2.us" tvg-name="DSports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png" group-title="LIVE NOW",⚽ DSports 2 · Real Sociedad de Fútbol vs. Getafe CF (hasta 19:30)
-http://201.240.104.137:8000/play/dtv2/index.m3u8
+#EXTINF:-1 tvg-id="ESPN3.co" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",⚽ ESPN 3 · Fútbol Universitario Femenino (hasta 21:00)
+http://190.61.42.218:9000/play/a061/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 7" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="LIVE NOW",⚽ ESPN 7 · Fútbol Bundesliga (hasta 21:30)
+http://190.61.42.218:9000/play/a01j/index.m3u8
 #EXTINF:-1 tvg-id="WinSports.co" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="LIVE NOW",⚽ Win Sports · Fútbol Colombiano Primera División (hasta 20:30)
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="WinPlusFutbol.co" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Colombiano Primera División (hasta 20:30)
 http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="ESPN3.co" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Dom 13/12 19:00 · ESPN 3 · Fútbol Universitario Femenino
-http://190.61.42.218:9000/play/a061/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 7" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",⚽ Dom 13/12 19:30 · ESPN 7 · Fútbol Bundesliga
-http://190.61.42.218:9000/play/a01j/index.m3u8
 #EXTINF:-1 tvg-id="I95.142411.schedulesdirect.org" tvg-name="Azteca Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Aztecadeporteslogo.png" group-title="COMING SOON",⚽ Dom 13/12 20:00 · Azteca Deportes · Fútbol Brasileirao
 http://181.78.21.171:8000/play/a00f/index.m3u8
 #EXTINF:-1 tvg-id="I95.142411.schedulesdirect.org" tvg-name="Azteca Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Aztecadeporteslogo.png" group-title="COMING SOON",⚽ Dom 13/12 20:00 · Azteca Deportes · Brasileirão
