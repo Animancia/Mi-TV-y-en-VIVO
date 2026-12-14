@@ -57,7 +57,12 @@ jobs:
           [ -f guia_prev.xml ] && [ -f guia_colombia.xml ] && python merge_guia.py guia_prev.xml guia_colombia.xml || true
           rm -f guia_prev.xml
 
-      # LIVE NOW + COMING SOON + guías por nombre
+      - name: Instalar Pillow y fuentes (para los posters)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core
+          pip install --quiet pillow
+
+      # LIVE NOW + COMING SOON + guías por nombre + posters
       - name: Generar lista
         run: python live_now.py lista_base.m3u lista.m3u
 
@@ -66,5 +71,6 @@ jobs:
           git config user.name "live-now-bot"
           git config user.email "live-now-bot@users.noreply.github.com"
           git add lista.m3u guia_hora.txt reporte_guia.txt
+          [ -d posters ] && git add -A posters || true
           [ -f guia_colombia.xml ] && git add guia_colombia.xml || true
           git diff --cached --quiet || (git commit -m "Actualizar lista" && git pull --rebase -q && git push)
