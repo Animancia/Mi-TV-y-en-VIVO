@@ -1,0 +1,101 @@
+Reporte de guías (2026-12-14 03:38 UTC)
+
+OK       | Colombia | Caracol TV -> CaracolTV.co (guia_colombia.xml)
+OK       | Colombia | Canal RCN -> CanalRCN.co (guia_colombia.xml)
+OK       | Colombia | Canal 1 -> Canal1.co (guia_colombia.xml)
+OK       | Colombia | CityTV -> CitytvBogota.co (guia_colombia.xml)
+OK       | Colombia | Señal Colombia -> SenalColombia.co (guia_colombia.xml)
+OK       | Colombia | Canal Capital -> CanalCapital.co (guia_colombia.xml)
+OK       | Colombia | Canal Institucional -> CanalInstitucional.co (guia_colombia.xml)
+OK       | Colombia | Canal TRO -> CanalTRO.co (guia_colombia.xml)
+OK       | Colombia | Teleantioquia -> Teleantioquia.co (guia_colombia.xml)
+AUTO     | Colombia | Telecafé -> Telecafé.co (epg_ripper_CO1.xml.gz)
+OK       | Colombia | Telecaribe -> Telecaribe.co (guia_colombia.xml)
+OK       | Colombia | Telepacífico -> Telepacifico.co (guia_colombia.xml)
+OK       | Colombia | Telemedellín -> Telemedellin.co (guia_colombia.xml)
+OK       | Colombia | Canal Trece -> Trece.co (guia_colombia.xml)
+SIN GUIA | Colombia | Canal El Tiempo
+OK       | Colombia | NTN24 -> NTN24.co (epg_ripper_CO1.xml.gz)
+OK       | Colombia | RCN Novelas -> RCNNovelas.co (guia_colombia.xml)
+SIN GUIA | Colombia | La Kalle
+AUTO     | Deportes | DSports -> DSPORTS.(COL).(DTSC).co (epg_ripper_CO1.xml.gz)
+AUTO     | Deportes | DSports Plus -> DSPORTS.+(DTS+).co (epg_ripper_CO1.xml.gz)
+SIN GUIA | Deportes | ESPN
+SIN GUIA | Deportes | ESPN 2
+OK       | Deportes | ESPN 3 -> I295.79042.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | ESPN 4
+SIN GUIA | Deportes | ESPN 5
+OK       | Deportes | ESPN 6 -> I299.79923.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | ESPN 7
+AUTO     | Deportes | Win Sports+ -> Win.Sports+.co (epg_ripper_CO1.xml.gz)
+SIN GUIA | Deportes | TNT Sports
+OK       | Deportes | Golf Channel -> I382.14899.schedulesdirect.org (Latino_guide.xml.gz)
+AUTO     | Deportes | DSports 2 -> DSPORTS.2.(DTS2).co (epg_ripper_CO1.xml.gz)
+OK       | Deportes | Fox Sports -> I338.61704.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | beIN Sports Xtra en Español
+OK       | Deportes | Claro Sports -> I181.72291.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | Pluto TV Deportes
+AUTO     | Deportes | Claro Sports 1 HD -> Claro.Sports.1.mx (epg_ripper_MX1.xml.gz)
+OK       | Deportes | Claro Sports 2 HD -> I1028.118937.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | Deportes | TUDN -> I717.38683.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | Pluto TV Fútbol
+OK       | Deportes | Win Sports -> WinSports.co (guia_colombia.xml)
+OK       | Deportes | Azteca Deportes -> I95.142411.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | Claro Sports 3 HD
+SIN GUIA | Deportes | El Canal del Fútbol (ECDF)
+SIN GUIA | Deportes | ESPN Colombia
+SIN GUIA | Deportes | ESPN México
+SIN GUIA | Deportes | FIFA+
+OK       | Deportes | FOX SPORTS 3 HD -> I343.112239.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | ITV Deportes
+SIN GUIA | Deportes | Movistar Deportes
+SIN GUIA | Deportes | MOVISTAR LA LIGA
+SIN GUIA | Deportes | NFL Channel
+SIN GUIA | Deportes | PFL MMA
+SIN GUIA | Deportes | Pluto TV E-Sports
+OK       | Deportes | PX Sports -> I548.72625.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | SKY BUNDESLIGA
+SIN GUIA | Deportes | Sky Sports La Liga
+SIN GUIA | Deportes | Tigo Sports HD
+SIN GUIA | Deportes | TNT Sports Premium
+AUTO     | Deportes | TUDN USA -> I717.38683.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | TyC Sports Internacional
+AUTO     | Deportes | DSports (alterno) -> DSPORTS.(COL).(DTSC).co (epg_ripper_CO1.xml.gz)
+OK       | Deportes | NBA TV -> I506.84532.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | Deportes | NBA TV (alterno) -> I506.84532.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | Música | HTV -> I427.15969.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | Música | MTV -> I478.12712.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Música | MTV Flow Latino
+SIN GUIA | Música | Vevo Latino
+OK       | Música | Telehit -> I687.15211.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | Música | Telehit Música -> I688.15210.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | Música | Bandamax -> I108.18101.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Música | Claro Música TV
+SIN GUIA | Música | Radionica
+SIN GUIA | Música | Radiola TV
+SIN GUIA | Música | Ranchenato TV
+SIN GUIA | Música | Rumba TV
+SIN GUIA | Música | Salsa Gorda TV
+SIN GUIA | Música | Parranda Vallenata
+SIN GUIA | Música | Supermúsica TV
+SIN GUIA | Música | Memorias TV Classic
+SIN GUIA | Música | Memorias del Corazón
+SIN GUIA | Música | Memorias TV Tropical
+SIN GUIA | Música | Mi Música Reggaeton
+SIN GUIA | Música | Mi Música Salsa
+SIN GUIA | Música | Mi Música Romántica
+SIN GUIA | Música | Mi Música Popular
+SIN GUIA | Música | Concert Channel
+SIN GUIA | Música | MTV Biggest Pop
+SIN GUIA | Música | MTV Classic
+SIN GUIA | Música | MTV Rocks
+SIN GUIA | Música | Telehit Latino
+SIN GUIA | Música | Quiero Música TV
+SIN GUIA | Música | Top Latino TV
+SIN GUIA | Música | Al Ritmo del Jaripeo
+SIN GUIA | Música | Free Banda
+SIN GUIA | Música | Free Clásico
+SIN GUIA | Música | Memorias Clásica
+SIN GUIA | Música | Memorias Pop
+SIN GUIA | Música | Memorias Salsa
+SIN GUIA | Música | Stingray Pop Mexicano 80's
