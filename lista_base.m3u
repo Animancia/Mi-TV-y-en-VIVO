@@ -39,15 +39,15 @@ http://190.61.42.218:9000/play/a04j/index.m3u8
 http://38.190.100.202:8000/play/a05n/index.m3u8
 #EXTINF:-1 tvg-id="DSportsPlus.us" tvg-name="DSports Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/dsports-plus-lam.png" group-title="Deportes",DSports Plus
 http://201.240.104.137:8000/play/dtvmas/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN
+#EXTINF:-1 tvg-id="ESPN2.co" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN
 http://190.61.42.218:9000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2
+#EXTINF:-1 tvg-id="I287.19158.schedulesdirect.org" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2
 http://190.61.42.218:9000/play/a05n/index.m3u8
-#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Deportes",ESPN 3
+#EXTINF:-1 tvg-id="ESPN3.co" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Deportes",ESPN 3
 http://190.61.42.218:9000/play/a061/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="Deportes",ESPN 4
+#EXTINF:-1 tvg-id="I296.121144.schedulesdirect.org" tvg-name="ESPN 4 Latinoamerica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="Deportes",ESPN 4
 http://190.61.42.218:9000/play/a07f/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="Deportes",ESPN 5
+#EXTINF:-1 tvg-id="I298.30392.schedulesdirect.org" tvg-name="ESPN 5 Centroamerica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="Deportes",ESPN 5
 http://190.61.42.218:9000/play/a082/index.m3u8
 #EXTINF:-1 tvg-id="I299.79923.schedulesdirect.org" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-6-lam.png" group-title="Deportes",ESPN 6
 http://190.61.42.218:9000/play/a062/index.m3u8
@@ -85,7 +85,7 @@ http://181.78.21.171:8000/play/a00f/index.m3u8
 http://181.119.215.61:8000/play/a07i/index.m3u8
 #EXTINF:-1 tvg-id="ElCanaldelFutbol.ec" tvg-name="El Canal del Fútbol (ECDF)" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="Deportes",El Canal del Fútbol (ECDF)
 http://45.224.150.120:8000/play/a0vo/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/ESPN_logo.png" group-title="Deportes",ESPN Colombia
+#EXTINF:-1 tvg-id="ESPN.co" tvg-name="ESPN Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/ESPN_logo.png" group-title="Deportes",ESPN Colombia
 http://152.231.29.114:8000/play/a0qi/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN México" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/ESPN_logo.png" group-title="Deportes",ESPN México
 http://38.224.22.255:8000/play/a078/index.m3u8

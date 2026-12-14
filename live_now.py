@@ -25,13 +25,14 @@ SALIDA = sys.argv[2] if len(sys.argv) > 2 else "lista.m3u"
 GRUPO_AHORA, GRUPO_PROX = "LIVE NOW", "COMING SOON"
 DIAS_PROX = int(os.environ.get("DIAS_PROX", "7"))
 MAX_PROX = int(os.environ.get("MAX_PROX", "90"))
+SOLO_DIRECTO = os.environ.get("SOLO_DIRECTO", "1") == "1"   # solo eventos marcados como en vivo / estreno, sin repeticiones
 MAX_DIA = int(os.environ.get("MAX_DIA", "14"))
 ZONA = dt.timezone(dt.timedelta(hours=int(os.environ.get("TZ_OFFSET", "-5"))))  # Bogotá = -5
 AHORA = dt.datetime.now(dt.timezone.utc)
 LIMITE = AHORA + dt.timedelta(days=DIAS_PROX)
 DIAS = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"]
 # Canales cuya guía se asigna a mano en la lista (no se les busca otra por nombre)
-NO_GUIA = {"ESPN", "ESPN 2", "ESPN Colombia"}  # guía dudosa: tampoco entran a LIVE NOW / COMING SOON
+NO_GUIA = {"ESPN", "ESPN 2", "ESPN 3", "ESPN Colombia"}  # estos solo usan su ID de guía, nunca se buscan por nombre  # guía dudosa: tampoco entran a LIVE NOW / COMING SOON
 SIN_AUTO = {"ESPN", "ESPN 2", "ESPN 3", "ESPN 4", "ESPN 5", "ESPN 6", "ESPN 7", "ESPN Colombia"}
 
 CAT_FUTBOL = {"soccer", "football", "fútbol", "futbol"}
@@ -40,7 +41,7 @@ GENERICAS = {"", "deportes", "deporte", "sports", "sport"}
 EXCLUIR = re.compile(
     r"resumen|highlights|compact|en 60|paso a paso|inside the nba|the association|sportscenter|noticiero|"
     r"previa|post ?partido|an[aá]lisis|debate|picante|magazine|documental|replay|repetici[oó]n|"
-    r"weekly|full court|playback|shot clock|gol, gol|acci[oó]n de la nba|americano|american football|\bnfl\b|ncaa|"
+    r"equipo f|generaci[oó]n f|\bf1[02]\b|kickoff|presi[oó]n alta|weekly|full court|playback|shot clock|gol, gol|acci[oó]n de la nba|americano|american football|\bnfl\b|ncaa|"
     r"jugando claro|programa|show|mesa|club|historia|especial|hoy|zona|radio|rueda", re.I)
 PARTIDO = re.compile(r"\bvs\.?\b|\bv\.?\b|jornada|fecha|semifinal|final|cuartos|octavos|partido|encuentro|en vivo|live|^f[uú]tbol\b|^nba\b", re.I)
 FUT_PAL = re.compile(r"f[uú]tbol|liga|copa|premier|champions|libertadores|sudamericana|eliminatorias|bundesliga|serie a|laliga|mls|concacaf|mundial|conmebol", re.I)
@@ -185,10 +186,17 @@ for gi, (url, buf, ids) in enumerate(guias):
                     ini = fin = None
                 if ini and fin > AHORA and ini <= LIMITE:
                     t, d = el.find("title"), el.find("desc")
-                    titulo = limpiar(re.sub(r"\s*\[(NEW|LIVE)\]\s*", " ", (t.text if t is not None else "") or ""))
+                    titulo_crudo = (t.text if t is not None else "") or ""
+                    titulo = limpiar(re.sub(r"\s*\[(NEW|LIVE)\]\s*", " ", titulo_crudo))
                     desc = (d.text if d is not None else "") or ""
+                    # ¿es en directo? la guía marca repeticiones (previously-shown) y estrenos (new);
+                    # un programa marcado como LIVE / "en vivo" cuenta siempre
+                    repetido = el.find("previously-shown") is not None
+                    marca_vivo = el.find("live") is not None or bool(re.search(r"\[LIVE\]|\ben vivo\b|\blive\b", titulo_crudo, re.I))
+                    nuevo = el.find("new") is not None or el.find("premiere") is not None or "[NEW]" in titulo_crudo
+                    en_directo = marca_vivo or (nuevo and not repetido)
                     emoji = deporte(titulo, desc, [x.text or "" for x in el.findall("category")])
-                    if emoji:
+                    if emoji and (en_directo or not SOLO_DIRECTO):
                         bonito = titulo_bonito(titulo, desc)
                         if ini <= AHORA:
                             for c in mapa[cid]:
