@@ -1,4 +1,4 @@
-Reporte de guías (2026-12-14 21:47 UTC)
+Reporte de guías (2026-12-14 22:17 UTC)
 
 OK       | Colombia | Caracol TV -> CaracolTV.co (guia_colombia.xml)
 OK       | Colombia | Canal RCN -> CanalRCN.co (guia_colombia.xml)
@@ -21,10 +21,10 @@ SIN GUIA | Colombia | La Kalle
 AUTO     | Deportes | DSports -> DSPORTS.(COL).(DTSC).co (epg_ripper_CO1.xml.gz)
 AUTO     | Deportes | DSports Plus -> DSPORTS.+(DTS+).co (epg_ripper_CO1.xml.gz)
 SIN GUIA | Deportes | ESPN
-SIN GUIA | Deportes | ESPN 2
-OK       | Deportes | ESPN 3 -> I295.79042.schedulesdirect.org (Latino_guide.xml.gz)
-SIN GUIA | Deportes | ESPN 4
-SIN GUIA | Deportes | ESPN 5
+OK       | Deportes | ESPN 2 -> I287.19158.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | ESPN 3
+OK       | Deportes | ESPN 4 -> I296.121144.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | Deportes | ESPN 5 -> I298.30392.schedulesdirect.org (Latino_guide.xml.gz)
 OK       | Deportes | ESPN 6 -> I299.79923.schedulesdirect.org (Latino_guide.xml.gz)
 SIN GUIA | Deportes | ESPN 7
 AUTO     | Deportes | Win Sports+ -> Win.Sports+.co (epg_ripper_CO1.xml.gz)
@@ -43,7 +43,7 @@ OK       | Deportes | Win Sports -> WinSports.co (guia_colombia.xml)
 OK       | Deportes | Azteca Deportes -> I95.142411.schedulesdirect.org (Latino_guide.xml.gz)
 SIN GUIA | Deportes | Claro Sports 3 HD
 SIN GUIA | Deportes | El Canal del Fútbol (ECDF)
-SIN GUIA | Deportes | ESPN Colombia
+OK       | Deportes | ESPN Colombia -> ESPN.co (epg_ripper_CO1.xml.gz)
 SIN GUIA | Deportes | ESPN México
 SIN GUIA | Deportes | FIFA+
 OK       | Deportes | FOX SPORTS 3 HD -> I343.112239.schedulesdirect.org (Latino_guide.xml.gz)
