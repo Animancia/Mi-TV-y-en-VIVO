@@ -197,32 +197,26 @@ http://190.60.39.221:8000/play/a023/index.m3u8
 http://190.60.39.221:8000/play/a024/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Pop Mexicano 80's" tvg-logo="" group-title="Música",Stingray Pop Mexicano 80's
 https://jmp2.uk/plu-6a73b9032cf3064bdf7d3b4e.m3u8
-#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Sports Backup",ESPN 3 HD
+#EXTINF:-1 tvg-id="ESPN3.co" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Sports Backup",ESPN 3 HD
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-name="DirecTV Sports HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Sports Backup",DirecTV Sports HD
 http://181.224.255.210:8001/play/a0s8/index.m3u8?hls
-#EXTINF:-1 tvg-id="" tvg-name="ESPN Perú HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports Backup",ESPN Perú HD
+#EXTINF:-1 tvg-id="ESPN2.co" tvg-name="ESPN Perú HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports Backup",ESPN Perú HD
 http://181.224.255.210:8001/play/a0sa/index.m3u8?hls
-#EXTINF:-1 tvg-id="" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Sports Backup",ESPN HD
+#EXTINF:-1 tvg-id="ESPN2.co" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Sports Backup",ESPN HD
 http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
 #EXTINF:-1 tvg-id="I346.123582.schedulesdirect.org" tvg-name="ESPN Premium" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="Sports Backup",ESPN Premium HD
 http://181.224.255.210:8001/play/a0pt/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Sports Backup",ESPN 2 HD
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="I296.121144.schedulesdirect.org" tvg-name="ESPN 4 Latinoamerica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="Sports Backup",ESPN 4 HD
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="Sports Backup",ESPN 4 HD
 http://181.224.255.210:8001/play/a0og/index.m3u8?hls
-#EXTINF:-1 tvg-id="I298.30392.schedulesdirect.org" tvg-name="ESPN 5 Centroamerica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="Sports Backup",ESPN 5 HD
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="Sports Backup",ESPN 5 HD
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="I299.79923.schedulesdirect.org" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-6-lam.png" group-title="Sports Backup",ESPN 6 HD
 http://181.224.255.210:8001/play/a0eq/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="Sports Backup",ESPN 7 HD
 http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
-#EXTINF:-1 tvg-id="L1.pe" tvg-name="L1" tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="Sports Backup",L1
-http://181.224.255.210:8001/play/a0sb/index.m3u8?hls
-#EXTINF:-1 tvg-id="" tvg-name="Liga UNO Max" tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="Sports Backup",Liga UNO Max
-http://181.224.255.210:8001/play/a0t2/index.m3u8?hls
-#EXTINF:-1 tvg-id="" tvg-name="Liga UNO Oficial" tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="Sports Backup",Liga UNO Oficial
-http://181.224.255.210:8001/play/a0t1/index.m3u8?hls
 #EXTINF:-1 tvg-id="ViaXEsports.cl" tvg-name="Via X Esports" tvg-logo="https://www.viaxesports.com/wp-content/themes/ViaxExports2/img/viaxesports.png" group-title="Sports Backup",Via X Esports
 http://181.224.255.210:8001/play/a0qs/index.m3u8?hls
 #EXTINF:-1 tvg-id="I274.101734.schedulesdirect.org" tvg-name="E! Entertainment TV" tvg-logo="https://i.imgur.com/TWFDkap.png" group-title="TV Premium",E! Entertainment

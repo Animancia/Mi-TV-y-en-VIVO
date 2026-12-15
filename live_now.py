@@ -20,6 +20,8 @@ import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
 import hashlib
+import json
+import urllib.parse
 import textwrap
 
 try:
@@ -171,7 +173,7 @@ with open("reporte_guia.txt", "w", encoding="utf-8") as f:
 print("reporte_guia.txt:", sum(1 for c in canales if c["guia"] is None), "canales sin guía")
 
 # --- buscar lo que está al aire y lo próximo ------------------------------------------
-en_vivo, proximos = {}, {}
+en_vivo, proximos, dudosos = {}, {}, {}
 for gi, (url, buf, ids) in enumerate(guias):
     mapa = {}
     for c in canales:
@@ -203,13 +205,16 @@ for gi, (url, buf, ids) in enumerate(guias):
                     nuevo = el.find("new") is not None or el.find("premiere") is not None or "[NEW]" in titulo_crudo
                     en_directo = marca_vivo or (nuevo and not repetido)
                     emoji = deporte(titulo, desc, [x.text or "" for x in el.findall("category")])
+                    if emoji and not (en_directo or not SOLO_DIRECTO) and ini <= AHORA and not repetido:
+                        for c in mapa[cid]:   # al aire, sin marca de directo ni de repetición: solo se usa si LIVE NOW queda vacío
+                            dudosos.setdefault(c["url"], (emoji, c, titulo_bonito(titulo, desc), fin.astimezone(ZONA), ini, fin, desc))
                     if emoji and (en_directo or not SOLO_DIRECTO):
                         bonito = titulo_bonito(titulo, desc)
                         if ini <= AHORA:
                             for c in mapa[cid]:
-                                en_vivo.setdefault(c["url"], (emoji, c, bonito, fin.astimezone(ZONA)))
+                                en_vivo.setdefault(c["url"], (emoji, c, bonito, fin.astimezone(ZONA), ini, fin, desc))
                         else:
-                            e = proximos.setdefault((norm(bonito), ini), dict(emoji=emoji, canales=[], titulo=bonito, inicio=ini))
+                            e = proximos.setdefault((norm(bonito), ini), dict(emoji=emoji, canales=[], titulo=bonito, inicio=ini, fin=fin, desc=desc))
                             for c in mapa[cid]:
                                 if all(c["url"] != x["url"] for x in e["canales"]):
                                     e["canales"].append(c)
@@ -217,14 +222,24 @@ for gi, (url, buf, ids) in enumerate(guias):
 
 
 
-# --- posters 16:9 para cada evento ----------------------------------------------------------
+# --- posters de eventos (horizontal por defecto, vertical con POSTER_FORMATO=v) ------------------
 REPO = os.environ.get("GITHUB_REPOSITORY", "Animancia/Mi-TV-y-en-VIVO")
 RAMA = os.environ.get("GITHUB_REF_NAME", "main")
+POSTER_FORMATO = os.environ.get("POSTER_FORMATO", "h").lower()      # h = 16:9 · v = 2:3 · off = sin posters propios
 CARPETA_POSTERS = "posters"
-POSTERS_USADOS, _LOGOS = set(), {}
+CACHE_ESCUDOS = "escudos_cache.json"
+POSTERS_USADOS, _IMG = set(), {}
+MAX_POSTERS_NUEVOS = int(os.environ.get("MAX_POSTERS_NUEVOS", "60"))
+MAX_BUSQUEDAS_ESCUDOS = int(os.environ.get("MAX_BUSQUEDAS_ESCUDOS", "20"))
+_nuevos = _busquedas = 0
 FUENTES = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf",
            "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"]
-COLORES = {"⚽": ((10, 92, 58), (4, 18, 14), "FÚTBOL"), "🏀": ((196, 82, 12), (30, 12, 6), "NBA")}
+COLORES = {"⚽": ((10, 92, 58), (4, 18, 14), "FÚTBOL", "Soccer"), "🏀": ((196, 82, 12), (30, 12, 6), "NBA", "Basketball")}
+GENERICAS_EQ = {"real", "atletico", "atlético", "club", "sporting", "deportivo", "athletic", "inter", "ac", "fc", "cf", "cd", "sc", "as", "us", "ssc", "afc", "rc", "ud", "ca", "olympique", "borussia", "vfl", "vfb", "tsg", "fsv", "sv", "1."}
+try:
+    ESCUDOS = json.load(open(CACHE_ESCUDOS, encoding="utf-8"))
+except Exception:  # noqa: BLE001
+    ESCUDOS = {}
 
 
 def _fuente(tam):
@@ -234,102 +249,333 @@ def _fuente(tam):
     return ImageFont.load_default()
 
 
-def _logo(url):
-    if url in _LOGOS:
-        return _LOGOS[url]
+def _bajar(url, timeout=8):
+    if url in _IMG:
+        return _IMG[url]
     img = None
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        img = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=8).read())).convert("RGBA")
+        img = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=timeout).read())).convert("RGBA")
     except Exception:  # noqa: BLE001
         pass
-    _LOGOS[url] = img
+    _IMG[url] = img
     return img
 
 
-def poster(emoji, titulo, canal, etiqueta, en_vivo, logo_url, clave):
-    """Crea posters/<hash>.jpg (800x450) y devuelve su URL pública; '' si no se pudo."""
-    if Image is None:
+def siglas(nombre):
+    """PSG, HUL, MAD... tres letras del equipo."""
+    pal = [p for p in re.split(r"[\s\-]+", re.sub(r"[^\w\s\-]", "", nombre)) if p]
+    pal_ok = [p for p in pal if p.lower() not in GENERICAS_EQ] or pal
+    if len(pal_ok) >= 3:
+        return "".join(p[0] for p in pal_ok[:3]).upper()
+    base = pal_ok[0] if len(pal_ok) == 1 else pal_ok[-1] if pal and pal[0].lower() in GENERICAS_EQ else pal_ok[0]
+    return unicodedata.normalize("NFKD", base)[:3].upper().encode("ascii", "ignore").decode() or base[:3].upper()
+
+
+def buscar_escudo(nombre, deporte_api):
+    """URL del escudo (TheSportsDB) o '' si no se encuentra. Se guarda en escudos_cache.json."""
+    global _busquedas
+    clave = norm(nombre) + "|" + deporte_api
+    if clave in ESCUDOS:
+        return ESCUDOS[clave]
+    if _busquedas >= MAX_BUSQUEDAS_ESCUDOS:
+        return ""
+    _busquedas += 1
+    url = ""
+    try:
+        q = urllib.parse.quote(nombre)
+        req = urllib.request.Request(f"https://www.thesportsdb.com/api/v1/json/3/searchteams.php?t={q}", headers={"User-Agent": "Mozilla/5.0"})
+        datos = json.loads(urllib.request.urlopen(req, timeout=8).read().decode("utf-8"))
+        for eq in (datos.get("teams") or []):
+            if (eq.get("strSport") or "") == deporte_api and (eq.get("strBadge") or eq.get("strTeamBadge")):
+                url = eq.get("strBadge") or eq.get("strTeamBadge")
+                break
+    except Exception:  # noqa: BLE001
+        return ""        # error de red: no se guarda, se reintenta después
+    ESCUDOS[clave] = url
+    return url
+
+
+def _escudo_img(nombre, deporte_api, tam):
+    url = buscar_escudo(nombre, deporte_api)
+    img = _bajar(url) if url else None
+    lienzo = Image.new("RGBA", (tam, tam), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lienzo)
+    if img is not None:
+        im = img.copy(); im.thumbnail((tam - 24, tam - 24))
+        d.ellipse([0, 0, tam - 1, tam - 1], fill=(255, 255, 255, 235))
+        lienzo.paste(im, ((tam - im.width) // 2, (tam - im.height) // 2), im)
+    else:
+        h = int(hashlib.sha1(nombre.encode("utf-8")).hexdigest()[:6], 16)
+        col = (60 + h % 120, 60 + (h >> 8) % 120, 60 + (h >> 16) % 120, 255)
+        d.ellipse([0, 0, tam - 1, tam - 1], fill=col, outline=(255, 255, 255, 230), width=max(4, tam // 40))
+        s = siglas(nombre); f = _fuente(int(tam * 0.36))
+        w = d.textlength(s, font=f)
+        d.text(((tam - w) / 2, tam * 0.30), s, font=f, fill="white")
+    return lienzo
+
+
+def _lineas(d, texto, fuente, ancho, maxl):
+    lineas, actual = [], ""
+    for p in texto.split():
+        prueba = (actual + " " + p).strip()
+        if d.textlength(prueba, font=fuente) <= ancho:
+            actual = prueba
+        else:
+            if actual:
+                lineas.append(actual)
+            actual = p
+    if actual:
+        lineas.append(actual)
+    if len(lineas) > maxl:
+        lineas = lineas[:maxl]; lineas[-1] = lineas[-1].rstrip(".,") + "…"
+    return lineas
+
+
+def poster_evento(emoji, competicion, equipos, titulo, canal, logo_url, etiqueta, modo, clave):
+    """posters/<hash>.jpg: 800x450 (h) o 600x900 (v). modo: 'vivo' | 'prox'. Devuelve la URL pública o ''."""
+    global _nuevos
+    if Image is None or POSTER_FORMATO == "off":
         return ""
     try:
-        nombre = hashlib.sha1(clave.encode("utf-8")).hexdigest()[:14] + ".jpg"
+        horizontal = POSTER_FORMATO != "v"
+        nombre = hashlib.sha1((POSTER_FORMATO + clave).encode("utf-8")).hexdigest()[:14] + ".jpg"
         ruta = os.path.join(CARPETA_POSTERS, nombre)
-        POSTERS_USADOS.add(nombre)
         url = f"https://raw.githubusercontent.com/{REPO}/{RAMA}/{CARPETA_POSTERS}/{nombre}"
+        POSTERS_USADOS.add(nombre)
         if os.path.exists(ruta):
             return url
+        if _nuevos >= MAX_POSTERS_NUEVOS:
+            POSTERS_USADOS.discard(nombre)
+            return ""
         os.makedirs(CARPETA_POSTERS, exist_ok=True)
-        W, H = 800, 450
-        arriba, abajo, deporte_txt = COLORES.get(emoji, COLORES["⚽"])
-        img = Image.new("RGB", (W, H))
-        px = ImageDraw.Draw(img)
-        for y in range(H):                                   # degradado vertical
+        W, H = (800, 450) if horizontal else (600, 900)
+        arriba, abajo, dep_txt, dep_api = COLORES.get(emoji, COLORES["⚽"])
+        img = Image.new("RGB", (W, H)); px = ImageDraw.Draw(img)
+        for y in range(H):
             k = y / (H - 1)
             px.line([(0, y), (W, y)], fill=tuple(int(arriba[i] * (1 - k) + abajo[i] * k) for i in range(3)))
         d = ImageDraw.Draw(img, "RGBA")
-        d.ellipse([W - 330, -120, W + 120, 330], fill=(255, 255, 255, 14))   # adorno suave
-        # etiqueta de arriba: EN VIVO (rojo) o fecha (azul)
-        f_tag = _fuente(30)
-        txt = ("● EN VIVO" if en_vivo else etiqueta).upper()
-        w = d.textlength(txt, font=f_tag)
-        d.rounded_rectangle([36, 34, 36 + w + 40, 34 + 56], radius=14, fill=(214, 40, 40, 255) if en_vivo else (28, 100, 200, 255))
-        d.text((56, 42), txt, font=f_tag, fill="white")
-        f_dep = _fuente(26)
-        d.text((W - 36 - d.textlength(deporte_txt, font=f_dep), 46), deporte_txt, font=f_dep, fill=(255, 255, 255, 190))
-        # título (hasta 3 líneas, se achica si no cabe)
-        for tam in (58, 50, 44, 38):
-            f_t = _fuente(tam)
-            lineas_t = []
-            for parrafo in textwrap.wrap(titulo, width=max(8, int(720 / (tam * 0.58)))):
-                lineas_t.append(parrafo)
-            if len(lineas_t) <= 3:
-                break
-        lineas_t = lineas_t[:3]
-        if len(textwrap.wrap(titulo, width=max(8, int(720 / (tam * 0.58))))) > 3:
-            lineas_t[-1] = lineas_t[-1][:-1].rstrip() + "…"
-        alto = len(lineas_t) * int(tam * 1.25)
-        y0 = 120 + (230 - alto) // 2
-        for n, ln in enumerate(lineas_t):
-            d.text((40, y0 + n * int(tam * 1.25)), ln, font=f_t, fill="white")
-        # barra inferior: canal + logo
-        d.rectangle([0, H - 96, W, H], fill=(0, 0, 0, 150))
-        d.text((40, H - 70), canal, font=_fuente(34), fill="white")
-        lg = _logo(logo_url) if logo_url else None
+        d.ellipse([W - 360, -160, W + 160, 300], fill=(255, 255, 255, 14))
+        f_c = _fuente(28 if horizontal else 30)
+        for i, ln in enumerate(_lineas(d, (competicion or dep_txt).upper(), f_c, W - 80, 1 if horizontal else 2)):
+            d.text((36, 28 + i * 36), ln, font=f_c, fill=(255, 255, 255, 215))
+        banda = 84 if horizontal else 150
+        if equipos:
+            local, visita = equipos
+            if horizontal:
+                tam, y0 = 190, 78
+                pos = ((local, 110), (visita, W - 110 - tam))
+            else:
+                tam, y0 = 250, 150
+                pos = ((local, (W - tam) // 2, 150), (visita, (W - tam) // 2, 555))
+            for p in pos:
+                nom = p[0]
+                x, y = (p[1], y0) if horizontal else (p[1], p[2])
+                e = _escudo_img(nom, dep_api, tam)
+                img.paste(e, (x, y), e)
+                f_n = _fuente(28 if horizontal else 34)
+                for i, ln in enumerate(_lineas(d, nom, f_n, (330 if horizontal else W - 70), 2)):
+                    cx = x + tam / 2
+                    d.text((cx - d.textlength(ln, font=f_n) / 2, y + tam + 8 + i * 34), ln, font=f_n, fill="white")
+            f_vs = _fuente(46)
+            vx, vy = (W // 2, y0 + tam // 2 - 10) if horizontal else (W // 2, 452)
+            d.rounded_rectangle([vx - 60, vy - 34, vx + 60, vy + 34], radius=34, fill=(0, 0, 0, 120))
+            d.text((vx - d.textlength("VS", font=f_vs) / 2, vy - 30), "VS", font=f_vs, fill="white")
+        else:
+            f_t = _fuente(54 if horizontal else 56)
+            lns = _lineas(d, titulo, f_t, W - 90, 4 if horizontal else 6)
+            alto = len(lns) * (66 if horizontal else 72)
+            y0 = (H - banda - alto) // 2 + 10
+            for i, ln in enumerate(lns):
+                d.text(((W - d.textlength(ln, font=f_t)) / 2, y0 + i * (66 if horizontal else 72)), ln, font=f_t, fill="white")
+        d.rectangle([0, H - banda, W, H], fill=(0, 0, 0, 165))
+        txt = ("● EN VIVO" if modo == "vivo" else etiqueta).upper()
+        col = (214, 40, 40, 255) if modo == "vivo" else (28, 100, 200, 255)
+        f_e = _fuente(28)
+        w = d.textlength(txt, font=f_e)
+        d.rounded_rectangle([30, H - banda + 16, 30 + w + 32, H - banda + 16 + 50], radius=12, fill=col)
+        d.text((46, H - banda + 22), txt, font=f_e, fill="white")
+        lg = _bajar(logo_url) if logo_url else None
+        x_txt = 30 + w + 32 + 22
+        if horizontal:
+            d.text((x_txt, H - banda + 22), canal, font=_fuente(30), fill="white")
+        else:
+            d.text((30, H - 56), canal, font=_fuente(32), fill="white")
         if lg is not None:
-            lg.thumbnail((92, 70))
-            caja = Image.new("RGBA", (lg.width + 20, 74), (255, 255, 255, 235))
-            caja.paste(lg, (10, (74 - lg.height) // 2), lg)
-            img.paste(caja, (W - 40 - caja.width, H - 85), caja)
+            lg = lg.copy(); lg.thumbnail((110, 56))
+            caja = Image.new("RGBA", (lg.width + 18, 64), (255, 255, 255, 235))
+            caja.paste(lg, (9, (64 - lg.height) // 2), lg)
+            img.paste(caja, (W - 28 - caja.width, H - banda + 10 if horizontal else H - 96), caja)
         img.save(ruta, "JPEG", quality=84, optimize=True)
+        _nuevos += 1
         return url
     except Exception as e:  # noqa: BLE001
         print("! poster:", e)
         return ""
 
-def entrada(c, grupo, texto, logo=None):
-    attrs = f'tvg-id="{c["tvgid"]}" tvg-name="{c["nombre"]}" tvg-logo="{logo or c["logo"]}" group-title="{grupo}"'
-    return [f"#EXTINF:-1 {attrs},{texto}", c["url"]]
+
+def datos_evento(titulo, desc):
+    """(competición, (local, visita) o None) a partir del título y la descripción."""
+    m = CRUCE.search(titulo) or CRUCE.search(desc or "")
+    if not m:
+        return "", None
+    eq = (m.group(1).strip(), m.group(2).strip())
+    comp = re.sub(r"^F[uú]tbol\s*", "", limpiar(titulo.split(eq[0])[0])).strip(" :-·")
+    if not comp:
+        mm = re.search(r"edici[oó]n de (?:la |el )?([^,.]+)", desc or "")
+        comp = mm.group(1).strip() if mm else ""
+    return comp, eq
 
 
-ahora_l = []
-for emoji, c, titulo, hasta in sorted(en_vivo.values(), key=lambda x: (x[0], x[1]["nombre"])):
-    p = poster(emoji, titulo, c["nombre"], "", True, c["logo"], f"vivo|{c['url']}|{titulo}|{hasta:%Y%m%d%H%M}")
-    ahora_l += entrada(c, GRUPO_AHORA, f'{emoji} {c["nombre"]} · {titulo} (hasta {hasta:%H:%M})', p)
+def evt_id(c, titulo, ini):
+    return "evt-" + hashlib.sha1(f"{c['url']}|{titulo}|{ini:%Y%m%d%H%M}".encode("utf-8")).hexdigest()[:10]
 
-prox_l, eventos, por_dia = [], [], {}
+
+# --- eventos elegidos para los dos grupos ------------------------------------------
+vivos = sorted(en_vivo.values(), key=lambda x: (x[0], x[1]["nombre"]))
+por_confirmar = False
+if not vivos and dudosos:
+    vivos, por_confirmar = sorted(dudosos.values(), key=lambda x: (x[0], x[1]["nombre"])), True
+eventos, por_dia = [], {}
 for e in sorted(proximos.values(), key=lambda e: e["inicio"]):
     dia = e["inicio"].astimezone(ZONA).date()
     if por_dia.get(dia, 0) < MAX_DIA and len(eventos) < MAX_PROX:
         por_dia[dia] = por_dia.get(dia, 0) + 1
         eventos.append(e)
+        e["canales"].sort(key=lambda c: c["orden"])
+
+# --- guía propia: solo los canales de tu lista + una ficha por cada evento ---------------------
+from xml.sax.saxutils import escape as _esc
+
+
+def _t(el, tag):
+    x = el.find(tag)
+    return (x.text or "").strip() if x is not None and x.text else ""
+
+
+def _xt(d):
+    return d.astimezone(dt.timezone.utc).strftime("%Y%m%d%H%M%S +0000")
+
+
+def generar_guia_total():
+    ids_lista = {}
+    for c in canales:
+        if c["guia"] is not None and c["grupo"] not in (GRUPO_AHORA, GRUPO_PROX):
+            ids_lista.setdefault(c["tvgid"], c)
+    if not ids_lista:
+        return False
+    canal_guia, programas = {}, {}
+    for gi, (url, buf, ids) in enumerate(guias):
+        quiero = {cid for cid in ids_lista if cid in ids and cid not in canal_guia}
+        if not quiero:
+            continue
+        for cid in quiero:
+            canal_guia[cid] = gi
+        buf.seek(0)
+        for ev, el in ET.iterparse(buf, events=("end",)):
+            if el.tag == "programme":
+                cid = el.get("channel")
+                if cid in quiero:
+                    try:
+                        ini, fin = fecha(el.get("start")), fecha(el.get("stop"))
+                    except Exception:  # noqa: BLE001
+                        ini = fin = None
+                    if ini and fin > AHORA - dt.timedelta(hours=12) and ini < AHORA + dt.timedelta(days=8):
+                        ic = el.find("icon")
+                        programas.setdefault(cid, []).append(dict(
+                            start=el.get("start"), stop=el.get("stop"), ini=ini,
+                            titulo=_t(el, "title"), desc=_t(el, "desc"), cats=[x.text or "" for x in el.findall("category")],
+                            icono=ic.get("src") if ic is not None else "",
+                            nuevo=el.find("new") is not None or el.find("premiere") is not None,
+                            repetido=el.find("previously-shown") is not None, vivo=el.find("live") is not None))
+                el.clear()
+            elif el.tag == "channel":
+                el.clear()
+        buf.seek(0)
+    if not programas:
+        return False
+    x = ['<?xml version="1.0" encoding="UTF-8"?>', '<tv generator-info-name="Mi-TV-y-en-VIVO">']
+    for cid, c in ids_lista.items():
+        if cid in canal_guia:
+            ic = f'<icon src="{_esc(c["logo"])}"/>' if c["logo"] else ""
+            x.append(f'<channel id="{_esc(cid)}"><display-name>{_esc(c["nombre"])}</display-name>{ic}</channel>')
+    for cid, progs in programas.items():
+        for pr in sorted(progs, key=lambda p: p["ini"]):
+            partes = [f'<programme start="{pr["start"]}" stop="{pr["stop"]}" channel="{_esc(cid)}">',
+                      f'<title lang="es">{_esc(pr["titulo"])}</title>']
+            if pr["desc"]:
+                partes.append(f'<desc lang="es">{_esc(pr["desc"])}</desc>')
+            for ct in pr["cats"]:
+                partes.append(f'<category lang="es">{_esc(ct)}</category>')
+            if pr["icono"]:
+                partes.append(f'<icon src="{_esc(pr["icono"])}"/>')
+            if pr["nuevo"]:
+                partes.append("<new/>")
+            if pr["repetido"]:
+                partes.append("<previously-shown/>")
+            if pr["vivo"]:
+                partes.append("<live/>")
+            partes.append("</programme>")
+            x.append("".join(partes))
+    # una ficha (canal sintético) por cada evento de LIVE NOW y COMING SOON, con su póster
+    n_post = 0
+    def ficha(eid, c, emoji, titulo, desc, ini, fin, modo):
+        nonlocal n_post
+        comp, equipos = datos_evento(titulo, desc)
+        loc = ini.astimezone(ZONA)
+        etiqueta = f"{DIAS[loc.weekday()]} {loc:%d/%m} · {loc:%H:%M}"
+        p = poster_evento(emoji, comp, equipos, titulo, c["nombre"], c["logo"], etiqueta, modo, f"{eid}|{titulo}")
+        n_post += 1 if p else 0
+        ic = f'<icon src="{_esc(p)}"/>' if p else ""
+        x.append(f'<channel id="{eid}"><display-name>{_esc(emoji + " " + c["nombre"] + " · " + titulo)}</display-name><icon src="{_esc(c["logo"])}"/></channel>')
+        if modo == "vivo":
+            x.append(f'<programme start="{_xt(ini)}" stop="{_xt(fin)}" channel="{eid}"><title lang="es">{_esc(titulo)}</title>'
+                     f'<desc lang="es">{_esc(desc)}</desc>{ic}<live/></programme>')
+        else:   # cuenta atrás: la ficha dura hasta que empiece el evento
+            ahora_ = AHORA.replace(second=0, microsecond=0) - dt.timedelta(minutes=5)
+            x.append(f'<programme start="{_xt(ahora_)}" stop="{_xt(ini)}" channel="{eid}"><title lang="es">Empieza {DIAS[loc.weekday()]} {loc:%H:%M} · {_esc(titulo)}</title>'
+                     f'<desc lang="es">{_esc(desc)}</desc>{ic}</programme>')
+            x.append(f'<programme start="{_xt(ini)}" stop="{_xt(fin)}" channel="{eid}"><title lang="es">{_esc(titulo)}</title>'
+                     f'<desc lang="es">{_esc(desc)}</desc>{ic}</programme>')
+    for emoji, c, titulo, hasta, ini, fin, desc in vivos:
+        ficha(evt_id(c, titulo, ini), c, emoji, titulo, desc, ini, fin, "vivo")
+    for e in eventos:
+        ficha(evt_id(e["canales"][0], e["titulo"], e["inicio"]), e["canales"][0], e["emoji"], e["titulo"], e["desc"], e["inicio"], e["fin"], "prox")
+    x.append("</tv>")
+    with gzip.open("guia_total.xml.gz", "wt", encoding="utf-8") as f:
+        f.write("\n".join(x) + "\n")
+    print(f"guia_total.xml.gz: {len(canal_guia)} canales, {sum(len(v) for v in programas.values())} programas, {len(vivos) + len(eventos)} fichas de evento ({n_post} con póster)")
+    return True
+
+
+try:
+    GUIA_OK = generar_guia_total()
+except Exception as e:  # noqa: BLE001
+    print("! no se pudo generar la guía propia:", e)
+    GUIA_OK = False
+if _busquedas or _nuevos:
+    json.dump(ESCUDOS, open(CACHE_ESCUDOS, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+
+# --- armar los grupos --------------------------------------------------------------------
+def entrada(c, grupo, texto, tvgid=None):
+    attrs = f'tvg-id="{tvgid if (tvgid and GUIA_OK) else c["tvgid"]}" tvg-name="{c["nombre"]}" tvg-logo="{c["logo"]}" group-title="{grupo}"'
+    return [f"#EXTINF:-1 {attrs},{texto}", c["url"]]
+
+
+ahora_l = []
+for emoji, c, titulo, hasta, ini, fin, desc in vivos:
+    marca = " (por confirmar)" if por_confirmar else ""
+    ahora_l += entrada(c, GRUPO_AHORA, f'{emoji} {c["nombre"]} · {titulo} (hasta {hasta:%H:%M}){marca}', evt_id(c, titulo, ini))
+if not ahora_l:   # el grupo siempre existe, aunque no haya nada en vivo
+    ahora_l = [f'#EXTINF:-1 tvg-id="" tvg-name="Sin eventos" tvg-logo="" group-title="{GRUPO_AHORA}",Sin eventos en vivo ahora', "https://invalid.invalid/sin-eventos-en-vivo"]
+prox_l = []
 for e in eventos:
-    e["canales"].sort(key=lambda c: c["orden"])
     c = e["canales"][0]
     loc = e["inicio"].astimezone(ZONA)
     n = len(e["canales"]) - 1
     otros = "" if n == 0 else (" (+1 canal)" if n == 1 else f" (+{n} canales)")
-    p = poster(e["emoji"], e["titulo"], c["nombre"], f"{DIAS[loc.weekday()]} {loc:%d/%m} · {loc:%H:%M}", False, c["logo"], f"prox|{c['url']}|{e['titulo']}|{e['inicio']:%Y%m%d%H%M}")
-    prox_l += entrada(c, GRUPO_PROX, f'{e["emoji"]} {DIAS[loc.weekday()]} {loc:%d/%m %H:%M} · {c["nombre"]}{otros} · {e["titulo"]}', p)
+    prox_l += entrada(c, GRUPO_PROX, f'{e["emoji"]} {DIAS[loc.weekday()]} {loc:%d/%m %H:%M} · {c["nombre"]}{otros} · {e["titulo"]}', evt_id(c, e["titulo"], e["inicio"]))
 
 # --- escribir la lista final (con los tvg-id corregidos) --------------------------------
 resto, i, k = [], 1, 0
@@ -345,9 +591,13 @@ while i < len(lineas):
             ln = re.sub(r'tvg-id="[^"]*"', f'tvg-id="{c["tvgid"]}"', ln, count=1)
     resto.append(ln)
     i += 1
-open(SALIDA, "w", encoding="utf-8").write("\n".join([cabecera] + ahora_l + prox_l + resto) + "\n")
-if Image is not None and os.path.isdir(CARPETA_POSTERS):
+cabecera_salida = cabecera
+if GUIA_OK:
+    u = f"https://raw.githubusercontent.com/{REPO}/{RAMA}/guia_total.xml.gz"
+    cabecera_salida = f'#EXTM3U x-tvg-url="{u}" url-tvg="{u}"'
+open(SALIDA, "w", encoding="utf-8").write("\n".join([cabecera_salida] + ahora_l + prox_l + resto) + "\n")
+if GUIA_OK and Image is not None and os.path.isdir(CARPETA_POSTERS):
     for f in os.listdir(CARPETA_POSTERS):
         if f.endswith(".jpg") and f not in POSTERS_USADOS:
             os.remove(os.path.join(CARPETA_POSTERS, f))
-print(f"LIVE NOW: {len(ahora_l)//2} en vivo | COMING SOON: {len(prox_l)//2} próximos ({AHORA:%Y-%m-%d %H:%M} UTC)")
+print(f"LIVE NOW: {len(vivos)} {'(por confirmar) ' if por_confirmar else ''}en vivo | COMING SOON: {len(eventos)} próximos ({AHORA:%Y-%m-%d %H:%M} UTC)")
