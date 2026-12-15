@@ -64,6 +64,8 @@ jobs:
 
       # LIVE NOW + COMING SOON + guías por nombre + posters
       - name: Generar lista
+        env:
+          POSTER_FORMATO: h   # h = póster horizontal 16:9 (prueba) · v = vertical · off = sin pósters propios
         run: python live_now.py lista_base.m3u lista.m3u
 
       - name: Publicar cambios
@@ -72,5 +74,7 @@ jobs:
           git config user.email "live-now-bot@users.noreply.github.com"
           git add lista.m3u guia_hora.txt reporte_guia.txt
           [ -d posters ] && git add -A posters || true
+          [ -f guia_total.xml.gz ] && git add guia_total.xml.gz || true
+          [ -f escudos_cache.json ] && git add escudos_cache.json || true
           [ -f guia_colombia.xml ] && git add guia_colombia.xml || true
           git diff --cached --quiet || (git commit -m "Actualizar lista" && git pull --rebase -q && git push)
