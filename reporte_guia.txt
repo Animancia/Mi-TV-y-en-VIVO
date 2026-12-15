@@ -1,4 +1,4 @@
-Reporte de guías (2026-12-15 03:22 UTC)
+Reporte de guías (2026-12-15 04:15 UTC)
 
 OK       | Colombia | Caracol TV -> CaracolTV.co (guia_colombia.xml)
 OK       | Colombia | Canal RCN -> CanalRCN.co (guia_colombia.xml)
@@ -170,6 +170,3 @@ OK       | TV Premium | USA Network -> I756.56727.schedulesdirect.org (Latino_gu
 OK       | TV Premium | Warner TV -> I768.16213.schedulesdirect.org (Latino_guide.xml.gz)
 OK       | TV Premium | Multipremier -> I492.18169.schedulesdirect.org (Latino_guide.xml.gz)
 OK       | TV Premium | Sony Movies -> I1000.123692.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Golden Premier -> I378.80804.schedulesdirect.org (Latino_guide.xml.gz)
-AUTO     | TV Premium | Paramount Channel -> Paramount.Channel.co (epg_ripper_CO1.xml.gz)
-OK       | TV Premium | Cine Latino -> I159.15296.schedulesdirect.org (Latino_guide.xml.gz)
