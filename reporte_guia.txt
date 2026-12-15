@@ -1,4 +1,4 @@
-Reporte de guías (2026-12-15 01:40 UTC)
+Reporte de guías (2026-12-15 03:21 UTC)
 
 OK       | Colombia | Caracol TV -> CaracolTV.co (guia_colombia.xml)
 OK       | Colombia | Canal RCN -> CanalRCN.co (guia_colombia.xml)
@@ -99,3 +99,77 @@ SIN GUIA | Música | Memorias Clásica
 SIN GUIA | Música | Memorias Pop
 SIN GUIA | Música | Memorias Salsa
 SIN GUIA | Música | Stingray Pop Mexicano 80's
+OK       | Sports Backup | ESPN 3 HD -> I295.79042.schedulesdirect.org (Latino_guide.xml.gz)
+AUTO     | Sports Backup | DirecTV Sports HD -> DSPORTS.(COL).(DTSC).co (epg_ripper_CO1.xml.gz)
+SIN GUIA | Sports Backup | ESPN Perú HD
+SIN GUIA | Sports Backup | ESPN HD
+OK       | Sports Backup | ESPN Premium HD -> I346.123582.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Sports Backup | ESPN 2 HD
+OK       | Sports Backup | ESPN 4 HD -> I296.121144.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | Sports Backup | ESPN 5 HD -> I298.30392.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | Sports Backup | ESPN 6 HD -> I299.79923.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Sports Backup | ESPN 7 HD
+SIN GUIA | Sports Backup | L1
+SIN GUIA | Sports Backup | Liga UNO Max
+SIN GUIA | Sports Backup | Liga UNO Oficial
+SIN GUIA | Sports Backup | Via X Esports
+OK       | TV Premium | E! Entertainment -> I274.101734.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Lifetime -> I455.90682.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | HBO 2 -> I390.68140.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | A&E -> I7.87004.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | AMC -> I25.90852.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | TV Premium | AMC Series
+OK       | TV Premium | AXN -> I87.72534.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Animal Planet -> I28.18649.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Cinecanal -> I163.70424.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Cinemax -> I173.101730.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Comedy Central -> I198.74906.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Home & Health -> I216.97928.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | De Película -> I207.19736.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Discovery Channel -> I212.96307.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Discovery Science -> I223.110960.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Discovery Theater -> I225.65940.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Discovery Turbo -> I226.107611.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Discovery World -> I228.66488.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Distrito Comedia -> I235.55980.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | El Gourmet -> I279.45910.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Europa Europa -> I306.27741.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | FX -> I354.77617.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Film&Arts -> I322.106731.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Food Network -> I327.91989.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Golden -> I373.16298.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Golden Edge -> I374.16423.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | HBO Family -> I391.34879.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | HBO -> I385.84823.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | HBO Mundi -> I397.69097.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | HBO Pop -> I401.70545.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | HBO Plus -> I399.75537.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | HBO Signature -> I406.74450.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | HBO Xtreme -> I409.34887.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | HGTV -> I415.21257.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | History 2 -> I422.100817.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | History -> I420.70669.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | ID -> I431.109896.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Las Estrellas -> I1004.16461.schedulesdirect.org (Latino_guide.xml.gz)
+AUTO     | TV Premium | Love Nature -> Love.Nature.co (epg_ripper_CO1.xml.gz)
+OK       | TV Premium | Nat Geo -> I503.88533.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Pasiones -> I537.71621.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Sony -> I141.70312.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Space -> I582.66349.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Star Channel -> I584.81785.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Studio Universal -> I678.90605.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | TCM -> I681.19246.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | TLC -> I697.107373.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | TNT -> I700.80807.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | TNT Novelas -> I1002.140027.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | TNT Series -> I706.106709.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Telemundo -> I690.102862.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Tlnovelas -> I699.37232.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | TV Premium | Universal Channel
+OK       | TV Premium | USA Network -> I756.56727.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Warner TV -> I768.16213.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Multipremier -> I492.18169.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Sony Movies -> I1000.123692.schedulesdirect.org (Latino_guide.xml.gz)
+OK       | TV Premium | Golden Premier -> I378.80804.schedulesdirect.org (Latino_guide.xml.gz)
+AUTO     | TV Premium | Paramount Channel -> Paramount.Channel.co (epg_ripper_CO1.xml.gz)
+OK       | TV Premium | Cine Latino -> I159.15296.schedulesdirect.org (Latino_guide.xml.gz)
