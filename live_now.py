@@ -152,7 +152,7 @@ for c in canales:
         if c["tvgid"] and c["tvgid"] in ids:
             c["guia"] = gi
             break
-    if c["guia"] is None and c["nombre"] not in SIN_AUTO and c["grupo"] not in (GRUPO_AHORA, GRUPO_PROX):
+    if c["guia"] is None and c["nombre"] not in SIN_AUTO and not c["nombre"].upper().startswith("ESPN") and c["grupo"] not in (GRUPO_AHORA, GRUPO_PROX):
         for clave in (norm(c["nombre"]), norm(c["tvgname"])):
             hit = por_nombre.get(clave)
             if hit:
@@ -177,7 +177,7 @@ for gi, (url, buf, ids) in enumerate(guias):
     for c in canales:
         if c["guia"] == gi:
             mapa.setdefault(c["tvgid"], []).append(c)
-        elif c["guia"] is None and c["nombre"] not in NO_GUIA:  # sin ID: se intenta por nombre dentro de esta guía (solo para LIVE NOW / COMING SOON)
+        elif c["guia"] is None and c["nombre"] not in NO_GUIA and not c["nombre"].upper().startswith("ESPN"):  # sin ID: se intenta por nombre dentro de esta guía (solo para LIVE NOW / COMING SOON)
             for cid, nombres in ids.items():
                 if norm(c["nombre"]) in nombres:
                     mapa.setdefault(cid, []).append(c)

@@ -197,3 +197,151 @@ http://190.60.39.221:8000/play/a023/index.m3u8
 http://190.60.39.221:8000/play/a024/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Pop Mexicano 80's" tvg-logo="" group-title="Música",Stingray Pop Mexicano 80's
 https://jmp2.uk/plu-6a73b9032cf3064bdf7d3b4e.m3u8
+#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Sports Backup",ESPN 3 HD
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
+#EXTINF:-1 tvg-id="" tvg-name="DirecTV Sports HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Sports Backup",DirecTV Sports HD
+http://181.224.255.210:8001/play/a0s8/index.m3u8?hls
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Perú HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports Backup",ESPN Perú HD
+http://181.224.255.210:8001/play/a0sa/index.m3u8?hls
+#EXTINF:-1 tvg-id="" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Sports Backup",ESPN HD
+http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
+#EXTINF:-1 tvg-id="I346.123582.schedulesdirect.org" tvg-name="ESPN Premium" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="Sports Backup",ESPN Premium HD
+http://181.224.255.210:8001/play/a0pt/index.m3u8?hls
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Sports Backup",ESPN 2 HD
+http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
+#EXTINF:-1 tvg-id="I296.121144.schedulesdirect.org" tvg-name="ESPN 4 Latinoamerica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="Sports Backup",ESPN 4 HD
+http://181.224.255.210:8001/play/a0og/index.m3u8?hls
+#EXTINF:-1 tvg-id="I298.30392.schedulesdirect.org" tvg-name="ESPN 5 Centroamerica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="Sports Backup",ESPN 5 HD
+http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
+#EXTINF:-1 tvg-id="I299.79923.schedulesdirect.org" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-6-lam.png" group-title="Sports Backup",ESPN 6 HD
+http://181.224.255.210:8001/play/a0eq/index.m3u8?hls
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="Sports Backup",ESPN 7 HD
+http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
+#EXTINF:-1 tvg-id="L1.pe" tvg-name="L1" tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="Sports Backup",L1
+http://181.224.255.210:8001/play/a0sb/index.m3u8?hls
+#EXTINF:-1 tvg-id="" tvg-name="Liga UNO Max" tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="Sports Backup",Liga UNO Max
+http://181.224.255.210:8001/play/a0t2/index.m3u8?hls
+#EXTINF:-1 tvg-id="" tvg-name="Liga UNO Oficial" tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="Sports Backup",Liga UNO Oficial
+http://181.224.255.210:8001/play/a0t1/index.m3u8?hls
+#EXTINF:-1 tvg-id="ViaXEsports.cl" tvg-name="Via X Esports" tvg-logo="https://www.viaxesports.com/wp-content/themes/ViaxExports2/img/viaxesports.png" group-title="Sports Backup",Via X Esports
+http://181.224.255.210:8001/play/a0qs/index.m3u8?hls
+#EXTINF:-1 tvg-id="I274.101734.schedulesdirect.org" tvg-name="E! Entertainment TV" tvg-logo="https://i.imgur.com/TWFDkap.png" group-title="TV Premium",E! Entertainment
+http://181.224.255.210:8001/play/a0q3/index.m3u8?hls
+#EXTINF:-1 tvg-id="I455.90682.schedulesdirect.org" tvg-name="Lifetime" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/lifetime-ar.png" group-title="TV Premium",Lifetime
+http://181.224.255.210:8001/play/a0q6/index.m3u8?hls
+#EXTINF:-1 tvg-id="I390.68140.schedulesdirect.org" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-2-lam.png" group-title="TV Premium",HBO 2
+http://181.224.255.210:8001/play/a0sv/index.m3u8?hls
+#EXTINF:-1 tvg-id="I7.87004.schedulesdirect.org" tvg-name="A&E" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/a-and-e-ar.png" group-title="TV Premium",A&E
+http://181.224.255.210:8001/play/a0edfhg/index.m3u8?hls
+#EXTINF:-1 tvg-id="I25.90852.schedulesdirect.org" tvg-name="AMC" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/amc-ar.png" group-title="TV Premium",AMC
+http://181.224.255.210:8001/play/a0f7/index.m3u8?hls
+#EXTINF:-1 tvg-id="AfricanMovieChannelSeries.uk" tvg-name="AMC Series" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/amc-series-lam.png" group-title="TV Premium",AMC Series
+http://181.224.255.210:8001/play/a0qn/index.m3u8?hls
+#EXTINF:-1 tvg-id="I87.72534.schedulesdirect.org" tvg-name="AXN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/axn-ar.png" group-title="TV Premium",AXN
+http://181.224.255.210:8001/play/a0m8/index.m3u8?hls
+#EXTINF:-1 tvg-id="I28.18649.schedulesdirect.org" tvg-name="Animal Planet" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/animal-planet-lam.png" group-title="TV Premium",Animal Planet
+http://181.224.255.210:8001/play/a0lz/index.m3u8?hls
+#EXTINF:-1 tvg-id="I163.70424.schedulesdirect.org" tvg-name="Cinecanal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="TV Premium",Cinecanal
+http://181.224.255.210:8001/play/a0ob/index.m3u8?hls
+#EXTINF:-1 tvg-id="I173.101730.schedulesdirect.org" tvg-name="Cinemax" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cinemax-lam.png" group-title="TV Premium",Cinemax
+http://181.224.255.210:8001/play/a0mk/index.m3u8?hls
+#EXTINF:-1 tvg-id="I198.74906.schedulesdirect.org" tvg-name="Comedy Central" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/comedy-central-ar.png" group-title="TV Premium",Comedy Central
+http://181.224.255.210:8001/play/a0ew/index.m3u8?hls
+#EXTINF:-1 tvg-id="I216.97928.schedulesdirect.org" tvg-name="Discovery Home & Health" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/discovery-home-and-health-hd-lam.png" group-title="TV Premium",Home & Health
+http://181.224.255.210:8001/play/a0nt/index.m3u8?hls
+#EXTINF:-1 tvg-id="I207.19736.schedulesdirect.org" tvg-name="De Pelicula" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/de-pelicula-lam.png" group-title="TV Premium",De Película
+http://181.224.255.210:8001/play/a0qy/index.m3u8?hls
+#EXTINF:-1 tvg-id="I212.96307.schedulesdirect.org" tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/discovery-channel-ar.png" group-title="TV Premium",Discovery Channel
+http://181.224.255.210:8001/play/a0m0/index.m3u8?hls
+#EXTINF:-1 tvg-id="I223.110960.schedulesdirect.org" tvg-name="Discovery Science" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/discovery-science-ar.png" group-title="TV Premium",Discovery Science
+http://181.224.255.210:8001/play/a0mo/index.m3u8?hls
+#EXTINF:-1 tvg-id="I225.65940.schedulesdirect.org" tvg-name="Discovery Theater HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/discovery-theater-hd-lam.png" group-title="TV Premium",Discovery Theater
+http://181.224.255.210:8001/play/a0fc/index.m3u8?hls
+#EXTINF:-1 tvg-id="I226.107611.schedulesdirect.org" tvg-name="Discovery Turbo" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/discovery-turbo-lat.png" group-title="TV Premium",Discovery Turbo
+http://181.224.255.210:8001/play/a0q2/index.m3u8?hls
+#EXTINF:-1 tvg-id="I228.66488.schedulesdirect.org" tvg-name="Discovery World" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/discovery-world-hd-ar.png" group-title="TV Premium",Discovery World
+http://181.224.255.210:8001/play/a0lt/index.m3u8?hls
+#EXTINF:-1 tvg-id="I235.55980.schedulesdirect.org" tvg-name="Distrito Comedia" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/distrito-comedia-lam.png" group-title="TV Premium",Distrito Comedia
+http://181.224.255.210:8001/play/a0r2/index.m3u8?hls
+#EXTINF:-1 tvg-id="I279.45910.schedulesdirect.org" tvg-name="El Gourmet" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/el-gourmet-lam.png" group-title="TV Premium",El Gourmet
+http://181.224.255.210:8001/play/a0ex/index.m3u8?hls
+#EXTINF:-1 tvg-id="I306.27741.schedulesdirect.org" tvg-name="Europa Europa" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/europa-europa-ar.png" group-title="TV Premium",Europa Europa
+http://181.224.255.210:8001/play/a0qx/index.m3u8?hls
+#EXTINF:-1 tvg-id="I354.77617.schedulesdirect.org" tvg-name="FX" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fx-hd-lam.png" group-title="TV Premium",FX
+http://181.224.255.210:8001/play/a0ge/index.m3u8?hls
+#EXTINF:-1 tvg-id="I322.106731.schedulesdirect.org" tvg-name="Film & Arts" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/film-and-arts-lam.png" group-title="TV Premium",Film&Arts
+http://181.224.255.210:8001/play/a0ql/index.m3u8?hls
+#EXTINF:-1 tvg-id="I327.91989.schedulesdirect.org" tvg-name="Food Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/food-network-ar.png" group-title="TV Premium",Food Network
+http://181.224.255.210:8001/play/a0om/index.m3u8?hls
+#EXTINF:-1 tvg-id="I373.16298.schedulesdirect.org" tvg-name="Golden" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-lam.png" group-title="TV Premium",Golden
+http://181.224.255.210:8001/play/a0qv/index.m3u8?hls
+#EXTINF:-1 tvg-id="I374.16423.schedulesdirect.org" tvg-name="Golden Edge" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-edge-lam.png" group-title="TV Premium",Golden Edge
+http://181.224.255.210:8001/play/a0qu/index.m3u8?hls
+#EXTINF:-1 tvg-id="I391.34879.schedulesdirect.org" tvg-name="HBO Family" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-family-lam.png" group-title="TV Premium",HBO Family
+http://181.224.255.210:8001/play/a0nv/index.m3u8?hls
+#EXTINF:-1 tvg-id="I385.84823.schedulesdirect.org" tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-lam.png" group-title="TV Premium",HBO
+http://181.224.255.210:8001/play/a0f161/index.m3u8?hls
+#EXTINF:-1 tvg-id="I397.69097.schedulesdirect.org" tvg-name="HBO Mundi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-mundi-lam.png" group-title="TV Premium",HBO Mundi
+http://181.224.255.210:8001/play/a0rf/index.m3u8?hls
+#EXTINF:-1 tvg-id="I401.70545.schedulesdirect.org" tvg-name="HBO Pop" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-pop-lam.png" group-title="TV Premium",HBO Pop
+http://181.224.255.210:8001/play/a0on/index.m3u8?hls
+#EXTINF:-1 tvg-id="I399.75537.schedulesdirect.org" tvg-name="HBO Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-plus-lam.png" group-title="TV Premium",HBO Plus
+http://181.224.255.210:8001/play/a0qz/index.m3u8?hls
+#EXTINF:-1 tvg-id="I406.74450.schedulesdirect.org" tvg-name="HBO Signature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-signature-lam.png" group-title="TV Premium",HBO Signature
+http://181.224.255.210:8001/play/a0re/index.m3u8?hls
+#EXTINF:-1 tvg-id="I409.34887.schedulesdirect.org" tvg-name="HBO Xtreme" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-xtreme-lam.png" group-title="TV Premium",HBO Xtreme
+http://181.224.255.210:8001/play/a0nw/index.m3u8?hls
+#EXTINF:-1 tvg-id="I415.21257.schedulesdirect.org" tvg-name="HGTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/hgtv-ar.png" group-title="TV Premium",HGTV
+http://181.224.255.210:8001/play/a0mp/index.m3u8?hls
+#EXTINF:-1 tvg-id="I422.100817.schedulesdirect.org" tvg-name="History 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="TV Premium",History 2
+http://181.224.255.210:8001/play/a0qh/index.m3u8?hls
+#EXTINF:-1 tvg-id="I420.70669.schedulesdirect.org" tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png" group-title="TV Premium",History
+http://181.224.255.210:8001/play/a0m1/index.m3u8?hls
+#EXTINF:-1 tvg-id="I431.109896.schedulesdirect.org" tvg-name="ID HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/21/Investigation_Discovery_%28No_Excuse_For_Abuse%29.svg/revision/latest?cb=20261123012003" group-title="TV Premium",ID
+http://181.224.255.210:8001/play/a0m9/index.m3u8?hls
+#EXTINF:-1 tvg-id="I1004.16461.schedulesdirect.org" tvg-name="Las Estrellas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/las-estrellas-mx.png" group-title="TV Premium",Las Estrellas
+http://181.224.255.210:8001/play/a0se/index.m3u8?hls
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/love-nature-es.png" group-title="TV Premium",Love Nature
+http://181.224.255.210:8001/play/a0sr/index.m3u8?hls
+#EXTINF:-1 tvg-id="I503.88533.schedulesdirect.org" tvg-name="National Geographic" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/national-geographic-hd-lam.png" group-title="TV Premium",Nat Geo
+http://181.224.255.210:8001/play/a0m2/index.m3u8?hls
+#EXTINF:-1 tvg-id="I537.71621.schedulesdirect.org" tvg-name="Pasiones TV Latin America" tvg-logo="https://i.imgur.com/BCWbGf9.png" group-title="TV Premium",Pasiones
+http://181.224.255.210:8001/play/a0s0/index.m3u8?hls
+#EXTINF:-1 tvg-id="I141.70312.schedulesdirect.org" tvg-name="Canal Sony" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG003SG9J2.png?lock=720x540" group-title="TV Premium",Sony
+http://181.224.255.210:8001/play/a0oc/index.m3u8?hls
+#EXTINF:-1 tvg-id="I582.66349.schedulesdirect.org" tvg-name="Space" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/space-lam.png" group-title="TV Premium",Space
+http://181.224.255.210:8001/play/a0t4/index.m3u8?hls
+#EXTINF:-1 tvg-id="I584.81785.schedulesdirect.org" tvg-name="Star Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/star-channel-lam.png" group-title="TV Premium",Star Channel
+http://181.224.255.210:8001/play/a0oh/index.m3u8?hls
+#EXTINF:-1 tvg-id="I678.90605.schedulesdirect.org" tvg-name="Studio Universal" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/studio-universal-lam.png" group-title="TV Premium",Studio Universal
+http://181.224.255.210:8001/play/a0sc/index.m3u8?hls
+#EXTINF:-1 tvg-id="I681.19246.schedulesdirect.org" tvg-name="TCM" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tcm-ar.png" group-title="TV Premium",TCM
+http://181.224.255.210:8001/play/a0qw/index.m3u8?hls
+#EXTINF:-1 tvg-id="I697.107373.schedulesdirect.org" tvg-name="TLC" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tlc-int.png" group-title="TV Premium",TLC
+http://181.224.255.210:8001/play/a0mn/index.m3u8?hls
+#EXTINF:-1 tvg-id="I700.80807.schedulesdirect.org" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="TV Premium",TNT
+http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
+#EXTINF:-1 tvg-id="I1002.140027.schedulesdirect.org" tvg-name="TNT Novelas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-novelas-lam.png" group-title="TV Premium",TNT Novelas
+http://181.224.255.210:8001/play/a0lv/index.m3u8?hls
+#EXTINF:-1 tvg-id="I706.106709.schedulesdirect.org" tvg-name="TNT Series" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-series-lam.png" group-title="TV Premium",TNT Series
+http://181.224.255.210:8001/play/a0ls/index.m3u8?hls
+#EXTINF:-1 tvg-id="I690.102862.schedulesdirect.org" tvg-name="Telemundo Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Telemundo_logo_2018.svg/960px-Telemundo_logo_2018.svg.png" group-title="TV Premium",Telemundo
+http://181.224.255.210:8001/play/a0ot/index.m3u8?hls
+#EXTINF:-1 tvg-id="I699.37232.schedulesdirect.org" tvg-name="TLNovelas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tlnovelas-lam.png" group-title="TV Premium",Tlnovelas
+http://181.224.255.210:8001/play/a0qm/index.m3u8?hls
+#EXTINF:-1 tvg-id="UniversalTV.au" tvg-name="Universal Channel" tvg-logo="https://i.imgur.com/jnjvR5f.png" group-title="TV Premium",Universal Channel
+http://181.224.255.210:8001/play/a0lp/index.m3u8?hls
+#EXTINF:-1 tvg-id="I756.56727.schedulesdirect.org" tvg-name="USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/usa-us.png" group-title="TV Premium",USA Network
+http://181.224.255.210:8001/play/a0qt/index.m3u8?hls
+#EXTINF:-1 tvg-id="I768.16213.schedulesdirect.org" tvg-name="Warner Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/warner-channel-lam.png" group-title="TV Premium",Warner TV
+http://181.224.255.210:8001/play/a0od/index.m3u8?hls
+#EXTINF:-1 tvg-id="I492.18169.schedulesdirect.org" tvg-name="Multipremier" tvg-logo="https://i.imgur.com/H3PzGZW.png" group-title="TV Premium",Multipremier
+http://24.152.42.29:8000/play/a06v/index.m3u8?hls
+#EXTINF:-1 tvg-id="I1000.123692.schedulesdirect.org" tvg-name="Sony Movies" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sony-movies-us.png" group-title="TV Premium",Sony Movies
+http://38.211.119.30:50002/play/a0g4/index.m3u8u?hls
+#EXTINF:-1 tvg-id="I378.80804.schedulesdirect.org" tvg-name="Golden Premier" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-premier-lam.png" group-title="TV Premium",Golden Premier
+http://miotv.cc:8080/live/RESTREAMCRUEL/T7464747/187221.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Paramount Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/paramount-channel-hd-int.png" group-title="TV Premium",Paramount Channel
+http://miotv.cc:8080/live/RESTREAMCRUEL/T7464747/187225.m3u8
+#EXTINF:-1 tvg-id="I159.15296.schedulesdirect.org" tvg-name="Cine Latino" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cine-latino-us.png" group-title="TV Premium",Cine Latino
+http://miotv.cc:8080/live/RESTREAMCRUEL/T7464747/187229.m3u8
