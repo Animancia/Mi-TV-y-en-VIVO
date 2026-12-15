@@ -225,7 +225,8 @@ for gi, (url, buf, ids) in enumerate(guias):
 # --- posters de eventos (horizontal por defecto, vertical con POSTER_FORMATO=v) ------------------
 REPO = os.environ.get("GITHUB_REPOSITORY", "Animancia/Mi-TV-y-en-VIVO")
 RAMA = os.environ.get("GITHUB_REF_NAME", "main")
-POSTER_FORMATO = os.environ.get("POSTER_FORMATO", "h").lower()      # h = 16:9 · v = 2:3 · off = sin posters propios
+POSTER_FORMATO = os.environ.get("POSTER_FORMATO", "v").lower()      # arte del programa: v = vertical 2:3 (recomendado) · h = 16:9 · off = sin pósters propios
+POSTER_COMO_LOGO = os.environ.get("POSTER_COMO_LOGO", "0") == "1"   # prueba: usar un póster 16:9 como logo de las entradas de evento
 CARPETA_POSTERS = "posters"
 CACHE_ESCUDOS = "escudos_cache.json"
 POSTERS_USADOS, _IMG = set(), {}
@@ -332,14 +333,15 @@ def _lineas(d, texto, fuente, ancho, maxl):
     return lineas
 
 
-def poster_evento(emoji, competicion, equipos, titulo, canal, logo_url, etiqueta, modo, clave):
+def poster_evento(emoji, competicion, equipos, titulo, canal, logo_url, etiqueta, modo, clave, formato=None):
     """posters/<hash>.jpg: 800x450 (h) o 600x900 (v). modo: 'vivo' | 'prox'. Devuelve la URL pública o ''."""
     global _nuevos
     if Image is None or POSTER_FORMATO == "off":
         return ""
     try:
-        horizontal = POSTER_FORMATO != "v"
-        nombre = hashlib.sha1((POSTER_FORMATO + clave).encode("utf-8")).hexdigest()[:14] + ".jpg"
+        formato = formato or POSTER_FORMATO
+        horizontal = formato != "v"
+        nombre = hashlib.sha1((formato + clave).encode("utf-8")).hexdigest()[:14] + ".jpg"
         ruta = os.path.join(CARPETA_POSTERS, nombre)
         url = f"https://raw.githubusercontent.com/{REPO}/{RAMA}/{CARPETA_POSTERS}/{nombre}"
         POSTERS_USADOS.add(nombre)
@@ -367,19 +369,19 @@ def poster_evento(emoji, competicion, equipos, titulo, canal, logo_url, etiqueta
                 tam, y0 = 190, 78
                 pos = ((local, 110), (visita, W - 110 - tam))
             else:
-                tam, y0 = 250, 150
-                pos = ((local, (W - tam) // 2, 150), (visita, (W - tam) // 2, 555))
+                tam, y0 = 200, 90
+                pos = ((local, (W - tam) // 2, 90), (visita, (W - tam) // 2, 452))
             for p in pos:
                 nom = p[0]
                 x, y = (p[1], y0) if horizontal else (p[1], p[2])
                 e = _escudo_img(nom, dep_api, tam)
                 img.paste(e, (x, y), e)
-                f_n = _fuente(28 if horizontal else 34)
+                f_n = _fuente(28 if horizontal else 32)
                 for i, ln in enumerate(_lineas(d, nom, f_n, (330 if horizontal else W - 70), 2)):
                     cx = x + tam / 2
-                    d.text((cx - d.textlength(ln, font=f_n) / 2, y + tam + 8 + i * 34), ln, font=f_n, fill="white")
+                    d.text((cx - d.textlength(ln, font=f_n) / 2, y + tam + 8 + i * (34 if horizontal else 38)), ln, font=f_n, fill="white")
             f_vs = _fuente(46)
-            vx, vy = (W // 2, y0 + tam // 2 - 10) if horizontal else (W // 2, 452)
+            vx, vy = (W // 2, y0 + tam // 2 - 10) if horizontal else (W // 2, 414)
             d.rounded_rectangle([vx - 60, vy - 34, vx + 60, vy + 34], radius=34, fill=(0, 0, 0, 120))
             d.text((vx - d.textlength("VS", font=f_vs) / 2, vy - 30), "VS", font=f_vs, fill="white")
         else:
@@ -458,6 +460,9 @@ def _xt(d):
     return d.astimezone(dt.timezone.utc).strftime("%Y%m%d%H%M%S +0000")
 
 
+LOGO_EVENTO = {}   # evt-id -> póster 16:9 usado como logo (solo con POSTER_COMO_LOGO=1)
+
+
 def generar_guia_total():
     ids_lista = {}
     for c in canales:
@@ -527,6 +532,10 @@ def generar_guia_total():
         etiqueta = f"{DIAS[loc.weekday()]} {loc:%d/%m} · {loc:%H:%M}"
         p = poster_evento(emoji, comp, equipos, titulo, c["nombre"], c["logo"], etiqueta, modo, f"{eid}|{titulo}")
         n_post += 1 if p else 0
+        if POSTER_COMO_LOGO:
+            pl = poster_evento(emoji, comp, equipos, titulo, c["nombre"], c["logo"], etiqueta, modo, f"{eid}|{titulo}|logo", "h")
+            if pl:
+                LOGO_EVENTO[eid] = pl
         ic = f'<icon src="{_esc(p)}"/>' if p else ""
         x.append(f'<channel id="{eid}"><display-name>{_esc(emoji + " " + c["nombre"] + " · " + titulo)}</display-name><icon src="{_esc(c["logo"])}"/></channel>')
         if modo == "vivo":
@@ -559,7 +568,7 @@ if _busquedas or _nuevos:
 
 # --- armar los grupos --------------------------------------------------------------------
 def entrada(c, grupo, texto, tvgid=None):
-    attrs = f'tvg-id="{tvgid if (tvgid and GUIA_OK) else c["tvgid"]}" tvg-name="{c["nombre"]}" tvg-logo="{c["logo"]}" group-title="{grupo}"'
+    attrs = f'tvg-id="{tvgid if (tvgid and GUIA_OK) else c["tvgid"]}" tvg-name="{c["nombre"]}" tvg-logo="{LOGO_EVENTO.get(tvgid) or c["logo"]}" group-title="{grupo}"'
     return [f"#EXTINF:-1 {attrs},{texto}", c["url"]]
 
 
