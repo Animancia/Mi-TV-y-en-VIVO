@@ -1,59 +1,49 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_colombia.xml,https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_colombia.xml,https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="I717.38683.schedulesdirect.org" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/cd3ece3f3aa031.jpg" group-title="COMING SOON",⚽ Mié 16/12 10:00 · TUDN (+1 canal) · Fútbol central
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
+#EXTINF:-1 tvg-id="" tvg-name="Sin eventos" tvg-logo="" group-title="LIVE NOW",Sin eventos en vivo ahora
+https://invalid.invalid/sin-eventos-en-vivo
+#EXTINF:-1 tvg-id="evt-8097dd602c" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="COMING SOON",⚽ Mié 16/12 10:00 · TUDN (+1 canal) · Fútbol central
 http://181.78.106.127:5000/play/ca025/index.m3u8
-#EXTINF:-1 tvg-id="I298.30392.schedulesdirect.org" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/38b567183e9fa2.jpg" group-title="COMING SOON",⚽ Mié 16/12 14:45 · ESPN 5 (+1 canal) · Fútbol Femenino UEFA Champions League
+#EXTINF:-1 tvg-id="evt-12e70a1044" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Mié 16/12 14:45 · ESPN 5 · Fútbol Femenino UEFA Champions League
 http://190.61.42.218:9000/play/a082/index.m3u8
-#EXTINF:-1 tvg-id="I296.121144.schedulesdirect.org" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/579dea2c49bfab.jpg" group-title="COMING SOON",⚽ Jue 17/12 14:45 · ESPN 4 (+1 canal) · Fútbol UEFA Conference League
+#EXTINF:-1 tvg-id="evt-8bfb12ae07" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",⚽ Jue 17/12 14:45 · ESPN 4 · Fútbol UEFA Conference League
 http://190.61.42.218:9000/play/a07f/index.m3u8
-#EXTINF:-1 tvg-id="I181.72291.schedulesdirect.org" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/5bc422a9259bd8.jpg" group-title="COMING SOON",⚽ Jue 17/12 14:50 · Claro Sports · Fútbol UEFA Conference League
+#EXTINF:-1 tvg-id="evt-637044df21" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",⚽ Jue 17/12 14:50 · Claro Sports · Fútbol UEFA Conference League
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
-#EXTINF:-1 tvg-id="Claro.Sports.1.mx" tvg-name="Claro Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/954265ed596bb1.jpg" group-title="COMING SOON",⚽ Jue 17/12 14:50 · Claro Sports 1 HD · Live: Fútbol UEFA Conference League
+#EXTINF:-1 tvg-id="evt-0e68610ae0" tvg-name="Claro Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-1-lam.png" group-title="COMING SOON",⚽ Jue 17/12 14:50 · Claro Sports 1 HD · Live: Fútbol UEFA Conference League
 http://181.119.215.61:8000/play/a07o/index.m3u8
-#EXTINF:-1 tvg-id="I717.38683.schedulesdirect.org" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/41d6cb4132fe3b.jpg" group-title="COMING SOON",⚽ Jue 17/12 17:00 · TUDN (+1 canal) · Tu pase completo
+#EXTINF:-1 tvg-id="evt-72b381d2f3" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="COMING SOON",⚽ Jue 17/12 17:00 · TUDN (+1 canal) · Tu pase completo
 http://181.78.106.127:5000/play/ca025/index.m3u8
-#EXTINF:-1 tvg-id="I298.30392.schedulesdirect.org" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/9ccefc647fc99e.jpg" group-title="COMING SOON",⚽ Jue 17/12 22:00 · ESPN 5 (+1 canal) · Fútbol Inglés Copa de la Liga
+#EXTINF:-1 tvg-id="evt-8f535e2d17" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Jue 17/12 22:00 · ESPN 5 · Fútbol Inglés Copa de la Liga
 http://190.61.42.218:9000/play/a082/index.m3u8
-#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/7d17b6466a823f.jpg" group-title="COMING SOON",⚽ Vie 18/12 00:00 · ESPN 3 HD · Fútbol Inglés Copa de la Liga
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="I298.30392.schedulesdirect.org" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/4332378733a3f1.jpg" group-title="COMING SOON",⚽ Vie 18/12 10:00 · ESPN 5 (+1 canal) · Fútbol Inglés Copa de la Liga
+#EXTINF:-1 tvg-id="evt-3e29884754" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Vie 18/12 10:00 · ESPN 5 · Fútbol Inglés Copa de la Liga
 http://190.61.42.218:9000/play/a082/index.m3u8
-#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/fe89d788bd5a2b.jpg" group-title="COMING SOON",⚽ Vie 18/12 11:00 · ESPN 3 HD · College Football
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="I296.121144.schedulesdirect.org" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/e6f468de7fc447.jpg" group-title="COMING SOON",⚽ Vie 18/12 14:50 · ESPN 4 (+1 canal) · Fútbol EFL Championship
+#EXTINF:-1 tvg-id="evt-b473f7d0cd" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",⚽ Vie 18/12 14:50 · ESPN 4 · Fútbol EFL Championship
 http://190.61.42.218:9000/play/a07f/index.m3u8
-#EXTINF:-1 tvg-id="I298.30392.schedulesdirect.org" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/67fe4b684081d6.jpg" group-title="COMING SOON",⚽ Vie 18/12 20:00 · ESPN 5 (+1 canal) · Fútbol EFL Championship
+#EXTINF:-1 tvg-id="evt-b38fe5de6b" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Vie 18/12 20:00 · ESPN 5 · Fútbol EFL Championship
 http://190.61.42.218:9000/play/a082/index.m3u8
-#EXTINF:-1 tvg-id="I298.30392.schedulesdirect.org" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/97a60aee83a81a.jpg" group-title="COMING SOON",⚽ Vie 18/12 22:00 · ESPN 5 (+1 canal) · Fútbol Serie A
+#EXTINF:-1 tvg-id="evt-6be6bca5ac" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Vie 18/12 22:00 · ESPN 5 · Fútbol Serie A
 http://190.61.42.218:9000/play/a082/index.m3u8
-#EXTINF:-1 tvg-id="I298.30392.schedulesdirect.org" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/c498cd862f2d95.jpg" group-title="COMING SOON",⚽ Sáb 19/12 00:00 · ESPN 5 (+1 canal) · Fútbol Serie A
+#EXTINF:-1 tvg-id="evt-dd8b706c58" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Sáb 19/12 00:00 · ESPN 5 · Fútbol Serie A
 http://190.61.42.218:9000/play/a082/index.m3u8
-#EXTINF:-1 tvg-id="I287.19158.schedulesdirect.org" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/ed41dbfc99428d.jpg" group-title="COMING SOON",⚽ Sáb 19/12 07:20 · ESPN 2 · Fútbol EFL Championship
+#EXTINF:-1 tvg-id="evt-220e8321d6" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Sáb 19/12 07:20 · ESPN 2 · Fútbol EFL Championship
 http://190.61.42.218:9000/play/a05n/index.m3u8
-#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/79b8d10295ab41.jpg" group-title="COMING SOON",⚽ Sáb 19/12 10:20 · ESPN 3 HD · Fútbol Eredivisie
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="I296.121144.schedulesdirect.org" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/2eeae413fd5ab3.jpg" group-title="COMING SOON",⚽ Sáb 19/12 12:50 · ESPN 4 (+1 canal) · Copa de la Reina
+#EXTINF:-1 tvg-id="evt-c0d2390563" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",⚽ Sáb 19/12 12:50 · ESPN 4 · Copa de la Reina
 http://190.61.42.218:9000/play/a07f/index.m3u8
-#EXTINF:-1 tvg-id="I298.30392.schedulesdirect.org" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/d879b950eab908.jpg" group-title="COMING SOON",⚽ Sáb 19/12 14:30 · ESPN 5 (+1 canal) · Fútbol Serie A
+#EXTINF:-1 tvg-id="evt-a897a13206" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Sáb 19/12 14:30 · ESPN 5 · Fútbol Serie A
 http://190.61.42.218:9000/play/a082/index.m3u8
-#EXTINF:-1 tvg-id="I298.30392.schedulesdirect.org" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/0f94ecc9c0a141.jpg" group-title="COMING SOON",⚽ Sáb 19/12 16:45 · ESPN 5 (+1 canal) · Fútbol Argentino Primera División
+#EXTINF:-1 tvg-id="evt-8772f5c906" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Sáb 19/12 16:45 · ESPN 5 · Fútbol Argentino Primera División
 http://190.61.42.218:9000/play/a082/index.m3u8
-#EXTINF:-1 tvg-id="I338.61704.schedulesdirect.org" tvg-name="Fox Sports" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/897481af15b4bd.jpg" group-title="COMING SOON",⚽ Sáb 19/12 18:00 · Fox Sports · Fútbol Rápido MASL
+#EXTINF:-1 tvg-id="evt-e379399c6e" tvg-name="Fox Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fox-sports-hd-lam.png" group-title="COMING SOON",⚽ Sáb 19/12 18:00 · Fox Sports · Fútbol Rápido MASL
 http://138.59.227.20:8000/play/a085/index.m3u8
-#EXTINF:-1 tvg-id="I506.84532.schedulesdirect.org" tvg-name="NBA TV" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/da9c9e466e5630.jpg" group-title="COMING SOON",🏀 Sáb 19/12 21:00 · NBA TV (+1 canal) · Baloncesto NBA
+#EXTINF:-1 tvg-id="evt-6ab29f14c3" tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="COMING SOON",🏀 Sáb 19/12 21:00 · NBA TV (+1 canal) · Baloncesto NBA
 http://23.237.104.106:8080/USA_NBA/index.m3u8
-#EXTINF:-1 tvg-id="I287.19158.schedulesdirect.org" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/0709c23fecd351.jpg" group-title="COMING SOON",⚽ Dom 20/12 06:20 · ESPN 2 · Fútbol Serie A
+#EXTINF:-1 tvg-id="evt-a4cc776c7d" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Dom 20/12 06:20 · ESPN 2 · Fútbol Serie A
 http://190.61.42.218:9000/play/a05n/index.m3u8
-#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/7396a475877dcb.jpg" group-title="COMING SOON",⚽ Dom 20/12 08:20 · ESPN 3 HD · Fútbol Eredivisie
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="I287.19158.schedulesdirect.org" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/6da37065569a59.jpg" group-title="COMING SOON",⚽ Dom 20/12 08:50 · ESPN 2 · Fútbol Serie A
+#EXTINF:-1 tvg-id="evt-1f9edb62b6" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Dom 20/12 08:50 · ESPN 2 · Fútbol Serie A
 http://190.61.42.218:9000/play/a05n/index.m3u8
-#EXTINF:-1 tvg-id="I181.72291.schedulesdirect.org" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/0b57a3700906ae.jpg" group-title="COMING SOON",⚽ Dom 20/12 10:00 · Claro Sports · Fútbol Griego Superliga
+#EXTINF:-1 tvg-id="evt-cf54037068" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",⚽ Dom 20/12 10:00 · Claro Sports · Fútbol Griego Superliga
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
-#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/028a624d66926d.jpg" group-title="COMING SOON",⚽ Dom 20/12 10:30 · ESPN 3 HD · Fútbol Eredivisie
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/7cf914673ea608.jpg" group-title="COMING SOON",⚽ Dom 20/12 13:50 · ESPN 3 HD · Fútbol Eredivisie
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="I338.61704.schedulesdirect.org" tvg-name="Fox Sports" tvg-logo="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/posters/0b0f2c6e34aa73.jpg" group-title="COMING SOON",⚽ Dom 20/12 16:00 · Fox Sports (+1 canal) · Fútbol Rápido MASL
+#EXTINF:-1 tvg-id="evt-d39b7ae10a" tvg-name="Fox Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fox-sports-hd-lam.png" group-title="COMING SOON",⚽ Dom 20/12 16:00 · Fox Sports (+1 canal) · Fútbol Rápido MASL
 http://138.59.227.20:8000/play/a085/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Colombia",Caracol TV
 http://209.14.98.47:8000/play/CanalCaracol/index.m3u8?hls
@@ -253,32 +243,26 @@ http://190.60.39.221:8000/play/a023/index.m3u8
 http://190.60.39.221:8000/play/a024/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Pop Mexicano 80's" tvg-logo="" group-title="Música",Stingray Pop Mexicano 80's
 https://jmp2.uk/plu-6a73b9032cf3064bdf7d3b4e.m3u8
-#EXTINF:-1 tvg-id="I295.79042.schedulesdirect.org" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Sports Backup",ESPN 3 HD
+#EXTINF:-1 tvg-id="ESPN3.co" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Sports Backup",ESPN 3 HD
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="DSPORTS.(COL).(DTSC).co" tvg-name="DirecTV Sports HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Sports Backup",DirecTV Sports HD
 http://181.224.255.210:8001/play/a0s8/index.m3u8?hls
-#EXTINF:-1 tvg-id="" tvg-name="ESPN Perú HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports Backup",ESPN Perú HD
+#EXTINF:-1 tvg-id="ESPN2.co" tvg-name="ESPN Perú HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports Backup",ESPN Perú HD
 http://181.224.255.210:8001/play/a0sa/index.m3u8?hls
-#EXTINF:-1 tvg-id="" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Sports Backup",ESPN HD
+#EXTINF:-1 tvg-id="ESPN2.co" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Sports Backup",ESPN HD
 http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
 #EXTINF:-1 tvg-id="I346.123582.schedulesdirect.org" tvg-name="ESPN Premium" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="Sports Backup",ESPN Premium HD
 http://181.224.255.210:8001/play/a0pt/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Sports Backup",ESPN 2 HD
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="I296.121144.schedulesdirect.org" tvg-name="ESPN 4 Latinoamerica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="Sports Backup",ESPN 4 HD
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="Sports Backup",ESPN 4 HD
 http://181.224.255.210:8001/play/a0og/index.m3u8?hls
-#EXTINF:-1 tvg-id="I298.30392.schedulesdirect.org" tvg-name="ESPN 5 Centroamerica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="Sports Backup",ESPN 5 HD
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="Sports Backup",ESPN 5 HD
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="I299.79923.schedulesdirect.org" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-6-lam.png" group-title="Sports Backup",ESPN 6 HD
 http://181.224.255.210:8001/play/a0eq/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="Sports Backup",ESPN 7 HD
 http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
-#EXTINF:-1 tvg-id="L1.pe" tvg-name="L1" tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="Sports Backup",L1
-http://181.224.255.210:8001/play/a0sb/index.m3u8?hls
-#EXTINF:-1 tvg-id="" tvg-name="Liga UNO Max" tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="Sports Backup",Liga UNO Max
-http://181.224.255.210:8001/play/a0t2/index.m3u8?hls
-#EXTINF:-1 tvg-id="" tvg-name="Liga UNO Oficial" tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="Sports Backup",Liga UNO Oficial
-http://181.224.255.210:8001/play/a0t1/index.m3u8?hls
 #EXTINF:-1 tvg-id="ViaXEsports.cl" tvg-name="Via X Esports" tvg-logo="https://www.viaxesports.com/wp-content/themes/ViaxExports2/img/viaxesports.png" group-title="Sports Backup",Via X Esports
 http://181.224.255.210:8001/play/a0qs/index.m3u8?hls
 #EXTINF:-1 tvg-id="I274.101734.schedulesdirect.org" tvg-name="E! Entertainment TV" tvg-logo="https://i.imgur.com/TWFDkap.png" group-title="TV Premium",E! Entertainment
