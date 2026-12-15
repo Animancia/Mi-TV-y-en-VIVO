@@ -339,9 +339,3 @@ http://181.224.255.210:8001/play/a0od/index.m3u8?hls
 http://24.152.42.29:8000/play/a06v/index.m3u8?hls
 #EXTINF:-1 tvg-id="I1000.123692.schedulesdirect.org" tvg-name="Sony Movies" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sony-movies-us.png" group-title="TV Premium",Sony Movies
 http://38.211.119.30:50002/play/a0g4/index.m3u8u?hls
-#EXTINF:-1 tvg-id="I378.80804.schedulesdirect.org" tvg-name="Golden Premier" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-premier-lam.png" group-title="TV Premium",Golden Premier
-http://miotv.cc:8080/live/RESTREAMCRUEL/T7464747/187221.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Paramount Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/paramount-channel-hd-int.png" group-title="TV Premium",Paramount Channel
-http://miotv.cc:8080/live/RESTREAMCRUEL/T7464747/187225.m3u8
-#EXTINF:-1 tvg-id="I159.15296.schedulesdirect.org" tvg-name="Cine Latino" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cine-latino-us.png" group-title="TV Premium",Cine Latino
-http://miotv.cc:8080/live/RESTREAMCRUEL/T7464747/187229.m3u8
