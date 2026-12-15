@@ -66,7 +66,7 @@ jobs:
       - name: Generar lista
         env:
           POSTER_FORMATO: v      # arte del programa: v = vertical (encaja en el marco del reproductor) · h = horizontal · off = sin pósters propios
-          POSTER_COMO_LOGO: "1"  # "1" = prueba: usa un póster 16:9 como logo de las entradas de LIVE NOW / COMING SOON
+          POSTER_COMO_LOGO: "0"  # "1" = prueba: usa un póster 16:9 como logo de las entradas de LIVE NOW / COMING SOON
         run: python live_now.py lista_base.m3u lista.m3u
 
       - name: Publicar cambios
