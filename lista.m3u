@@ -1,8 +1,10 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
 #EXTINF:-1 tvg-id="evt-44a73b2c2a" tvg-name="ESPN Premium HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="LIVE NOW",⚽ ESPN Premium HD · Fútbol UEFA Champions League (hasta 11:00)
 http://181.224.255.210:8001/play/a0pt/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-8097dd602c" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="COMING SOON",⚽ Mié 16/12 10:00 · TUDN (+1 canal) · Fútbol central
+#EXTINF:-1 tvg-id="evt-8097dd602c" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="LIVE NOW",⚽ TUDN · Fútbol central (hasta 10:45)
 http://181.78.106.127:5000/play/ca025/index.m3u8
+#EXTINF:-1 tvg-id="evt-12fe7b6ca2" tvg-name="TUDN USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tudn-us.png" group-title="LIVE NOW",⚽ TUDN USA · Fútbol central (hasta 10:45)
+http://181.78.106.127:5000/play/ca036/index.m3u8
 #EXTINF:-1 tvg-id="evt-01e4497196" tvg-name="ESPN Premium HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="COMING SOON",⚽ Mié 16/12 15:30 · ESPN Premium HD · Fútbol Copa de Portugal
 http://181.224.255.210:8001/play/a0pt/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-044bbbb851" tvg-name="ESPN Premium HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="COMING SOON",⚽ Mié 16/12 21:00 · ESPN Premium HD · Fútbol UEFA Champions League
