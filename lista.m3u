@@ -1,7 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Sin eventos" tvg-logo="" group-title="LIVE NOW",Sin eventos en vivo ahora
-https://invalid.invalid/sin-eventos-en-vivo
-#EXTINF:-1 tvg-id="evt-01e4497196" tvg-name="ESPN Premium HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="COMING SOON",⚽ Mié 16/12 15:30 · ESPN Premium HD · Fútbol Copa de Portugal
+#EXTINF:-1 tvg-id="evt-01e4497196" tvg-name="ESPN Premium HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="LIVE NOW",⚽ ESPN Premium HD · Fútbol Copa de Portugal (hasta 17:30)
 http://181.224.255.210:8001/play/a0pt/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-044bbbb851" tvg-name="ESPN Premium HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="COMING SOON",⚽ Mié 16/12 21:00 · ESPN Premium HD · Fútbol UEFA Champions League
 http://181.224.255.210:8001/play/a0pt/index.m3u8?hls
