@@ -225,7 +225,7 @@ for gi, (url, buf, ids) in enumerate(guias):
 # --- posters de eventos (horizontal por defecto, vertical con POSTER_FORMATO=v) ------------------
 REPO = os.environ.get("GITHUB_REPOSITORY", "Animancia/Mi-TV-y-en-VIVO")
 RAMA = os.environ.get("GITHUB_REF_NAME", "main")
-POSTER_FORMATO = os.environ.get("POSTER_FORMATO", "v").lower()      # arte del programa: v = vertical 2:3 (recomendado) · h = 16:9 · off = sin pósters propios
+POSTER_FORMATO = os.environ.get("POSTER_FORMATO", "off").lower()      # arte del programa: v = vertical 2:3 (recomendado) · h = 16:9 · off = sin pósters propios
 POSTER_COMO_LOGO = os.environ.get("POSTER_COMO_LOGO", "0") == "1"   # prueba: usar un póster 16:9 como logo de las entradas de evento
 CARPETA_POSTERS = "posters"
 CACHE_ESCUDOS = "escudos_cache.json"
