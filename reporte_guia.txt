@@ -1,4 +1,4 @@
-Reporte de guías (2026-12-17 23:15 UTC)
+Reporte de guías (2026-12-17 23:30 UTC)
 
 OK       | Colombia | Caracol TV -> CaracolTV.co (guia_colombia.xml)
 OK       | Colombia | Canal RCN -> CanalRCN.co (guia_colombia.xml)
@@ -22,11 +22,10 @@ OK       | Deportes | ESPN HD -> ESPN2.co (guia_colombia.xml)
 SIN GUIA | Deportes | ESPN 2 HD
 OK       | Deportes | ESPN 3 HD -> ESPN3.co (guia_colombia.xml)
 SIN GUIA | Deportes | ESPN 4 HD
-SIN GUIA | Deportes | ESPN 5 HD
+OK       | Deportes | ESPN 5 HD -> I298.30392.schedulesdirect.org (Latino_guide.xml.gz)
 OK       | Deportes | ESPN 6 HD -> I299.79923.schedulesdirect.org (Latino_guide.xml.gz)
 SIN GUIA | Deportes | ESPN 7 HD
-OK       | Deportes | ESPN Perú HD -> ESPN2.co (guia_colombia.xml)
-OK       | Deportes | ESPN Premium HD -> I339.30262.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | ESPN Premium HD
 AUTO     | Deportes | DirecTV Sports HD -> DSPORTS.(COL).(DTSC).co (epg_ripper_CO1.xml.gz)
 SIN GUIA | Deportes | Via X Esports
 AUTO     | Deportes | DSports -> DSPORTS.(COL).(DTSC).co (epg_ripper_CO1.xml.gz)
