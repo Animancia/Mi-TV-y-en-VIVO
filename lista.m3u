@@ -1,12 +1,10 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="evt-637044df21" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="LIVE NOW",⚽ Claro Sports · Fútbol UEFA Conference League (hasta 17:00)
-https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
-#EXTINF:-1 tvg-id="evt-0e68610ae0" tvg-name="Claro Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-1-lam.png" group-title="LIVE NOW",⚽ Claro Sports 1 HD · Live: Fútbol UEFA Conference League (hasta 17:00)
-http://181.119.215.61:8000/play/a07o/index.m3u8
 #EXTINF:-1 tvg-id="evt-4324c67691" tvg-name="ESPN Premium HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="LIVE NOW",⚽ ESPN Premium HD · Fútbol Copa de Portugal (hasta 17:30)
 http://181.224.255.210:8001/play/a0pt/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-72b381d2f3" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="COMING SOON",⚽ Jue 17/12 17:00 · TUDN (+1 canal) · Tu pase completo
+#EXTINF:-1 tvg-id="evt-72b381d2f3" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="LIVE NOW",⚽ TUDN · Tu pase completo (hasta 18:00)
 http://181.78.106.127:5000/play/ca025/index.m3u8
+#EXTINF:-1 tvg-id="evt-164687c7bd" tvg-name="TUDN USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tudn-us.png" group-title="LIVE NOW",⚽ TUDN USA · Tu pase completo (hasta 18:00)
+http://181.78.106.127:5000/play/ca036/index.m3u8
 #EXTINF:-1 tvg-id="evt-6002c094af" tvg-name="ESPN Premium HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="COMING SOON",⚽ Vie 18/12 05:00 · ESPN Premium HD · Fútbol UEFA Champions League
 http://181.224.255.210:8001/play/a0pt/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-233bb299c3" tvg-name="ESPN Premium HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="COMING SOON",⚽ Sáb 19/12 07:30 · ESPN Premium HD · Fútbol EFL Championship
