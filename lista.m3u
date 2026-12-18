@@ -5,6 +5,10 @@ https://invalid.invalid/sin-eventos-en-vivo
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-94f778d3e5" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Vie 18/12 20:00 · ESPN 5 HD · Fútbol EFL Championship
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-ecabed3e96" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="COMING SOON",⚽ Vie 18/12 20:00 · TUDN (+1 canal) · Fútbol central
+http://181.78.106.127:5000/play/ca025/index.m3u8
+#EXTINF:-1 tvg-id="evt-b6e7b2bb5e" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="COMING SOON",⚽ Vie 18/12 20:50 · TUDN (+1 canal) · Fútbol Mexicano Femenino Primera División
+http://181.78.106.127:5000/play/ca025/index.m3u8
 #EXTINF:-1 tvg-id="evt-b0b11ad2c8" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Vie 18/12 22:00 · ESPN 5 HD · Fútbol Serie A
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-7dade7f887" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Sáb 19/12 00:00 · ESPN 5 HD · Fútbol Serie A
@@ -28,6 +32,12 @@ http://181.119.215.61:8000/play/a07o/index.m3u8
 #EXTINF:-1 tvg-id="evt-d39b7ae10a" tvg-name="Fox Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fox-sports-hd-lam.png" group-title="COMING SOON",⚽ Dom 20/12 16:00 · Fox Sports · Fútbol Rápido MASL
 http://138.59.227.20:8000/play/a085/index.m3u8
 #EXTINF:-1 tvg-id="evt-9ee06724a3" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",⚽ Lun 21/12 15:30 · Claro Sports · Fútbol Portugués Primeira Liga
+https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
+#EXTINF:-1 tvg-id="evt-23b762026d" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="COMING SOON",⚽ Mar 22/12 20:00 · TUDN (+1 canal) · Fútbol central
+http://181.78.106.127:5000/play/ca025/index.m3u8
+#EXTINF:-1 tvg-id="evt-fa36e563a0" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="COMING SOON",⚽ Mar 22/12 20:50 · TUDN (+1 canal) · Fútbol Mexicano Femenino Primera División
+http://181.78.106.127:5000/play/ca025/index.m3u8
+#EXTINF:-1 tvg-id="evt-f7630141f4" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",⚽ Mié 23/12 12:50 · Claro Sports · Fútbol Griego Superliga
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Colombia",Caracol TV
 http://209.14.98.47:8000/play/CanalCaracol/index.m3u8?hls
