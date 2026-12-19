@@ -1,8 +1,8 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
+#EXTINF:-1 tvg-id="evt-785eba631a" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · Fútbol Argentino Primera División (hasta 19:45)
+http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-c817d3bc21" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="LIVE NOW",⚽ Win Sports · Once Caldas vs. América de Cali (hasta 18:00)
 http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-785eba631a" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Sáb 19/12 17:15 · ESPN 5 HD · Fútbol Argentino Primera División
-http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-1a5dec9220" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Sáb 19/12 18:00 · Win Sports · Once Caldas vs. América de Cali
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-e379399c6e" tvg-name="Fox Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fox-sports-hd-lam.png" group-title="COMING SOON",⚽ Sáb 19/12 18:00 · Fox Sports · Fútbol Rápido MASL
@@ -131,18 +131,10 @@ http://181.78.21.171:8000/play/a05q/index.m3u8
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-de879606a6" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Vie 25/12 00:00 · Win Sports · Ind. Medellín vs. Internacional de Bogotá
 http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-28d493e1a9" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Vie 25/12 03:00 · Win Sports · Cúcuta Deportivo vs. Ind. Medellín
-http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-d63f45b767" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Vie 25/12 10:00 · ESPN 3 HD · Argentina vs. Australia
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-c663b52ee0" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Vie 25/12 12:00 · ESPN 3 HD · Países Bajos vs. Argentina
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-4ee0d7c31d" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Vie 25/12 12:00 · Win Sports · Atl. Nacional vs. América de Cali
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-17cb373463" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Vie 25/12 22:00 · Win Sports · Inglaterra vs. Croacia
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-08c01238c7" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Sáb 26/12 00:00 · Win Sports · Once Caldas vs. Junior FC
-http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Colombia",Caracol TV
 http://209.14.98.47:8000/play/CanalCaracol/index.m3u8?hls
 #EXTINF:-1 tvg-id="CanalRCN.co" tvg-name="Canal RCN" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Colombia",Canal RCN
