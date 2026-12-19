@@ -71,10 +71,10 @@ def norm(t):
 def deporte(titulo, desc, cats):
     cats = {c.lower().strip() for c in cats}
     texto = f"{titulo} {desc}"
-    if EXCLUIR.search(titulo):
+    if EXCLUIR.search(titulo) or re.search(r"americano|american football|\bnfl\b|\bncaa\b|rugby", f"{titulo} {(desc or '')[:200]}", re.I):
         return None
     sin_cat = not (cats - GENERICAS)
-    if (cats & CAT_FUTBOL or (sin_cat and FUT_PAL.search(titulo))) and PARTIDO.search(texto):
+    if (cats & CAT_FUTBOL or ((sin_cat or re.search(r"\bvs\.?\b", titulo, re.I)) and FUT_PAL.search(titulo + " " + (desc or "")[:200]))) and PARTIDO.search(texto):
         return "⚽"
     if (cats & CAT_BASKET or sin_cat) and re.search(r"\bnba\b", texto, re.I) and re.search(r"\bvs\.?\b|\s@\s|\bat\b|\bcontra\b", texto, re.I):
         return "🏀"
@@ -147,6 +147,12 @@ for gi, (_, _, ids) in enumerate(guias):
     for cid, nombres in ids.items():
         for n in nombres:
             por_nombre.setdefault(n, []).append((gi, cid))
+por_nombre_co = {}   # igual, pero solo con las guías de Colombia (epgshare01 CO1)
+for gi, (url_g, _, ids) in enumerate(guias):
+    if "CO1" in url_g:
+        for cid, nombres in ids.items():
+            for n in nombres:
+                por_nombre_co.setdefault(n, []).append((gi, cid))
 
 # --- resolver el ID de guía de cada canal -------------------------------------------
 for c in canales:
@@ -154,9 +160,10 @@ for c in canales:
         if c["tvgid"] and c["tvgid"] in ids:
             c["guia"] = gi
             break
-    if c["guia"] is None and c["nombre"] not in SIN_AUTO and not c["nombre"].upper().startswith("ESPN") and c["grupo"] not in (GRUPO_AHORA, GRUPO_PROX):
+    if c["guia"] is None and c["nombre"] not in SIN_AUTO and c["grupo"] not in (GRUPO_AHORA, GRUPO_PROX):
+        tabla = por_nombre_co if c["nombre"].upper().startswith("ESPN") else por_nombre   # los ESPN solo con la guía de Colombia
         for clave in (norm(c["nombre"]), norm(c["tvgname"])):
-            hit = por_nombre.get(clave)
+            hit = tabla.get(clave)
             if hit:
                 c["guia"], c["tvgid"], c["auto"] = hit[0][0], hit[0][1], True
                 break
@@ -203,6 +210,10 @@ for gi, (url, buf, ids) in enumerate(guias):
                     repetido = el.find("previously-shown") is not None
                     marca_vivo = el.find("live") is not None or bool(re.search(r"\[LIVE\]|\ben vivo\b|\blive\b", titulo_crudo, re.I))
                     nuevo = el.find("new") is not None or el.find("premiere") is not None or "[NEW]" in titulo_crudo
+                    if re.match(r"\s*revive\b|\s*mira los momentos", desc, re.I):      # mi.tv: resúmenes / repeticiones
+                        repetido = True
+                    elif re.match(r"\s*(vive|sigue)\b", desc, re.I) and not repetido:   # mi.tv: partido en directo
+                        marca_vivo = True
                     en_directo = marca_vivo or (nuevo and not repetido)
                     emoji = deporte(titulo, desc, [x.text or "" for x in el.findall("category")])
                     if emoji and not (en_directo or not SOLO_DIRECTO) and ini <= AHORA and not repetido:
