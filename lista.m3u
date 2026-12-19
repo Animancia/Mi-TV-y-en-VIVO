@@ -1,10 +1,6 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
 #EXTINF:-1 tvg-id="evt-b0b11ad2c8" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · Fútbol Serie A (hasta 00:00)
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-b6e7b2bb5e" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="LIVE NOW",⚽ TUDN · Fútbol Mexicano Femenino Primera División (hasta 23:00)
-http://181.78.106.127:5000/play/ca025/index.m3u8
-#EXTINF:-1 tvg-id="evt-d38889c4da" tvg-name="TUDN USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tudn-us.png" group-title="LIVE NOW",⚽ TUDN USA · Fútbol Mexicano Femenino Primera División (hasta 23:00)
-http://181.78.106.127:5000/play/ca036/index.m3u8
 #EXTINF:-1 tvg-id="evt-7dade7f887" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Sáb 19/12 00:00 · ESPN 5 HD · Fútbol Serie A
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-b0566a8016" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Sáb 19/12 14:30 · ESPN 5 HD · Fútbol Serie A
