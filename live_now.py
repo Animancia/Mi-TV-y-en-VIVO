@@ -50,7 +50,7 @@ GENERICAS = {"", "deportes", "deporte", "sports", "sport"}
 EXCLUIR = re.compile(
     r"resumen|highlights|compact|en 60|paso a paso|inside the nba|the association|sportscenter|noticiero|"
     r"previa|post ?partido|an[aá]lisis|debate|picante|magazine|documental|replay|repetici[oó]n|"
-    r"equipo f|generaci[oó]n f|\bf1[02]\b|kickoff|presi[oó]n alta|weekly|full court|playback|shot clock|gol, gol|acci[oó]n de la nba|americano|american football|\bnfl\b|ncaa|"
+    r"noticias|equipo f|generaci[oó]n f|\bf1[02]\b|kickoff|presi[oó]n alta|weekly|full court|playback|shot clock|gol, gol|acci[oó]n de la nba|"
     r"jugando claro|programa|show|mesa|club|historia|especial|hoy|zona|radio|rueda", re.I)
 PARTIDO = re.compile(r"\bvs\.?\b|\bv\.?\b|jornada|fecha|semifinal|final|cuartos|octavos|partido|encuentro|en vivo|live|^f[uú]tbol\b|^nba\b", re.I)
 FUT_PAL = re.compile(r"f[uú]tbol|liga|copa|premier|champions|libertadores|sudamericana|eliminatorias|bundesliga|serie a|laliga|mls|concacaf|mundial|conmebol", re.I)
@@ -68,11 +68,31 @@ def norm(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
+OTROS_DEPORTES = [   # (emoji, patrón); se revisan antes que el fútbol para que "fútbol americano" sea 🏈
+    ("🏈", r"\bnfl\b|f[uú]tbol americano|american football|\bncaa\b"),
+    ("🎾", r"tenis|tennis|\batp\b|\bwta\b|grand slam|roland garros|wimbledon|us open|australian open|road to australia|copa davis"),
+    ("🥊", r"box(eo|ing)\b|knock ?out|\bufc\b|\bmma\b|\bpfl\b|combate|pelea|lucha libre|\bwwe\b|\baew\b"),
+    ("🏎️", r"f[oó]rmula ?1|\bf1\b|motogp|nascar|indycar|rally|\bwrc\b|automovilismo|supercross|karting"),
+    ("⛳", r"\bgolf\b|pga tour|dp world|\bliv\b"),
+    ("⚾", r"\bmlb\b|b[eé]isbol|baseball"),
+    ("🏒", r"\bnhl\b|hockey"),
+    ("🏉", r"rugby"),
+    ("🏐", r"v[oó]ley|volleyball"),
+    ("🚴", r"ciclismo|tour de france|giro d'italia|vuelta a espa"),
+]
+SOLO_FUTBOL_NBA = os.environ.get("SOLO_FUTBOL_NBA", "0") == "1"   # "1" = como antes: solo fútbol y NBA
+
+
 def deporte(titulo, desc, cats):
     cats = {c.lower().strip() for c in cats}
     texto = f"{titulo} {desc}"
-    if EXCLUIR.search(titulo) or re.search(r"americano|american football|\bnfl\b|\bncaa\b|rugby", f"{titulo} {(desc or '')[:200]}", re.I):
+    if EXCLUIR.search(titulo):
         return None
+    if not SOLO_FUTBOL_NBA:
+        t200 = f"{titulo} {(desc or '')[:200]}"
+        for emoji, pat in OTROS_DEPORTES:
+            if re.search(pat, t200, re.I):
+                return emoji
     sin_cat = not (cats - GENERICAS)
     if (cats & CAT_FUTBOL or ((sin_cat or re.search(r"\bvs\.?\b", titulo, re.I)) and FUT_PAL.search(titulo + " " + (desc or "")[:200]))) and PARTIDO.search(texto):
         return "⚽"
@@ -214,6 +234,12 @@ for gi, (url, buf, ids) in enumerate(guias):
                         repetido = True
                     elif re.match(r"\s*(vive|sigue)\b", desc, re.I) and not repetido:   # mi.tv: partido en directo
                         marca_vivo = True
+                    # guías de epgshare01 (Colombia): no traen marcas; se asume directo salvo que el texto diga repetición/resumen
+                    if "epg_ripper" in url and not marca_vivo and not repetido:
+                        if re.search(r"repetici[oó]n|re-?emisi[oó]n|resumen|mejores momentos|highlights|compacto|replay|lo mejor de", f"{titulo} {desc[:160]}", re.I):
+                            repetido = True
+                        else:
+                            marca_vivo = True
                     en_directo = marca_vivo or (nuevo and not repetido)
                     emoji = deporte(titulo, desc, [x.text or "" for x in el.findall("category")])
                     if emoji and not (en_directo or not SOLO_DIRECTO) and ini <= AHORA and not repetido:
