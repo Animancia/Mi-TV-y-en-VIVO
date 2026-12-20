@@ -1,24 +1,18 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="evt-24636786ec" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",⚽ ESPN 4 HD · Fútbol LaLiga (hasta 00:00)
-http://181.224.255.210:8001/play/a0og/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-5b06f8534b" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · Fútbol Premier League (hasta 00:00)
+#EXTINF:-1 tvg-id="evt-73bd7f1aec" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",⚽ ESPN 3 HD · Manchester City vs. Hull City (hasta 02:00)
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-2d15e6ecbe" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · Copa de la Reina (hasta 02:00)
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-ddf747c6f7" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="LIVE NOW",⚽ ESPN 7 HD · Fútbol Bundesliga (hasta 00:00)
-http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-1af3b3ffd9" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="LIVE NOW",⚽ Win Sports · Once Caldas vs. América de Cali (hasta 01:30)
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-57dddbdd63" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Copa de Francia (hasta 01:00)
 http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-4bc6762172" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",🏈 ESPN 4 HD · Fútbol Americano Universitario (hasta 05:50)
+http://181.224.255.210:8001/play/a0og/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-3727be078c" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="LIVE NOW",🏉 ESPN 7 HD · Rugby Top 14 de Francia (hasta 02:00)
+http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-37931ebaa3" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",🥊 ESPN 2 HD · Boxeo (hasta 00:30)
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-73bd7f1aec" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Dom 20/12 00:00 · ESPN 3 HD · Manchester City vs. Hull City
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-4bc6762172" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",🏈 Dom 20/12 00:00 · ESPN 4 HD · Fútbol Americano Universitario
-http://181.224.255.210:8001/play/a0og/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-2d15e6ecbe" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Dom 20/12 00:00 · ESPN 5 HD · Copa de la Reina
-http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-3727be078c" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",🏉 Dom 20/12 00:00 · ESPN 7 HD · Rugby Top 14 de Francia
-http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-fda0ddc14d" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Dom 20/12 00:30 · ESPN 2 HD · Fútbol LaLiga
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-fd1dfd3d18" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 20/12 01:30 · Win Sports · Lannion FC vs. Le Mans FC
@@ -39,6 +33,14 @@ http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-d26962e62d" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🥊 Dom 20/12 05:00 · ESPN 5 HD · ESPN KnockOut
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-acaecf1e38" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",⚽ Dom 20/12 05:00 · ESPN 7 HD · Fútbol Bundesliga
+http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-1950a72c44" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Dom 20/12 05:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-401efdf044" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Dom 20/12 05:55 · ESPN 2 HD · Fútbol
+http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-3143b48e77" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 20/12 06:20 · ESPN HD · Fiorentina vs. Bologna
+http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-7e46b97a2d" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Lun 21/12 00:00 · ESPN 3 HD · Venezia vs. Monza
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-39a61abe53" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Lun 21/12 00:00 · ESPN 2 HD · Fútbol LaLiga
@@ -164,6 +166,8 @@ http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-c9628e826d" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 14:50 · ESPN HD · Newcastle Utd. vs. Manchester City
 http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-0ec3bc8b0b" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Sáb 26/12 22:00 · Win Sports · Países Bajos vs. Suecia
+http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-28bb3c5480" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 27/12 00:00 · Win Sports · Junior FC vs. América de Cali
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Colombia",Caracol TV
 http://209.14.98.47:8000/play/CanalCaracol/index.m3u8?hls
