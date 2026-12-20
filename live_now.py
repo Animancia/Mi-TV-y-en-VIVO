@@ -101,6 +101,11 @@ def deporte(titulo, desc, cats):
     return None
 
 
+def _t(el, tag):
+    x = el.find(tag)
+    return (x.text or "").strip() if x is not None and x.text else ""
+
+
 def fecha(s):
     s = s.strip()
     d = dt.datetime.strptime(s, "%Y%m%d%H%M%S %z" if " " in s else "%Y%m%d%H%M%S")
@@ -200,6 +205,53 @@ with open("reporte_guia.txt", "w", encoding="utf-8") as f:
 print("reporte_guia.txt:", sum(1 for c in canales if c["guia"] is None), "canales sin guía")
 
 # --- buscar lo que está al aire y lo próximo ------------------------------------------
+
+# --- primera aparición de cada evento (para las guías sin marcas, como epgshare01) -------------------------
+ESTADO_VISTOS = "eventos_vistos.json"
+
+
+def clave_evento(titulo, desc):
+    n = lambda s: re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower())).strip()
+    return hashlib.sha1((n(titulo) + "|" + n(desc)[:160]).encode("utf-8")).hexdigest()[:12]
+
+
+def cargar_primeras():
+    primeras = {}
+    try:
+        for k, v in json.load(open(ESTADO_VISTOS, encoding="utf-8")).items():
+            primeras[k] = dt.datetime.fromisoformat(v)
+    except Exception:  # noqa: BLE001
+        pass
+    for gi, (url_g, buf_g, ids_g) in enumerate(guias):
+        if "epg_ripper" not in url_g:
+            continue
+        mios = {c["tvgid"] for c in canales if c["guia"] == gi}
+        buf_g.seek(0)
+        for ev, el in ET.iterparse(buf_g, events=("end",)):
+            if el.tag == "programme":
+                if el.get("channel") in mios:
+                    try:
+                        ini = fecha(el.get("start"))
+                        t_, d_ = el.find("title"), el.find("desc")
+                        k = clave_evento(t_.text if t_ is not None else "", d_.text if d_ is not None else "")
+                        if k not in primeras or ini < primeras[k]:
+                            primeras[k] = ini
+                    except Exception:  # noqa: BLE001
+                        pass
+                el.clear()
+            elif el.tag == "channel":
+                el.clear()
+        buf_g.seek(0)
+    limite = AHORA - dt.timedelta(days=10)
+    try:
+        json.dump({k: v.isoformat() for k, v in primeras.items() if v > limite}, open(ESTADO_VISTOS, "w", encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        pass
+    return primeras
+
+
+PRIMERAS = cargar_primeras()
+
 en_vivo, proximos, dudosos = {}, {}, {}
 for gi, (url, buf, ids) in enumerate(guias):
     mapa = {}
@@ -212,6 +264,25 @@ for gi, (url, buf, ids) in enumerate(guias):
                     mapa.setdefault(cid, []).append(c)
     if not mapa:
         continue
+    primero = {}   # (canal, título, descripción) -> primera emisión en la guía (solo guías sin marcas de repetición)
+    if "epg_ripper" in url:
+        buf.seek(0)
+        for ev, el in ET.iterparse(buf, events=("end",)):
+            if el.tag == "programme":
+                cid = el.get("channel")
+                if cid in mapa:
+                    try:
+                        ini0 = fecha(el.get("start"))
+                    except Exception:  # noqa: BLE001
+                        ini0 = None
+                    if ini0:
+                        k = (cid, _t(el, "title"), _t(el, "desc")[:100])
+                        if k not in primero or ini0 < primero[k]:
+                            primero[k] = ini0
+                el.clear()
+            elif el.tag == "channel":
+                el.clear()
+        buf.seek(0)
     for ev, el in ET.iterparse(buf, events=("end",)):
         if el.tag == "programme":
             cid = el.get("channel")
@@ -235,9 +306,14 @@ for gi, (url, buf, ids) in enumerate(guias):
                     elif re.match(r"\s*(vive|sigue)\b", desc, re.I) and not repetido:   # mi.tv: partido en directo
                         marca_vivo = True
                     # guías de epgshare01 (Colombia): no traen marcas; se asume directo salvo que el texto diga repetición/resumen
+                    if "epg_ripper" in url and primero.get((cid, _t(el, "title"), desc[:100]), ini) < ini:
+                        repetido = True          # ya se emitió antes en la misma guía: esta es la repetición
                     if "epg_ripper" in url and not marca_vivo and not repetido:
+                        primera = PRIMERAS.get(clave_evento(titulo_crudo, desc))
                         if re.search(r"repetici[oó]n|re-?emisi[oó]n|resumen|mejores momentos|highlights|compacto|replay|lo mejor de", f"{titulo} {desc[:160]}", re.I):
                             repetido = True
+                        elif primera is not None and primera < ini - dt.timedelta(minutes=30):
+                            repetido = True      # ya se emitió antes: esta pasada es una repetición
                         else:
                             marca_vivo = True
                     en_directo = marca_vivo or (nuevo and not repetido)
@@ -486,11 +562,6 @@ for e in sorted(proximos.values(), key=lambda e: e["inicio"]):
 
 # --- guía propia: solo los canales de tu lista + una ficha por cada evento ---------------------
 from xml.sax.saxutils import escape as _esc
-
-
-def _t(el, tag):
-    x = el.find(tag)
-    return (x.text or "").strip() if x is not None and x.text else ""
 
 
 def _xt(d):
