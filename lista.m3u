@@ -1,28 +1,20 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
 #EXTINF:-1 tvg-id="evt-3e782b8c4f" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",⚽ ESPN 2 HD · Fútbol LaLiga (hasta 10:00)
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-1fd2ad1319" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",⚽ ESPN 3 HD · Venezia vs. Monza (hasta 11:00)
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-3ac6dc3504" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",⚽ ESPN 4 HD · Fútbol Eredivisie (hasta 10:30)
 http://181.224.255.210:8001/play/a0og/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-3143b48e77" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="LIVE NOW",⚽ ESPN HD · Fiorentina vs. Bologna (hasta 08:25)
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-05cd3addcb" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="LIVE NOW",⚽ Win Sports · Leiria vs. FC Porto (hasta 08:30)
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-ac81abb670" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",🚴 ESPN 5 HD · Vuelta a España (hasta 08:50)
+#EXTINF:-1 tvg-id="evt-75df82a0cb" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · Fútbol Bundesliga (hasta 11:30)
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-30ddf7b0bf" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 20/12 08:30 · Win Sports · Castanet vs. Marsella
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-35838d0973" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 20/12 08:50 · ESPN HD · Brighton and Hove Albion vs. Ipswich Town
+#EXTINF:-1 tvg-id="evt-35838d0973" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="LIVE NOW",⚽ ESPN HD · Brighton and Hove Albion vs. Ipswich Town (hasta 10:55)
 http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-1fd2ad1319" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Dom 20/12 08:50 · ESPN 3 HD · Venezia vs. Monza
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-4007fc2398" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 20/12 09:00 · Win Sports · Castanet vs. Marsella
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-aaf6b71f71" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="COMING SOON",⚽ Dom 20/12 09:00 · TNT · Fútbol Premier League
+#EXTINF:-1 tvg-id="evt-aaf6b71f71" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="LIVE NOW",⚽ TNT · Fútbol Premier League (hasta 10:55)
 http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-67f80a6382" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Dom 20/12 09:00 · Win Sports+ · Fútbol Copa de Francia
+#EXTINF:-1 tvg-id="evt-4007fc2398" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="LIVE NOW",⚽ Win Sports · Castanet vs. Marsella (hasta 11:00)
+http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-67f80a6382" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Copa de Francia (hasta 11:00)
 http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="evt-75df82a0cb" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Dom 20/12 09:20 · ESPN 5 HD · Fútbol Bundesliga
-http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-cf54037068" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",⚽ Dom 20/12 10:00 · Claro Sports · Fútbol Griego Superliga
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="evt-7ddd76b44e" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Dom 20/12 10:00 · ESPN 2 HD · Fútbol LaLiga
@@ -37,6 +29,20 @@ http://181.224.255.210:8001/play/a0og/index.m3u8?hls
 http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-b94951eb03" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 20/12 11:20 · ESPN HD · Arsenal vs. Manchester Utd.
 http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-8bb95cffb2" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Dom 20/12 11:30 · Win Sports+ · Fútbol Copa de Francia
+http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-7f6c35ad56" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="COMING SOON",🏈 Dom 20/12 12:00 · TUDN (+2 canales) · Más deporte
+http://181.78.106.127:5000/play/ca025/index.m3u8
+#EXTINF:-1 tvg-id="evt-a8cb9194b8" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🏈 Dom 20/12 12:00 · ESPN 5 HD · NFL Live desde México
+http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-491e7333bb" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Dom 20/12 12:15 · ESPN 3 HD · Dep. Alavés vs. Elche
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-6b63db30c0" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",🎾 Dom 20/12 12:45 · ESPN 4 HD · ESPN Tenis
+http://181.224.255.210:8001/play/a0og/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-55feb25297" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",⛳ Dom 20/12 13:00 · Claro Sports · Golf WTGL
+https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
+#EXTINF:-1 tvg-id="evt-7a2537be02" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",🏈 Dom 20/12 13:00 · ESPN 4 HD · NFL RedZone
+http://181.224.255.210:8001/play/a0og/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-7e46b97a2d" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Lun 21/12 00:00 · ESPN 3 HD · Venezia vs. Monza
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-39a61abe53" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Lun 21/12 00:00 · ESPN 2 HD · Fútbol LaLiga
