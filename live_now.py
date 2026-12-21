@@ -185,7 +185,7 @@ for c in canales:
         if c["tvgid"] and c["tvgid"] in ids:
             c["guia"] = gi
             break
-    if c["guia"] is None and c["nombre"] not in SIN_AUTO and c["grupo"] not in (GRUPO_AHORA, GRUPO_PROX):
+    if c["guia"] is None and c["nombre"] not in SIN_AUTO and "(respaldo)" not in c["nombre"] and c["grupo"] not in (GRUPO_AHORA, GRUPO_PROX):
         tabla = por_nombre_co if c["nombre"].upper().startswith("ESPN") else por_nombre   # los ESPN solo con la guía de Colombia
         for clave in (norm(c["nombre"]), norm(c["tvgname"])):
             hit = tabla.get(clave)

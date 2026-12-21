@@ -127,6 +127,24 @@ http://38.187.7.252:8000/play/a03d/index.m3u8
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="I506.84532.schedulesdirect.org" tvg-name="NBA TV International (Spanish)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="Deportes",NBA TV (alterno)
 http://rezofoot.tv/NBATV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN (respaldo)
+http://190.61.42.218:9000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2 (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2 (respaldo)
+http://190.61.42.218:9000/play/a05n/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 3 (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Deportes",ESPN 3 (respaldo)
+http://190.61.42.218:9000/play/a061/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4 (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="Deportes",ESPN 4 (respaldo)
+http://190.61.42.218:9000/play/a07f/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 5 (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="Deportes",ESPN 5 (respaldo)
+http://190.61.42.218:9000/play/a082/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 6 (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-6-lam.png" group-title="Deportes",ESPN 6 (respaldo)
+http://190.61.42.218:9000/play/a062/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 7 (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="Deportes",ESPN 7 (respaldo)
+http://190.61.42.218:9000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Colombia (respaldo)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/ESPN_logo.png" group-title="Deportes",ESPN Colombia (respaldo)
+http://152.231.29.114:8000/play/a0qi/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN México (respaldo)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/ESPN_logo.png" group-title="Deportes",ESPN México (respaldo)
+http://38.224.22.255:8000/play/a078/index.m3u8
 #EXTINF:-1 tvg-id="I427.15969.schedulesdirect.org" tvg-name="HTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/htv-ar.png" group-title="Música",HTV
 http://190.61.42.218:9000/play/a0ax/index.m3u8
 #EXTINF:-1 tvg-id="I478.12712.schedulesdirect.org" tvg-name="MTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/mtv-ar.png" group-title="Música",MTV
