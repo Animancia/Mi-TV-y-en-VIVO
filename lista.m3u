@@ -1,24 +1,16 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="evt-83d19b9cc9" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · Fútbol Premier League (hasta 22:00)
+#EXTINF:-1 tvg-id="evt-aab91dc73e" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",⚽ ESPN 3 HD · Dep. Alavés vs. Elche (hasta 00:00)
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-de4c60583e" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · Fútbol LaLiga (hasta 00:00)
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-b8dad125de" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="LIVE NOW",⚽ Win Sports · Once Caldas vs. América de Cali (hasta 21:30)
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-f0ea93e522" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Copa de Francia (hasta 21:30)
-http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="evt-6c7ca18eb5" tvg-name="Golf Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/golf-channel-ar.png" group-title="LIVE NOW",⛳ Golf Channel · PNC Championship Golf (hasta 22:00)
-http://209.14.98.47:8000/play/a0u4/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-a14c0b7cbb" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",🏈 ESPN 2 HD · NFL Football (hasta 23:30)
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-23dbd88f07" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",🏈 ESPN 4 HD · Fútbol Americano Universitario (hasta 23:00)
 http://181.224.255.210:8001/play/a0og/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-23010e21ff" tvg-name="Azteca Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Aztecadeporteslogo.png" group-title="LIVE NOW",🥊 Azteca Deportes · BKB Bare Knuckle Boxing: Greg Bono vs Jeff Denton (hasta 23:00)
+http://181.78.21.171:8000/play/a00f/index.m3u8
 #EXTINF:-1 tvg-id="evt-89ce2f5c1c" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="LIVE NOW",🥊 ESPN 7 HD · ESPN KnockOut (hasta 23:00)
 http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-23010e21ff" tvg-name="Azteca Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Aztecadeporteslogo.png" group-title="COMING SOON",🥊 Dom 20/12 22:00 · Azteca Deportes · BKB Bare Knuckle Boxing: Greg Bono vs Jeff Denton
-http://181.78.21.171:8000/play/a00f/index.m3u8
-#EXTINF:-1 tvg-id="evt-de4c60583e" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Dom 20/12 22:00 · ESPN 5 HD · Fútbol LaLiga
-http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-aab91dc73e" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Dom 20/12 22:05 · ESPN 3 HD · Dep. Alavés vs. Elche
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-381a7e8d90" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Dom 20/12 22:30 · Win Sports+ · Fútbol Copa de Francia
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-c3695edbdc" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",⚽ Dom 20/12 23:00 · ESPN 7 HD · Fútbol Bundesliga
