@@ -174,7 +174,7 @@ for gi, (_, _, ids) in enumerate(guias):
             por_nombre.setdefault(n, []).append((gi, cid))
 por_nombre_co = {}   # igual, pero solo con las guías de Colombia (epgshare01 CO1)
 for gi, (url_g, _, ids) in enumerate(guias):
-    if "CO1" in url_g:
+    if "CO1" in url_g or "AR1" in url_g:
         for cid, nombres in ids.items():
             for n in nombres:
                 por_nombre_co.setdefault(n, []).append((gi, cid))
@@ -718,3 +718,34 @@ if GUIA_OK and Image is not None and os.path.isdir(CARPETA_POSTERS):
         if f.endswith(".jpg") and f not in POSTERS_USADOS:
             os.remove(os.path.join(CARPETA_POSTERS, f))
 print(f"LIVE NOW: {len(vivos)} {'(por confirmar) ' if por_confirmar else ''}en vivo | COMING SOON: {len(eventos)} próximos ({AHORA:%Y-%m-%d %H:%M} UTC)")
+
+
+# --- diagnóstico opcional: ¿qué canal de qué guía emite esto a esta hora? (BUSCAR="palabra|otra", BUSCAR_FECHA="2026-12-21 06:04" UTC)
+if os.environ.get("BUSCAR"):
+    try:
+        centro = dt.datetime.strptime(os.environ.get("BUSCAR_FECHA", ""), "%Y-%m-%d %H:%M").replace(tzinfo=dt.timezone.utc) if os.environ.get("BUSCAR_FECHA") else AHORA
+        pat_b = re.compile(os.environ["BUSCAR"], re.I)
+        lo_b, hi_b = centro - dt.timedelta(minutes=90), centro + dt.timedelta(minutes=90)
+        lin_b = [f"Búsqueda '{os.environ['BUSCAR']}' alrededor de {centro:%Y-%m-%d %H:%M} UTC (±90 min)", ""]
+        for url_g, buf_g, ids_g in guias:
+            buf_g.seek(0)
+            nombre_g = url_g.rsplit("/", 1)[-1]
+            for ev, el in ET.iterparse(buf_g, events=("end",)):
+                if el.tag == "programme":
+                    try:
+                        a_, b_ = fecha(el.get("start")), fecha(el.get("stop"))
+                    except Exception:  # noqa: BLE001
+                        a_ = b_ = None
+                    if a_ and b_ > lo_b and a_ < hi_b:
+                        tit, dsc = _t(el, "title"), _t(el, "desc")
+                        if pat_b.search(tit + " " + dsc[:300]):
+                            cid_ = el.get("channel")
+                            nom_ = (ids_g.get(cid_) or [""])[0]
+                            lin_b.append(f"{nombre_g} | {cid_} | {nom_} | {a_:%d %H:%M}-{b_:%H:%M} | {tit[:50]} | {dsc[:90]}")
+                    el.clear()
+                elif el.tag == "channel":
+                    el.clear()
+        open("busqueda_guias.txt", "w", encoding="utf-8").write("\n".join(lin_b) + "\n")
+        print(f"busqueda_guias.txt: {len(lin_b) - 2} coincidencias")
+    except Exception as e:  # noqa: BLE001
+        print("! búsqueda:", e)
