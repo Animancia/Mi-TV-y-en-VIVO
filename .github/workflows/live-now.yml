@@ -65,6 +65,8 @@ jobs:
       # LIVE NOW + COMING SOON + guías por nombre + posters
       - name: Generar lista
         env:
+          BUSCAR: "go ahead|ajax"            # diagnóstico: busca estas palabras en todas las guías (déjalo vacío "" para desactivar)
+          BUSCAR_FECHA: "2026-12-21 06:04"   # hora UTC alrededor de la cual buscar (opcional)
           POSTER_FORMATO: off    # pósters propios apagados (el reproductor no los mostró). v = vertical · h = horizontal
           POSTER_COMO_LOGO: "0"  # "1" = prueba: usa un póster 16:9 como logo de las entradas de LIVE NOW / COMING SOON
         run: python live_now.py lista_base.m3u lista.m3u
@@ -74,8 +76,10 @@ jobs:
           git config user.name "live-now-bot"
           git config user.email "live-now-bot@users.noreply.github.com"
           git add lista.m3u guia_hora.txt reporte_guia.txt
+          [ -f busqueda_guias.txt ] && git add busqueda_guias.txt || true
           [ -d posters ] && git add -A posters || true
           [ -f guia_total.xml.gz ] && git add guia_total.xml.gz || true
           [ -f escudos_cache.json ] && git add escudos_cache.json || true
+          [ -f eventos_vistos.json ] && git add eventos_vistos.json || true
           [ -f guia_colombia.xml ] && git add guia_colombia.xml || true
           git diff --cached --quiet || (git commit -m "Actualizar lista" && git pull --rebase -q && git push)
