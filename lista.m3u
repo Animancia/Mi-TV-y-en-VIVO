@@ -1,16 +1,14 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
 #EXTINF:-1 tvg-id="evt-1f6bb5bbb4" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",⚽ ESPN 3 HD · Sassuolo vs. Parma (hasta 21:00)
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-c7833eb811" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",🏈 ESPN 2 HD · NFL Live desde México (hasta 20:00)
+#EXTINF:-1 tvg-id="evt-547f03a7b0" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="LIVE NOW",⛳ Claro Sports · Golf WTGL (hasta 22:00)
+https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
+#EXTINF:-1 tvg-id="evt-feebfc0e70" tvg-name="Claro Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-1-lam.png" group-title="LIVE NOW",⛳ Claro Sports 1 HD · Live: Golf WTGL (hasta 22:00)
+http://181.119.215.61:8000/play/a07o/index.m3u8
+#EXTINF:-1 tvg-id="evt-553b5a98ed" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",🏈 ESPN 2 HD · Fútbol Americano NFL (hasta 23:15)
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-12a3232f7a" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",🏈 ESPN 4 HD · Fútbol Americano Universitario (hasta 22:30)
 http://181.224.255.210:8001/play/a0og/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-547f03a7b0" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",⛳ Lun 21/12 20:00 · Claro Sports · Golf WTGL
-https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
-#EXTINF:-1 tvg-id="evt-553b5a98ed" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",🏈 Lun 21/12 20:00 · ESPN 2 HD · Fútbol Americano NFL
-http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-feebfc0e70" tvg-name="Claro Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-1-lam.png" group-title="COMING SOON",⛳ Lun 21/12 20:00 · Claro Sports 1 HD · Live: Golf WTGL
-http://181.119.215.61:8000/play/a07o/index.m3u8
 #EXTINF:-1 tvg-id="evt-f50634df6c" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Lun 21/12 21:00 · ESPN 5 HD · Fútbol Premier League
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-2db586d935" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Lun 21/12 22:00 · Win Sports · Atl. Bucaramanga vs. Santa Fe
