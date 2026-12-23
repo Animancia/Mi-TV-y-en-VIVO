@@ -1,20 +1,20 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
+#EXTINF:-1 tvg-id="evt-23b762026d" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="LIVE NOW",⚽ TUDN · Fútbol central (hasta 20:50)
+http://181.78.106.127:5000/play/ca025/index.m3u8
+#EXTINF:-1 tvg-id="evt-a39298d50e" tvg-name="TUDN USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tudn-us.png" group-title="LIVE NOW",⚽ TUDN USA · Fútbol central (hasta 20:50)
+http://181.78.106.127:5000/play/ca036/index.m3u8
 #EXTINF:-1 tvg-id="evt-2a6f0d1c60" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="LIVE NOW",⚽ Win Sports · Atl. Nacional vs. Junior FC (hasta 21:00)
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-b0bca71276" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚾ ESPN 5 HD · Béisbol Colombiano Liga Profesional (hasta 22:00)
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-8809281489" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="LIVE NOW",🏈 ESPN 7 HD · NFL Semanal (hasta 20:00)
-http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-74f623e22d" tvg-name="Señal Colombia" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="LIVE NOW",⚾ Señal Colombia · Leones vs. Caimanes (hasta 23:30)
+http://190.61.42.218:9000/play/a04s/index.m3u8
+#EXTINF:-1 tvg-id="evt-c9535f60cc" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="LIVE NOW",⛳ Claro Sports · Golf WTGL (hasta 22:00)
+https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
+#EXTINF:-1 tvg-id="evt-f8085f1158" tvg-name="Claro Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-1-lam.png" group-title="LIVE NOW",⛳ Claro Sports 1 HD · Live: Golf WTGL (hasta 22:00)
+http://181.119.215.61:8000/play/a07o/index.m3u8
 #EXTINF:-1 tvg-id="evt-a8c1480789" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",🏒 ESPN 3 HD · Toronto Maple Leafs vs. Detroit Red Wings (hasta 21:30)
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-c9535f60cc" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",⛳ Mar 22/12 20:00 · Claro Sports · Golf WTGL
-https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
-#EXTINF:-1 tvg-id="evt-23b762026d" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="COMING SOON",⚽ Mar 22/12 20:00 · TUDN (+1 canal) · Fútbol central
-http://181.78.106.127:5000/play/ca025/index.m3u8
-#EXTINF:-1 tvg-id="evt-f8085f1158" tvg-name="Claro Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-1-lam.png" group-title="COMING SOON",⛳ Mar 22/12 20:00 · Claro Sports 1 HD · Live: Golf WTGL
-http://181.119.215.61:8000/play/a07o/index.m3u8
-#EXTINF:-1 tvg-id="evt-74f623e22d" tvg-name="Señal Colombia" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="COMING SOON",⚾ Mar 22/12 20:30 · Señal Colombia · Leones vs. Caimanes
-http://190.61.42.218:9000/play/a04s/index.m3u8
 #EXTINF:-1 tvg-id="evt-fa36e563a0" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="COMING SOON",⚽ Mar 22/12 20:50 · TUDN (+1 canal) · Fútbol Mexicano Femenino Primera División
 http://181.78.106.127:5000/play/ca025/index.m3u8
 #EXTINF:-1 tvg-id="evt-16313bd8b0" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Mar 22/12 21:30 · ESPN 3 HD · Vegas Golden Knights vs. Anaheim Ducks
