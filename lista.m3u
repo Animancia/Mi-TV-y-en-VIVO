@@ -1,9 +1,7 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
 #EXTINF:-1 tvg-id="evt-4ec71d9919" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Colombiano Segunda División (hasta 19:00)
 http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="evt-44e81546ec" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",🏉 ESPN 4 HD · Rugby de Francia (hasta 18:30)
-http://181.224.255.210:8001/play/a0og/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-85ffd209b7" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",⛳ Mié 23/12 18:30 · Claro Sports · El golf es Claro
+#EXTINF:-1 tvg-id="evt-85ffd209b7" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="LIVE NOW",⛳ Claro Sports · El golf es Claro (hasta 19:00)
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="evt-5db790b390" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 23/12 19:00 · Win Sports · Atl. Bucaramanga vs. Santa Fe
 http://181.78.21.171:8000/play/a05q/index.m3u8
@@ -19,6 +17,8 @@ http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 http://181.224.255.210:8001/play/a0og/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-a4effa4594" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 23/12 22:00 · Win Sports · Irak vs. Noruega
 http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-d328a568cc" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",⛳ Mié 23/12 22:00 · ESPN 4 HD · Golf
+http://181.224.255.210:8001/play/a0og/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-9484a3f1cc" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Mié 23/12 22:00 · ESPN 5 HD · Nations Championship 2026
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-d295c0ce30" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Jue 24/12 00:00 · Win Sports · Atl. Bucaramanga vs. Alianza FC
@@ -31,24 +31,24 @@ http://152.231.29.130:8000/play/a0c3/index.m3u8
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-4078a92c0a" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Jue 24/12 03:00 · Win Sports · Águilas Doradas vs. Cúcuta Deportivo
 http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-2b0b8c4ea6" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Jue 24/12 03:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-e0a64b81ec" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🎾 Jue 24/12 05:00 · ESPN 5 HD · Campeonato de Wimbledon 2026
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-062ada49ad" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Jue 24/12 05:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-8b7996446b" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",🏎️ Jue 24/12 06:00 · ESPN 7 HD · Campeonato Mundial de MotoGP
 http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-107db421b2" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🏎️ Jue 24/12 08:00 · ESPN 5 HD · Campeonato Mundial de MotoGP
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-6d3000ee59" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",🥊 Jue 24/12 08:00 · ESPN 7 HD · ESPN KnockOut
+http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-d36b018576" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Jue 24/12 08:00 · Win Sports+ · Copa Mundial de la FIFA 2026
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-482b5184e3" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🏎️ Jue 24/12 09:00 · ESPN 5 HD · Campeonato Mundial de MotoGP
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-46d3a7e886" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🏎️ Jue 24/12 10:00 · ESPN 5 HD · Campeonato Mundial de MotoGP
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-27ab6cea43" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",🥊 Jue 24/12 10:00 · ESPN 7 HD · ESPN KnockOut
-http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-c61c1b85a2" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🏎️ Jue 24/12 11:00 · ESPN 5 HD · Campeonato Mundial de MotoGP
-http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-cd84264f47" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Jue 24/12 12:00 · Win Sports · Dep. Pereira vs. Junior FC
-http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-7e20ff348d" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Vie 25/12 00:00 · ESPN 3 HD · Países Bajos vs. Argentina
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-de879606a6" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Vie 25/12 00:00 · Win Sports · Ind. Medellín vs. Internacional de Bogotá
@@ -57,9 +57,15 @@ http://181.78.21.171:8000/play/a05q/index.m3u8
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-28d493e1a9" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Vie 25/12 03:00 · Win Sports · Cúcuta Deportivo vs. Ind. Medellín
 http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-ac11bf2216" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Vie 25/12 03:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-55f1bce582" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🎾 Vie 25/12 05:00 · ESPN 5 HD · Tenis US Open 2026
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-25e48473ed" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Vie 25/12 05:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-2b9da01e9b" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",⚽ Vie 25/12 07:00 · ESPN 7 HD · Fútbol CONMEBOL Copa Sudamericana
+http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-725efd0444" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",🎾 Vie 25/12 08:00 · ESPN 7 HD · Australian Open 2026 Official Film: The Score
 http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-dd1cbfe044" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",🎾 Vie 25/12 09:00 · ESPN 7 HD · Roland-Garros 2026
 http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
@@ -71,38 +77,34 @@ http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-c663b52ee0" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Vie 25/12 12:00 · ESPN 3 HD · Países Bajos vs. Argentina
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-4ee0d7c31d" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Vie 25/12 12:00 · Win Sports · Atl. Nacional vs. América de Cali
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-fd55b621c3" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🏈 Vie 25/12 12:00 · ESPN 5 HD · NFL Live desde México
-http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-24754d5c78" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Vie 25/12 17:00 · ESPN 2 HD · Baloncesto NBA
-http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-08c01238c7" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Sáb 26/12 00:00 · Win Sports · Once Caldas vs. Junior FC
 http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-ab68230f33" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 26/12 01:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-53ec9e1938" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 02:00 · ESPN 7 HD · Premier Padel
+http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-2426acf0b3" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Sáb 26/12 03:00 · Win Sports · Deportes Tolima vs. Once Caldas
 http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-157d63e54f" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 03:00 · ESPN 7 HD · Premier Padel
+http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-6d4eee7fd8" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 26/12 03:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-c152630dd3" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 04:00 · ESPN 7 HD · Premier Padel
+http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-b19753d1bf" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 26/12 05:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-cbdcfe5fbe" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",🎾 Sáb 26/12 06:00 · ESPN 7 HD · Premier Padel
+http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-70996ba888" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 07:20 · ESPN HD · Aston Villa vs. Leeds Utd.
 http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-de2b0bb14c" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 07:20 · ESPN 5 HD · Fútbol EFL Championship
+http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-179b1a3cb4" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="COMING SOON",⚽ Sáb 26/12 07:30 · TNT · Fútbol Premier League
 http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-5fe386e546" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 09:50 · ESPN HD · Everton vs. Sunderland
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-8f954e748c" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="COMING SOON",⚽ Sáb 26/12 10:00 · TNT · Fútbol Premier League
-http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-ac2412c68f" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏉 Sáb 26/12 12:00 · ESPN 3 HD · Francia vs. Sudáfrica
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-424b951dbe" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Sáb 26/12 12:00 · Win Sports · Internacional de Bogotá vs. Dep. Cali
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-24c5d9ff64" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 12:20 · ESPN HD · Hull City vs. Liverpool
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-c9628e826d" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 14:50 · ESPN HD · Newcastle Utd. vs. Manchester City
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-75ffec9ef2" tvg-name="PX Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/px-sports-ar.png" group-title="COMING SOON",🥊 Sáb 26/12 20:30 · PX Sports · Total Combat
-http://187.245.231.227:8000/play/a0si/index.m3u8
-#EXTINF:-1 tvg-id="evt-eaefab7563" tvg-name="Señal Colombia" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="COMING SOON",⚾ Sáb 26/12 21:00 · Señal Colombia · Caimanes vs. Leones
-http://190.61.42.218:9000/play/a04s/index.m3u8
-#EXTINF:-1 tvg-id="evt-0ec3bc8b0b" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Sáb 26/12 22:00 · Win Sports · Países Bajos vs. Suecia
-http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-9de7c536ec" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",🎾 Sáb 26/12 08:00 · ESPN 4 HD · Tenis ATP
+http://181.224.255.210:8001/play/a0og/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-eda6d164da" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 08:00 · ESPN 7 HD · Nations Championship 2026
+http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-28bb3c5480" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 27/12 00:00 · Win Sports · Junior FC vs. América de Cali
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-6c0e16b07d" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 27/12 03:00 · Win Sports · Dep. Pereira vs. Dep. Pasto
