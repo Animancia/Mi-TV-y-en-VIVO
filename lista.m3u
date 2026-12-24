@@ -91,8 +91,8 @@ http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-cbdcfe5fbe" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",🎾 Sáb 26/12 06:00 · ESPN 7 HD · Premier Padel
 http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-70996ba888" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 07:20 · ESPN HD · Aston Villa vs. Leeds Utd.
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-9919f646c6" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 07:20 · ESPN HD · Aston Villa vs. Leeds Utd.
+http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="evt-de2b0bb14c" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 07:20 · ESPN 5 HD · Fútbol EFL Championship
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-179b1a3cb4" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="COMING SOON",⚽ Sáb 26/12 07:30 · TNT · Fútbol Premier League
@@ -105,18 +105,18 @@ http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-6c0e16b07d" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 27/12 03:00 · Win Sports · Dep. Pereira vs. Dep. Pasto
 http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-bb219baa63" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 27/12 08:50 · ESPN HD · Coventry City vs. Chelsea
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-0a44428753" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 27/12 11:20 · ESPN HD · Manchester Utd. vs. Nottingham Forest
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-b6d6ebbbcf" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 27/12 08:50 · ESPN HD · Coventry City vs. Chelsea
+http://190.61.42.218:9000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="evt-b31efb6c12" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 27/12 11:20 · ESPN HD · Manchester Utd. vs. Nottingham Forest
+http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="evt-4b5117a11e" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="COMING SOON",⚽ Dom 27/12 11:30 · TNT · English Premier League
 http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-a4dfd790d3" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png" group-title="COMING SOON",🏈 Dom 27/12 12:00 · TUDN (+2 canales) · Más deporte
 http://181.78.106.127:5000/play/ca025/index.m3u8
 #EXTINF:-1 tvg-id="evt-a2cb439629" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",⛳ Dom 27/12 13:00 · Claro Sports · TGL Golf
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
-#EXTINF:-1 tvg-id="evt-a9e3e2fca6" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 27/12 13:50 · ESPN HD · Crystal Palace vs. Arsenal
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-1cf95a1d33" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 27/12 13:50 · ESPN HD · Crystal Palace vs. Arsenal
+http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="evt-0649541b6f" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",⛳ Dom 27/12 15:00 · Claro Sports · TGL Golf
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="evt-1769966ef6" tvg-name="Fox Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fox-sports-hd-lam.png" group-title="COMING SOON",⚽ Dom 27/12 19:30 · Fox Sports · Fútbol Rápido MASL
@@ -147,8 +147,8 @@ http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-99e2d21c02" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Mar 29/12 12:00 · ESPN 3 HD · Países Bajos vs. Argentina
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-b10584afe3" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Mar 29/12 15:00 · ESPN HD · Everton vs. Manchester City
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-06cca1016f" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Mar 29/12 15:00 · ESPN HD · Everton vs. Manchester City
+http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="evt-cc946bdb47" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Mar 29/12 22:00 · ESPN 3 HD · Toronto Maple Leafs vs. Anaheim Ducks
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Colombia",Caracol TV
@@ -188,7 +188,7 @@ http://190.61.42.218:9000/play/a07c/index.m3u8
 #EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co" tvg-name="La Kalle" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Colombia",La Kalle
 http://190.61.42.218:9000/play/a04j/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.co" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN HD
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
+http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.2.co" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2 HD
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 #EXTINF:-1 tvg-id="ESPN3.co" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Deportes",ESPN 3 HD
@@ -280,7 +280,7 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="I506.84532.schedulesdirect.org" tvg-name="NBA TV International (Spanish)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="Deportes",NBA TV (alterno)
 http://rezofoot.tv/NBATV/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN (respaldo)
-http://190.61.42.218:9000/play/a05t/index.m3u8
+http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2 (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2 (respaldo)
 http://190.61.42.218:9000/play/a05n/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 3 (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Deportes",ESPN 3 (respaldo)
