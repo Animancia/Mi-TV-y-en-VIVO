@@ -36,7 +36,7 @@ http://190.61.42.218:9000/play/a07c/index.m3u8
 #EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co" tvg-name="La Kalle" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Colombia",La Kalle
 http://190.61.42.218:9000/play/a04j/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.co" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN HD
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
+http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2 HD
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 #EXTINF:-1 tvg-id="ESPN3.co" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Deportes",ESPN 3 HD
@@ -128,7 +128,7 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="I506.84532.schedulesdirect.org" tvg-name="NBA TV International (Spanish)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="Deportes",NBA TV (alterno)
 http://rezofoot.tv/NBATV/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN (respaldo)
-http://190.61.42.218:9000/play/a05t/index.m3u8
+http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2 (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2 (respaldo)
 http://190.61.42.218:9000/play/a05n/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 3 (respaldo)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="Deportes",ESPN 3 (respaldo)
