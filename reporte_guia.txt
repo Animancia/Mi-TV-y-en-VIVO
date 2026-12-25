@@ -1,4 +1,4 @@
-Reporte de guías (2026-12-25 18:21 UTC)
+Reporte de guías (2026-12-25 19:14 UTC)
 
 OK       | Colombia | Caracol TV -> CaracolTV.co (guia_colombia.xml)
 OK       | Colombia | Canal RCN -> CanalRCN.co (guia_colombia.xml)
@@ -23,7 +23,7 @@ AUTO     | Deportes | ESPN 2 HD -> ESPN.2.co (epg_ripper_CO1.xml.gz)
 OK       | Deportes | ESPN 3 HD -> ESPN3.co (guia_colombia.xml)
 AUTO     | Deportes | ESPN 4 HD -> ESPN.4.co (epg_ripper_CO1.xml.gz)
 AUTO     | Deportes | ESPN 5 HD -> ESPN.5.co (epg_ripper_CO1.xml.gz)
-OK       | Deportes | ESPN 6 HD -> I299.79923.schedulesdirect.org (Latino_guide.xml.gz)
+AUTO     | Deportes | ESPN 6 HD -> ESPN.6.HD.co (epg_ripper_CO1.xml.gz)
 AUTO     | Deportes | ESPN 7 HD -> ESPN.7.HD.co (epg_ripper_CO1.xml.gz)
 SIN GUIA | Deportes | ESPN Premium HD
 AUTO     | Deportes | DirecTV Sports HD -> DSPORTS.(COL).(DTSC).co (epg_ripper_CO1.xml.gz)
@@ -32,38 +32,38 @@ AUTO     | Deportes | DSports -> DSPORTS.(COL).(DTSC).co (epg_ripper_CO1.xml.gz)
 AUTO     | Deportes | DSports Plus -> DSPORTS.+(DTS+).co (epg_ripper_CO1.xml.gz)
 AUTO     | Deportes | Win Sports+ -> Win.Sports+.co (epg_ripper_CO1.xml.gz)
 SIN GUIA | Deportes | TNT Sports
-OK       | Deportes | Golf Channel -> I382.14899.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | Golf Channel
 AUTO     | Deportes | DSports 2 -> DSPORTS.2.(DTS2).co (epg_ripper_CO1.xml.gz)
-OK       | Deportes | Fox Sports -> I338.61704.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | Fox Sports
 SIN GUIA | Deportes | beIN Sports Xtra en Español
-OK       | Deportes | Claro Sports -> I181.72291.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | Claro Sports
 SIN GUIA | Deportes | Pluto TV Deportes
 AUTO     | Deportes | Claro Sports 1 HD -> Claro.Sports.1.mx (epg_ripper_MX1.xml.gz)
-OK       | Deportes | Claro Sports 2 HD -> I1028.118937.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | Deportes | TUDN -> I717.38683.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | Claro Sports 2 HD
+SIN GUIA | Deportes | TUDN
 SIN GUIA | Deportes | Pluto TV Fútbol
 OK       | Deportes | Win Sports -> WinSports.co (guia_colombia.xml)
-OK       | Deportes | Azteca Deportes -> I95.142411.schedulesdirect.org (Latino_guide.xml.gz)
+AUTO     | Deportes | Azteca Deportes -> AZTECA.DEPORTES.mx (epg_ripper_MX1.xml.gz)
 SIN GUIA | Deportes | Claro Sports 3 HD
 SIN GUIA | Deportes | El Canal del Fútbol (ECDF)
 SIN GUIA | Deportes | FIFA+
-OK       | Deportes | FOX SPORTS 3 HD -> I343.112239.schedulesdirect.org (Latino_guide.xml.gz)
+AUTO     | Deportes | FOX SPORTS 3 HD -> FOX.Sports.3.HD(FXS3HD).co (epg_ripper_CO1.xml.gz)
 SIN GUIA | Deportes | ITV Deportes
 SIN GUIA | Deportes | Movistar Deportes
 SIN GUIA | Deportes | MOVISTAR LA LIGA
 SIN GUIA | Deportes | NFL Channel
 SIN GUIA | Deportes | PFL MMA
 SIN GUIA | Deportes | Pluto TV E-Sports
-OK       | Deportes | PX Sports -> I548.72625.schedulesdirect.org (Latino_guide.xml.gz)
+AUTO     | Deportes | PX Sports -> PX.Sports.HD(PXSHD).co (epg_ripper_CO1.xml.gz)
 SIN GUIA | Deportes | SKY BUNDESLIGA
 SIN GUIA | Deportes | Sky Sports La Liga
 SIN GUIA | Deportes | Tigo Sports HD
 SIN GUIA | Deportes | TNT Sports Premium
-AUTO     | Deportes | TUDN USA -> I717.38683.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | TUDN USA
 SIN GUIA | Deportes | TyC Sports Internacional
 AUTO     | Deportes | DSports (alterno) -> DSPORTS.(COL).(DTSC).co (epg_ripper_CO1.xml.gz)
-OK       | Deportes | NBA TV -> I506.84532.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | Deportes | NBA TV (alterno) -> I506.84532.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Deportes | NBA TV
+SIN GUIA | Deportes | NBA TV (alterno)
 SIN GUIA | Deportes | ESPN (respaldo)
 SIN GUIA | Deportes | ESPN 2 (respaldo)
 SIN GUIA | Deportes | ESPN 3 (respaldo)
@@ -73,13 +73,13 @@ SIN GUIA | Deportes | ESPN 6 (respaldo)
 SIN GUIA | Deportes | ESPN 7 (respaldo)
 SIN GUIA | Deportes | ESPN Colombia (respaldo)
 SIN GUIA | Deportes | ESPN México (respaldo)
-OK       | Música | HTV -> I427.15969.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | Música | MTV -> I478.12712.schedulesdirect.org (Latino_guide.xml.gz)
+AUTO     | Música | HTV -> HTV.co (epg_ripper_CO1.xml.gz)
+AUTO     | Música | MTV -> MTV.co (epg_ripper_CO1.xml.gz)
 SIN GUIA | Música | MTV Flow Latino
 SIN GUIA | Música | Vevo Latino
-OK       | Música | Telehit -> I687.15211.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | Música | Telehit Música -> I688.15210.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | Música | Bandamax -> I108.18101.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | Música | Telehit
+SIN GUIA | Música | Telehit Música
+SIN GUIA | Música | Bandamax
 SIN GUIA | Música | Claro Música TV
 SIN GUIA | Música | Radionica
 SIN GUIA | Música | Radiola TV
@@ -109,60 +109,60 @@ SIN GUIA | Música | Memorias Clásica
 SIN GUIA | Música | Memorias Pop
 SIN GUIA | Música | Memorias Salsa
 SIN GUIA | Música | Stingray Pop Mexicano 80's
-OK       | TV Premium | E! Entertainment -> I274.101734.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Lifetime -> I455.90682.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | HBO 2 -> I390.68140.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | A&E -> I7.87004.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | AMC -> I25.90852.schedulesdirect.org (Latino_guide.xml.gz)
+AUTO     | TV Premium | E! Entertainment -> E!.Entertainment.TV.co (epg_ripper_CO1.xml.gz)
+SIN GUIA | TV Premium | Lifetime
+AUTO     | TV Premium | HBO 2 -> HBO.2.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | A&E -> A&E.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | AMC -> AMC.co (epg_ripper_CO1.xml.gz)
 SIN GUIA | TV Premium | AMC Series
-OK       | TV Premium | AXN -> I87.72534.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Animal Planet -> I28.18649.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Cinecanal -> I163.70424.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Cinemax -> I173.101730.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Comedy Central -> I198.74906.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Home & Health -> I216.97928.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | De Película -> I207.19736.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Discovery Channel -> I212.96307.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Discovery Science -> I223.110960.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Discovery Theater -> I225.65940.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Discovery Turbo -> I226.107611.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Discovery World -> I228.66488.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Distrito Comedia -> I235.55980.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | El Gourmet -> I279.45910.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Europa Europa -> I306.27741.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | FX -> I354.77617.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Film&Arts -> I322.106731.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Food Network -> I327.91989.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Golden -> I373.16298.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Golden Edge -> I374.16423.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | HBO Family -> I391.34879.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | HBO -> I385.84823.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | HBO Mundi -> I397.69097.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | HBO Pop -> I401.70545.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | HBO Plus -> I399.75537.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | HBO Signature -> I406.74450.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | HBO Xtreme -> I409.34887.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | HGTV -> I415.21257.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | History 2 -> I422.100817.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | History -> I420.70669.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | ID -> I431.109896.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Las Estrellas -> I1004.16461.schedulesdirect.org (Latino_guide.xml.gz)
+AUTO     | TV Premium | AXN -> AXN.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Animal Planet -> Animal.Planet.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Cinecanal -> Cinecanal.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Cinemax -> Cinemax.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Comedy Central -> Comedy.Central.co (epg_ripper_CO1.xml.gz)
+SIN GUIA | TV Premium | Home & Health
+SIN GUIA | TV Premium | De Película
+AUTO     | TV Premium | Discovery Channel -> Discovery.Channel.co (epg_ripper_CO1.xml.gz)
+SIN GUIA | TV Premium | Discovery Science
+AUTO     | TV Premium | Discovery Theater -> DISCOVERY.HD.THEATER.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Discovery Turbo -> Discovery.Turbo.co (epg_ripper_CO1.xml.gz)
+SIN GUIA | TV Premium | Discovery World
+SIN GUIA | TV Premium | Distrito Comedia
+AUTO     | TV Premium | El Gourmet -> El.Gourmet.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Europa Europa -> EUROPA.EUROPA.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | FX -> FX.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Film&Arts -> FILM.&.ARTS.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Food Network -> Food.Network.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Golden -> GOLDEN.HD.co (epg_ripper_CO1.xml.gz)
+SIN GUIA | TV Premium | Golden Edge
+AUTO     | TV Premium | HBO Family -> HBO.Family.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | HBO -> HBO.co (epg_ripper_CO1.xml.gz)
+SIN GUIA | TV Premium | HBO Mundi
+AUTO     | TV Premium | HBO Pop -> HBO.POP.co (epg_ripper_CO1.xml.gz)
+SIN GUIA | TV Premium | HBO Plus
+SIN GUIA | TV Premium | HBO Signature
+AUTO     | TV Premium | HBO Xtreme -> HBO.XTREME.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | HGTV -> HGTV.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | History 2 -> History.2.co (epg_ripper_CO1.xml.gz)
+SIN GUIA | TV Premium | History
+SIN GUIA | TV Premium | ID
+SIN GUIA | TV Premium | Las Estrellas
 AUTO     | TV Premium | Love Nature -> Love.Nature.co (epg_ripper_CO1.xml.gz)
-OK       | TV Premium | Nat Geo -> I503.88533.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Pasiones -> I537.71621.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Sony -> I141.70312.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Space -> I582.66349.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Star Channel -> I584.81785.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Studio Universal -> I678.90605.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | TCM -> I681.19246.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | TLC -> I697.107373.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | TNT -> I700.80807.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | TNT Novelas -> I1002.140027.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | TNT Series -> I706.106709.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Telemundo -> I690.102862.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Tlnovelas -> I699.37232.schedulesdirect.org (Latino_guide.xml.gz)
+AUTO     | TV Premium | Nat Geo -> NAT.GEO.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Pasiones -> PASIONES.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Sony -> Sony.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Space -> Space.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Star Channel -> STAR.CHANNEL.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Studio Universal -> Studio.Universal.co (epg_ripper_CO1.xml.gz)
+SIN GUIA | TV Premium | TCM
+AUTO     | TV Premium | TLC -> TLC.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | TNT -> TNT.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | TNT Novelas -> TNT.Novelas.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | TNT Series -> TNT.Series.co (epg_ripper_CO1.xml.gz)
+AUTO     | TV Premium | Telemundo -> Telemundo.co (epg_ripper_CO1.xml.gz)
+SIN GUIA | TV Premium | Tlnovelas
 SIN GUIA | TV Premium | Universal Channel
-OK       | TV Premium | USA Network -> I756.56727.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Warner TV -> I768.16213.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Multipremier -> I492.18169.schedulesdirect.org (Latino_guide.xml.gz)
-OK       | TV Premium | Sony Movies -> I1000.123692.schedulesdirect.org (Latino_guide.xml.gz)
+SIN GUIA | TV Premium | USA Network
+AUTO     | TV Premium | Warner TV -> Warner.Channel.co (epg_ripper_CO1.xml.gz)
+SIN GUIA | TV Premium | Multipremier
+SIN GUIA | TV Premium | Sony Movies
