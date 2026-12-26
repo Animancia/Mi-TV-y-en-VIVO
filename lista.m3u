@@ -3,9 +3,7 @@
 http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-204e17704e" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",🏈 ESPN 2 HD · Fútbol Americano NFL (hasta 19:45)
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-74b3454db2" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",🏒 ESPN 4 HD · Copa Mundial de Hockey Femenino FIH 2026 (hasta 18:00)
-http://181.224.255.210:8001/play/a0og/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-ced261a646" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",🏒 Sáb 26/12 18:00 · ESPN 4 HD · 2026 Women's FIH Hockey World Cup
+#EXTINF:-1 tvg-id="evt-ced261a646" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",🏒 ESPN 4 HD · 2026 Women's FIH Hockey World Cup (hasta 20:00)
 http://181.224.255.210:8001/play/a0og/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-6fb07e9ddd" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 19:00 · ESPN 5 HD · Fútbol Premier League
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
