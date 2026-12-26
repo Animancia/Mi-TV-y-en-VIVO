@@ -9,8 +9,6 @@ http://190.61.42.218:9000/play/a05t/index.m3u8
 http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-fedde145d2" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Copa Mundial de la FIFA 2026 (hasta 10:00)
 http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="evt-9de7c536ec" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",🎾 ESPN 4 HD · Tenis ATP (hasta 09:00)
-http://181.224.255.210:8001/play/a0og/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-65580d5410" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 09:50 · ESPN HD · Everton vs. Sunderland
 http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="evt-0e46de141d" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 09:50 · ESPN 5 HD · Fútbol EFL Championship
