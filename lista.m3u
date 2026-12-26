@@ -1,7 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="evt-37bc877946" tvg-name="Cinemax" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cinemax-lam.png" group-title="LIVE NOW",🎾 Cinemax · 7 días en el infierno (hasta 06:21) (por confirmar)
-http://181.224.255.210:8001/play/a0mk/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-cbdcfe5fbe" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",🎾 Sáb 26/12 06:00 · ESPN 7 HD · Premier Padel
+#EXTINF:-1 tvg-id="evt-cbdcfe5fbe" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="LIVE NOW",🎾 ESPN 7 HD · Premier Padel (hasta 07:00)
 http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-9919f646c6" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 07:20 · ESPN HD · Aston Villa vs. Leeds Utd.
 http://190.61.42.218:9000/play/a05t/index.m3u8
@@ -29,6 +27,8 @@ http://181.78.21.171:8000/play/a05q/index.m3u8
 http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="evt-42d9ea8cfb" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 26/12 13:00 · Win Sports+ · Fútbol Brasileirao
 http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-3dc870e184" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",🎾 Sáb 26/12 14:00 · ESPN 4 HD · Países Bajos vs. Argentina
+http://181.224.255.210:8001/play/a0og/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-28bb3c5480" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 27/12 00:00 · Win Sports · Junior FC vs. América de Cali
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-2c6d0ac616" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Dom 27/12 00:15 · ESPN 2 HD · Fútbol Premier League
