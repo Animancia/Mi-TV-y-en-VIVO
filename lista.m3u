@@ -1,13 +1,9 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
 #EXTINF:-1 tvg-id="evt-0e46de141d" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · Fútbol EFL Championship (hasta 12:00)
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-eda6d164da" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="LIVE NOW",⚽ ESPN 7 HD · Nations Championship 2026 (hasta 10:00)
-http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-65580d5410" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="LIVE NOW",⚽ ESPN HD · Everton vs. Sunderland (hasta 11:55)
 http://190.61.42.218:9000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="evt-fedde145d2" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Copa Mundial de la FIFA 2026 (hasta 10:00)
-http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="evt-8f954e748c" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="COMING SOON",⚽ Sáb 26/12 10:00 · TNT · Fútbol Premier League
+#EXTINF:-1 tvg-id="evt-8f954e748c" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="LIVE NOW",⚽ TNT · Fútbol Premier League (hasta 12:00)
 http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-ac2412c68f" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏉 Sáb 26/12 12:00 · ESPN 3 HD · Francia vs. Sudáfrica
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
@@ -35,6 +31,8 @@ http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-503c4b4eb9" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",🏈 Sáb 26/12 19:45 · ESPN 2 HD · Fútbol Americano NFL
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-2a79da81e5" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Sáb 26/12 20:00 · ESPN 3 HD · Sánchez / Ustero vs. Josemaria / Gonzalez
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-28bb3c5480" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 27/12 00:00 · Win Sports · Junior FC vs. América de Cali
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-2c6d0ac616" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Dom 27/12 00:15 · ESPN 2 HD · Fútbol Premier League
