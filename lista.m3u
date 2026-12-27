@@ -1,12 +1,10 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="evt-b6d6ebbbcf" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="LIVE NOW",⚽ ESPN HD · Coventry City vs. Chelsea (hasta 10:55)
-http://190.61.42.218:9000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="evt-e46e8c627e" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",⚽ ESPN 3 HD · Al Nassr (Ksa) vs. Al Wasl FC (UAE) (hasta 13:00)
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-ee7b1731a2" tvg-name="DSports Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/dsports-plus-lam.png" group-title="LIVE NOW",🎾 DSports Plus · Copa Davis - Final 8 (hasta 16:30)
 http://201.240.104.137:8000/play/dtvmas/index.m3u8
 #EXTINF:-1 tvg-id="evt-638b31c745" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",🏉 ESPN 2 HD · Rugby Top 14 de Francia (hasta 12:00)
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-e46e8c627e" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Dom 27/12 10:50 · ESPN 3 HD · Al Nassr (Ksa) vs. Al Wasl FC (UAE)
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-b31efb6c12" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 27/12 11:20 · ESPN HD · Manchester Utd. vs. Nottingham Forest
 http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="evt-4b5117a11e" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="COMING SOON",⚽ Dom 27/12 11:30 · TNT · English Premier League
@@ -33,6 +31,8 @@ http://181.119.215.61:8000/play/a07o/index.m3u8
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-04c0f27172" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",⚽ Dom 27/12 16:00 · ESPN 7 HD · Fútbol Champions League de la AFC
 http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-613ebbe0d5" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Dom 27/12 16:30 · Win Sports+ · Fútbol Brasileirao
+http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-d910cca17b" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🚴 Lun 28/12 02:00 · ESPN 3 HD · Gran Premio de Tailandia, Circuito Internacional de Chang
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-35d5a4927e" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🏈 Lun 28/12 02:00 · ESPN 5 HD · Fútbol Americano NFL
