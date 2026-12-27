@@ -1,13 +1,9 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
 #EXTINF:-1 tvg-id="evt-b6d6ebbbcf" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="LIVE NOW",⚽ ESPN HD · Coventry City vs. Chelsea (hasta 10:55)
 http://190.61.42.218:9000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="evt-6c43002571" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Copa Mundial de la FIFA 2026 (hasta 10:00)
-http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-ee7b1731a2" tvg-name="DSports Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/dsports-plus-lam.png" group-title="LIVE NOW",🎾 DSports Plus · Copa Davis - Final 8 (hasta 16:30)
 http://201.240.104.137:8000/play/dtvmas/index.m3u8
-#EXTINF:-1 tvg-id="evt-a818062eeb" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",🏉 ESPN 2 HD · Rugby Top 14 de Francia (hasta 09:55)
-http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-638b31c745" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",🏉 Dom 27/12 09:55 · ESPN 2 HD · Rugby Top 14 de Francia
+#EXTINF:-1 tvg-id="evt-638b31c745" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",🏉 ESPN 2 HD · Rugby Top 14 de Francia (hasta 12:00)
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-e46e8c627e" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Dom 27/12 10:50 · ESPN 3 HD · Al Nassr (Ksa) vs. Al Wasl FC (UAE)
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
@@ -35,6 +31,8 @@ https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 http://181.119.215.61:8000/play/a07o/index.m3u8
 #EXTINF:-1 tvg-id="evt-eb781f1231" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🏈 Dom 27/12 16:00 · ESPN 5 HD · Fútbol Americano NFL
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-04c0f27172" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" group-title="COMING SOON",⚽ Dom 27/12 16:00 · ESPN 7 HD · Fútbol Champions League de la AFC
+http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-d910cca17b" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🚴 Lun 28/12 02:00 · ESPN 3 HD · Gran Premio de Tailandia, Circuito Internacional de Chang
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-35d5a4927e" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🏈 Lun 28/12 02:00 · ESPN 5 HD · Fútbol Americano NFL
@@ -65,8 +63,12 @@ http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-6901eaaaf4" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Mar 29/12 00:00 · ESPN 3 HD · Países Bajos vs. Argentina
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-6640f83cab" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mar 29/12 00:00 · Win Sports · Atl. Nacional vs. Internacional de Bogotá
+http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-654f3234f1" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Mar 29/12 01:00 · Win Sports+ · Fútbol Colombiano Primera División
 http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-0d539ee813" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mar 29/12 03:00 · Win Sports · Deportes Tolima vs. Águilas Doradas
+http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-579c80f867" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/love-nature-es.png" group-title="COMING SOON",⛳ Mar 29/12 06:00 · Love Nature · Cazadores de serpientes en Australia: Persecución mortal
 http://181.224.255.210:8001/play/a0sr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-559e2d22c7" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Mar 29/12 08:00 · ESPN 3 HD · Países Bajos vs. Argentina
@@ -77,6 +79,8 @@ http://152.231.29.130:8000/play/a0c3/index.m3u8
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-99e2d21c02" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Mar 29/12 12:00 · ESPN 3 HD · Países Bajos vs. Argentina
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-4885b9e2ac" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mar 29/12 12:00 · Win Sports · Millonarios FC vs. Atl. Nacional
+http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-bff681490f" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Mar 29/12 12:50 · ESPN 5 HD · Fútbol EFL Championship
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-041e3b724f" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Mar 29/12 13:00 · Win Sports+ · Fútbol Brasileirao
@@ -85,12 +89,6 @@ http://152.231.29.130:8000/play/a0c3/index.m3u8
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-caf0f1de94" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Mar 29/12 14:20 · ESPN 2 HD · Fútbol Premier League
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-06cca1016f" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Mar 29/12 15:00 · ESPN HD · Everton vs. Manchester City
-http://190.61.42.218:9000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="evt-90e474d220" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mar 29/12 15:00 · ESPN 3 HD · Tapia / Coello vs. Chingotto / Galán
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-9aab073788" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Mar 29/12 15:00 · ESPN 5 HD · Fútbol EFL Championship
-http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-057d817afa" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 30/12 00:00 · Win Sports · Atl. Bucaramanga vs. Boyacá Chicó
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-7548167b45" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 30/12 03:00 · Win Sports · Águilas Doradas vs. Once Caldas
