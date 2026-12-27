@@ -1,8 +1,6 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
 #EXTINF:-1 tvg-id="evt-51aa5563dc" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",⚽ ESPN 2 HD · Fútbol Premier League (hasta 19:00)
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-613ebbe0d5" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Brasileirao (hasta 18:30)
-http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-eb781f1231" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",🏈 ESPN 5 HD · Fútbol Americano NFL (hasta 19:30)
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-96a0bae873" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Dom 27/12 19:00 · ESPN 2 HD · Fútbol Premier League
@@ -17,12 +15,16 @@ http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 http://190.61.42.218:9000/play/a04s/index.m3u8
 #EXTINF:-1 tvg-id="evt-0dbf1debe1" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Dom 27/12 22:00 · Win Sports+ · Fútbol Colombiano Primera División
 http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-1e65bd91a7" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Lun 28/12 01:00 · Win Sports+ · Fútbol Colombiano Primera División: Cúcuta Deportivo vs Deportes Tolima
+http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-d910cca17b" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🚴 Lun 28/12 02:00 · ESPN 3 HD · Gran Premio de Tailandia, Circuito Internacional de Chang
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-35d5a4927e" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",🏈 Lun 28/12 02:00 · ESPN 5 HD · Fútbol Americano NFL
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-e044eeff57" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🚴 Lun 28/12 03:00 · ESPN 3 HD · Gran Premio de Alemania, Sachsenring
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-ccbd6076c0" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Lun 28/12 03:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-c1a60e9297" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🚴 Lun 28/12 04:00 · ESPN 3 HD · Gran Premio de Aragón, Motorland Aragón
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-ffc320f99c" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🚴 Lun 28/12 05:00 · ESPN 3 HD · Gran Premio de San Marino, Misano World Circuit Marco Simoncelli
@@ -41,10 +43,6 @@ http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-b38e37c35c" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Lun 28/12 09:00 · ESPN 3 HD · Tapia / Coello vs. Lebrón / Augsburger
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-5679a4bf88" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Lun 28/12 10:00 · ESPN 3 HD · Triay / Brea vs. Sánchez / Ustero
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-5b56aa3445" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Lun 28/12 11:00 · ESPN 3 HD · Tapia / Coello vs. Tello / Arce
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-6901eaaaf4" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Mar 29/12 00:00 · ESPN 3 HD · Países Bajos vs. Argentina
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-6640f83cab" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mar 29/12 00:00 · Win Sports · Atl. Nacional vs. Internacional de Bogotá
@@ -53,6 +51,10 @@ http://181.78.21.171:8000/play/a05q/index.m3u8
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-0d539ee813" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mar 29/12 03:00 · Win Sports · Deportes Tolima vs. Águilas Doradas
 http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-e5944c425b" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Mar 29/12 03:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-7ca5b4d90b" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Mar 29/12 05:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-579c80f867" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/love-nature-es.png" group-title="COMING SOON",⛳ Mar 29/12 06:00 · Love Nature · Cazadores de serpientes en Australia: Persecución mortal
 http://181.224.255.210:8001/play/a0sr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-559e2d22c7" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Mar 29/12 08:00 · ESPN 3 HD · Países Bajos vs. Argentina
@@ -69,37 +71,33 @@ http://181.78.21.171:8000/play/a05q/index.m3u8
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-041e3b724f" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Mar 29/12 13:00 · Win Sports+ · Fútbol Brasileirao
 http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="evt-32d495156c" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mar 29/12 14:00 · ESPN 3 HD · Josemaria / Gonzalez vs. Sánchez / Ustero
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-caf0f1de94" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Mar 29/12 14:20 · ESPN 2 HD · Fútbol Premier League
-http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-057d817afa" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 30/12 00:00 · Win Sports · Atl. Bucaramanga vs. Boyacá Chicó
 http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-791252e9cf" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Mié 30/12 01:00 · ESPN 2 HD · Fútbol Argentino Primera División
+http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-33ea33d6d0" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Mié 30/12 01:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-9b93a78d23" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",🎾 Mié 30/12 02:00 · ESPN 4 HD · Premier Padel Tennis
+http://181.224.255.210:8001/play/a0og/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-7548167b45" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 30/12 03:00 · Win Sports · Águilas Doradas vs. Once Caldas
 http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-497605c17e" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Mié 30/12 03:00 · Win Sports+ · Fútbol Colombiano Primera División: Internacional de Bogotá vs Junior
+http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-3b698fad59" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",🎾 Mié 30/12 04:00 · ESPN 4 HD · Premier Padel Tennis
+http://181.224.255.210:8001/play/a0og/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-7d20697904" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",🎾 Mié 30/12 05:00 · ESPN 4 HD · Premier Padel Tennis
+http://181.224.255.210:8001/play/a0og/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-0436e61d20" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Mié 30/12 05:00 · Win Sports+ · Fútbol Colombiano Primera División
+http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-c559736ae9" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/love-nature-es.png" group-title="COMING SOON",⛳ Mié 30/12 06:00 · Love Nature · Cazadores de serpientes en Australia: Persecución mortal
+http://181.224.255.210:8001/play/a0sr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-365dc0b0d1" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏉 Mié 30/12 11:54 · ESPN 3 HD · Francia vs. Sudáfrica
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-f5a7b03c38" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 30/12 12:00 · Win Sports · Ind. Medellín vs. Atl. Nacional
 http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-b67a911b1a" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Mié 30/12 13:00 · Win Sports+ · Fútbol Brasileirao
+http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-88279c2abd" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mié 30/12 14:20 · ESPN 3 HD · Fulham vs. Arsenal
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-2e76f60ee3" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Mié 30/12 15:00 · ESPN HD · Aston Villa vs. Liverpool
-http://190.61.42.218:9000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="evt-4a73db53df" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="COMING SOON",⚽ Mié 30/12 15:15 · TNT · Fútbol Premier League
-http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-1b1021a6e0" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 30/12 19:00 · Win Sports · Portugal vs. Uzbekistán
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-aaf7607571" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mié 30/12 20:00 · ESPN 3 HD · Josemaria / Gonzalez vs. Sánchez / Ustero
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-4710c97405" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",⛳ Mié 30/12 20:30 · Claro Sports · El golf es Claro
-https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
-#EXTINF:-1 tvg-id="evt-428fe16bca" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mié 30/12 21:00 · ESPN 3 HD · Tapia / Coello vs. Chingotto / Galán
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-de795444d6" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mié 30/12 22:00 · ESPN 3 HD · Fernández / Calvo vs. Triay / Brea
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-2a10fc53b5" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 30/12 22:00 · Win Sports · España vs. Bélgica
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-dee05d7a8f" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mié 30/12 23:00 · ESPN 3 HD · Tapia / Coello vs. Chingotto / Galán
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-3b47d1b1f9" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Jue 31/12 00:00 · ESPN 3 HD · Sánchez / Ustero vs. Fernández / Calvo
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
