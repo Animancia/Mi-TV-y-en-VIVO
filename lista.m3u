@@ -1,10 +1,6 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="evt-eb008011b6" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Colombiano Primera División (hasta 07:00)
-http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-ac5968c375" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",🏉 ESPN 4 HD · Rugby Campeonato Mundial Sub-20 (hasta 08:00)
 http://181.224.255.210:8001/play/a0og/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-d89f68666c" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/love-nature-es.png" group-title="LIVE NOW",🥊 Love Nature · Campamento de cachorros (hasta 07:20)
-http://181.224.255.210:8001/play/a0sr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-a818062eeb" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",🏉 Dom 27/12 07:50 · ESPN 2 HD · Rugby Top 14 de Francia
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-8cbee9feba" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🎾 Dom 27/12 07:51 · ESPN 3 HD · Daniil Medvedev (Rus) vs. Jannik Sinner (Ita)
