@@ -3,7 +3,7 @@
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="evt-22d82e20ce" tvg-name="Claro Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-1-lam.png" group-title="LIVE NOW",⚽ Claro Sports 1 HD · Live: Fútbol Portugués Primeira Liga (hasta 17:40)
 http://181.119.215.61:8000/play/a07o/index.m3u8
-#EXTINF:-1 tvg-id="evt-33f334f6c2" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Lun 28/12 16:30 · Win Sports+ · Futsal Liga de Colombia
+#EXTINF:-1 tvg-id="evt-33f334f6c2" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Futsal Liga de Colombia (hasta 18:30)
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-646245f6a6" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Lun 28/12 18:00 · Win Sports · Noruega vs. Senegal
 http://181.78.21.171:8000/play/a05q/index.m3u8
