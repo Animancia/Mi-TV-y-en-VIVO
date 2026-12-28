@@ -1,12 +1,10 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="evt-96a0bae873" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",⚽ ESPN 2 HD · Fútbol Premier League (hasta 20:00)
-http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-9de0ab4e50" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · English Premier League (hasta 22:00)
+http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-1769966ef6" tvg-name="Fox Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fox-sports-hd-lam.png" group-title="LIVE NOW",⚽ Fox Sports · Fútbol Rápido MASL (hasta 22:00)
 http://138.59.227.20:8000/play/a085/index.m3u8
-#EXTINF:-1 tvg-id="evt-abcd71cd3c" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",🏈 Dom 27/12 20:00 · ESPN 2 HD · Fútbol Americano NFL
+#EXTINF:-1 tvg-id="evt-abcd71cd3c" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",🏈 ESPN 2 HD · Fútbol Americano NFL (hasta 23:30)
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-9de0ab4e50" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Dom 27/12 20:00 · ESPN 5 HD · English Premier League
-http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-aaae4bd82c" tvg-name="Señal Colombia" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="COMING SOON",⚾ Dom 27/12 21:00 · Señal Colombia · Vaqueros vs. Caimanes
 http://190.61.42.218:9000/play/a04s/index.m3u8
 #EXTINF:-1 tvg-id="evt-0dbf1debe1" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Dom 27/12 22:00 · Win Sports+ · Fútbol Colombiano Primera División
