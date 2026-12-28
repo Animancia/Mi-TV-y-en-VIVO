@@ -1,4 +1,4 @@
-Reporte de guías (2026-12-28 23:10 UTC)
+Reporte de guías (2026-12-28 23:46 UTC)
 
 OK       | Colombia | Caracol TV -> CaracolTV.co (guia_colombia.xml)
 OK       | Colombia | Canal RCN -> CanalRCN.co (guia_colombia.xml)
@@ -26,14 +26,14 @@ AUTO     | Deportes | ESPN 5 HD -> ESPN.5.co (epg_ripper_CO1.xml.gz)
 OK       | Deportes | ESPN 6 HD -> I299.79923.schedulesdirect.org (Latino_guide.xml.gz)
 AUTO     | Deportes | ESPN 7 HD -> ESPN.7.HD.co (epg_ripper_CO1.xml.gz)
 SIN GUIA | Deportes | ESPN Premium HD
-AUTO     | Deportes | DirecTV Sports HD -> DIRECTV.SPORTS(DTS7).co (epg_ripper_CO1.xml.gz)
+AUTO     | Deportes | DirecTV Sports HD -> Dsports.(CO).co (epg_ripper_CO1.xml.gz)
 SIN GUIA | Deportes | Via X Esports
-AUTO     | Deportes | DSports -> DIRECTV.SPORTS(DTS7).co (epg_ripper_CO1.xml.gz)
+AUTO     | Deportes | DSports -> Dsports.(CO).co (epg_ripper_CO1.xml.gz)
 AUTO     | Deportes | DSports Plus -> DSPORTS.+(DTS+).co (epg_ripper_CO1.xml.gz)
 AUTO     | Deportes | Win Sports+ -> Win.Sports+.co (epg_ripper_CO1.xml.gz)
 SIN GUIA | Deportes | TNT Sports
 OK       | Deportes | Golf Channel -> I382.14899.schedulesdirect.org (Latino_guide.xml.gz)
-AUTO     | Deportes | DSports 2 -> DSPORTS.2.(DTS2).co (epg_ripper_CO1.xml.gz)
+AUTO     | Deportes | DSports 2 -> Dsports.2.(CO).co (epg_ripper_CO1.xml.gz)
 OK       | Deportes | Fox Sports -> I338.61704.schedulesdirect.org (Latino_guide.xml.gz)
 SIN GUIA | Deportes | beIN Sports Xtra en Español
 OK       | Deportes | Claro Sports -> I181.72291.schedulesdirect.org (Latino_guide.xml.gz)
@@ -61,7 +61,7 @@ SIN GUIA | Deportes | Tigo Sports HD
 SIN GUIA | Deportes | TNT Sports Premium
 AUTO     | Deportes | TUDN USA -> I717.38683.schedulesdirect.org (Latino_guide.xml.gz)
 SIN GUIA | Deportes | TyC Sports Internacional
-AUTO     | Deportes | DSports (alterno) -> DIRECTV.SPORTS(DTS7).co (epg_ripper_CO1.xml.gz)
+AUTO     | Deportes | DSports (alterno) -> Dsports.(CO).co (epg_ripper_CO1.xml.gz)
 OK       | Deportes | NBA TV -> I506.84532.schedulesdirect.org (Latino_guide.xml.gz)
 OK       | Deportes | NBA TV (alterno) -> I506.84532.schedulesdirect.org (Latino_guide.xml.gz)
 SIN GUIA | Deportes | ESPN (respaldo)
