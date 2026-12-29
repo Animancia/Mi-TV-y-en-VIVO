@@ -5,7 +5,7 @@ https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 http://181.119.215.61:8000/play/a07o/index.m3u8
 #EXTINF:-1 tvg-id="evt-caf0f1de94" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="LIVE NOW",⚽ ESPN 2 HD · Fútbol Premier League (hasta 16:30)
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-90e474d220" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",⚽ ESPN 3 HD · Tapia / Coello vs. Chingotto / Galán (hasta 16:00)
+#EXTINF:-1 tvg-id="evt-80a6d67136" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",⚽ ESPN 3 HD · Fernández / Calvo vs. Triay / Brea (hasta 17:00)
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-9aab073788" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · Fútbol EFL Championship (hasta 17:15)
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
@@ -13,8 +13,6 @@ http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="evt-bb5fb95f1c" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="LIVE NOW",⚽ TNT · Fútbol Premier League (hasta 17:15)
 http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-80a6d67136" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mar 29/12 16:00 · ESPN 3 HD · Fernández / Calvo vs. Triay / Brea
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-f86b9e5a5e" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mar 29/12 17:00 · ESPN 3 HD · Tapia / Coello vs. Chingotto / Galán
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-08afac2d79" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mar 29/12 18:00 · ESPN 3 HD · Sánchez / Ustero vs. Fernández / Calvo
