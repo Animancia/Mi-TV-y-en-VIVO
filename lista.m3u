@@ -1,9 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="evt-0d539ee813" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="LIVE NOW",⚽ Win Sports · Deportes Tolima vs. Águilas Doradas (hasta 05:00)
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-e5944c425b" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Colombiano Primera División (hasta 05:00)
-http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="evt-7ca5b4d90b" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Mar 29/12 05:00 · Win Sports+ · Fútbol Colombiano Primera División
+#EXTINF:-1 tvg-id="evt-7ca5b4d90b" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Colombiano Primera División (hasta 07:00)
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-579c80f867" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/love-nature-es.png" group-title="COMING SOON",⛳ Mar 29/12 06:00 · Love Nature · Cazadores de serpientes en Australia: Persecución mortal
 http://181.224.255.210:8001/play/a0sr/index.m3u8?hls
@@ -31,6 +27,8 @@ http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-06cca1016f" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Mar 29/12 15:00 · ESPN HD · Everton vs. Manchester City
 http://190.61.42.218:9000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="evt-90e474d220" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mar 29/12 15:00 · ESPN 3 HD · Tapia / Coello vs. Chingotto / Galán
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-057d817afa" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 30/12 00:00 · Win Sports · Atl. Bucaramanga vs. Boyacá Chicó
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-791252e9cf" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Mié 30/12 01:00 · ESPN 2 HD · Fútbol Argentino Primera División
