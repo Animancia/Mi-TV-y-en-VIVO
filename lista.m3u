@@ -1,8 +1,6 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="evt-2e76f60ee3" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="LIVE NOW",⚽ ESPN HD · Aston Villa vs. Liverpool (hasta 17:10)
-http://190.61.42.218:9000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="evt-4a73db53df" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="LIVE NOW",⚽ TNT · Fútbol Premier League (hasta 17:15)
-http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
+#EXTINF:-1 tvg-id="" tvg-name="Sin eventos" tvg-logo="" group-title="LIVE NOW",Sin eventos en vivo ahora
+https://invalid.invalid/sin-eventos-en-vivo
 #EXTINF:-1 tvg-id="evt-1b1021a6e0" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 30/12 19:00 · Win Sports · Portugal vs. Uzbekistán
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-fbeaa72928" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Mié 30/12 19:00 · ESPN 5 HD · Fútbol Premier League
