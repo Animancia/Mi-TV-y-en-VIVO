@@ -1,10 +1,6 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="evt-f5a7b03c38" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="LIVE NOW",⚽ Win Sports · Ind. Medellín vs. Atl. Nacional (hasta 14:00)
-http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-b67a911b1a" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Brasileirao (hasta 15:00)
 http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="evt-365dc0b0d1" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",🏉 ESPN 3 HD · Francia vs. Sudáfrica (hasta 13:50)
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-88279c2abd" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mié 30/12 14:20 · ESPN 3 HD · Fulham vs. Arsenal
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-0ad7c51c3a" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Mié 30/12 14:20 · ESPN 2 HD (+1 canal) · Fútbol Premier League
