@@ -3,7 +3,7 @@
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-497605c17e" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Colombiano Primera División: Internacional de Bogotá vs Junior (hasta 05:00)
 http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="evt-3b698fad59" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",🎾 Mié 30/12 04:00 · ESPN 4 HD · Premier Padel Tennis
+#EXTINF:-1 tvg-id="evt-3b698fad59" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="LIVE NOW",🎾 ESPN 4 HD · Premier Padel Tennis (hasta 05:00)
 http://181.224.255.210:8001/play/a0og/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-7d20697904" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-4-lam.png" group-title="COMING SOON",🎾 Mié 30/12 05:00 · ESPN 4 HD · Premier Padel Tennis
 http://181.224.255.210:8001/play/a0og/index.m3u8?hls
@@ -31,6 +31,8 @@ http://181.78.21.171:8000/play/a05q/index.m3u8
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-2d4cb72a43" tvg-name="Señal Colombia" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="COMING SOON",⚾ Mié 30/12 19:15 · Señal Colombia · Vaqueros vs. Leones
 http://190.61.42.218:9000/play/a04s/index.m3u8
+#EXTINF:-1 tvg-id="evt-aaf7607571" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mié 30/12 20:00 · ESPN 3 HD · Josemaria / Gonzalez vs. Sánchez / Ustero
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-3b47d1b1f9" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Jue 31/12 00:00 · ESPN 3 HD · Sánchez / Ustero vs. Fernández / Calvo
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-034db21e7a" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Jue 31/12 00:00 · Win Sports · Atl. Nacional vs. Internacional de Bogotá
