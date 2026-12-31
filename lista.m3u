@@ -51,12 +51,10 @@ http://181.78.21.171:8000/play/a05q/index.m3u8
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-a36ff6e15b" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 02/01 01:00 · Win Sports+ · Fútbol Colombiano Primera División
 http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="evt-bdc137f175" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Sáb 02/01 03:00 · Win Sports · Alianza FC vs. Atl. Bucaramanga
+#EXTINF:-1 tvg-id="evt-ab5fe1e4d5" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Sáb 02/01 03:00 · Win Sports · Lannion FC vs. Le Mans FC
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-5a58383698" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 02/01 03:00 · Win Sports+ · Fútbol Colombiano Primera División
 http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="evt-95b4ab3a01" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Sáb 02/01 05:00 · Win Sports · Dep. Pasto vs. Dep. Cali
-http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-74086a8f17" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 02/01 05:00 · Win Sports+ · Fútbol Colombiano Primera División
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-4a51d48b63" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/love-nature-es.png" group-title="COMING SOON",🥊 Sáb 02/01 06:00 · Love Nature · Perros salvajes: Manada vs. orgullo
@@ -71,10 +69,10 @@ http://152.231.29.130:8000/play/a0c3/index.m3u8
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-62a74dfcbb" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Sáb 02/01 08:50 · ESPN 2 HD · Fútbol Serie A
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-f69ae60e2a" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Sáb 02/01 09:00 · Win Sports · Stade Bordelais vs. Lorient
+http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-9cac19cd04" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏉 Dom 03/01 00:00 · ESPN 3 HD · Francia vs. Sudáfrica
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-f9ca5b1182" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 03/01 00:00 · Win Sports · Junior FC vs. Once Caldas
-http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-f073d98746" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 03/01 00:00 · Win Sports · Caldas vs. SC Braga
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-d1a5b0bdfd" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 03/01 03:00 · Win Sports · Saint-Pierre Milizac vs. París Saint-Germain
@@ -99,6 +97,8 @@ http://190.61.42.218:9000/play/a05t/index.m3u8
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-5c1bb58507" tvg-name="Fox Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fox-sports-hd-lam.png" group-title="COMING SOON",⚽ Dom 03/01 19:30 · Fox Sports · Fútbol Rápido MASL
 http://138.59.227.20:8000/play/a085/index.m3u8
+#EXTINF:-1 tvg-id="evt-c0b172f0e8" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Dom 03/01 20:00 · ESPN 3 HD · Sánchez / Ustero vs. Josemaria / Gonzalez
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-39de5ab570" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Lun 04/01 03:00 · Win Sports · Sablé Sarthe vs. Stade Rennais
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-e5e53ec3a3" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🎾 Lun 04/01 09:00 · ESPN 3 HD · Maja Chwalinska (Pol) vs. Mirra Andreeva (Rus)
