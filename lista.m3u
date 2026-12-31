@@ -89,7 +89,9 @@ http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-f9ca5b1182" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 03/01 00:00 · Win Sports · Junior FC vs. Once Caldas
 http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-4c5fe6ce57" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 03/01 03:00 · Win Sports · Llaneros vs. Millonarios FC
+#EXTINF:-1 tvg-id="evt-f073d98746" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 03/01 00:00 · Win Sports · Caldas vs. SC Braga
+http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-d1a5b0bdfd" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 03/01 03:00 · Win Sports · Saint-Pierre Milizac vs. París Saint-Germain
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-b2c48b6080" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 03/01 06:20 · ESPN HD · Inter vs. Sassuolo
 http://190.61.42.218:9000/play/a05t/index.m3u8
@@ -109,35 +111,27 @@ https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="evt-adfd55f452" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Dom 03/01 14:50 · ESPN 3 HD · Celta de Vigo vs. Dep. La Coruña
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-ef02dcc493" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 03/01 19:00 · Win Sports · Deportes Quindío vs. Boca Jrs. de Cali
-http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-5c1bb58507" tvg-name="Fox Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fox-sports-hd-lam.png" group-title="COMING SOON",⚽ Dom 03/01 19:30 · Fox Sports · Fútbol Rápido MASL
 http://138.59.227.20:8000/play/a085/index.m3u8
-#EXTINF:-1 tvg-id="evt-7213737149" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Lun 04/01 00:00 · Win Sports · América de Cali vs. Alianza FC
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-bd48534230" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Lun 04/01 03:00 · Win Sports · Cúcuta Deportivo vs. Dep. Pasto
+#EXTINF:-1 tvg-id="evt-39de5ab570" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Lun 04/01 03:00 · Win Sports · Sablé Sarthe vs. Stade Rennais
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-e5e53ec3a3" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🎾 Lun 04/01 09:00 · ESPN 3 HD · Maja Chwalinska (Pol) vs. Mirra Andreeva (Rus)
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-ac42b965ad" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Lun 04/01 09:00 · Win Sports · Castanet vs. Marsella
-http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-0e88e1bf1b" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🎾 Lun 04/01 11:00 · ESPN 3 HD · K. Muchova (Cze) vs. L. Noskova (Cze)
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-bb66b1b244" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Lun 04/01 12:00 · Win Sports · Alianza FC vs. Atl. Nacional
+#EXTINF:-1 tvg-id="evt-a4925017da" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Lun 04/01 12:00 · Win Sports · Castanet vs. Marsella
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-c60cd2bb2b" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Lun 04/01 14:50 · ESPN HD · Betis vs. Dep. Alavés
 http://190.61.42.218:9000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="evt-0d4625755b" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Lun 04/01 19:00 · Win Sports · Atl. Nacional vs. Dep. Pereira
-http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-55782652e4" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",🏈 Lun 04/01 19:00 · Claro Sports · Playbook
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="evt-8d1f517ebd" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Lun 04/01 19:30 · ESPN 3 HD · Chicago Blackhawks vs. Montreal Canadiens
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-de5abba72b" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mar 05/01 00:00 · Win Sports · Internacional de Bogotá vs. Atl. Nacional
+#EXTINF:-1 tvg-id="evt-0a689852f6" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mar 05/01 00:00 · Win Sports · SC Farense vs. Benfica
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-53fb7fe320" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🚴 Mar 05/01 02:00 · ESPN 3 HD · Gran Premio de Alemania, Sachsenring
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-176c62d020" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mar 05/01 03:00 · Win Sports · Jaguares FC vs. Fortaleza CEIF
+#EXTINF:-1 tvg-id="evt-4961ebdfaf" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mar 05/01 03:00 · Win Sports · Lyon vs. AS. Nancy
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-9c15e55584" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🚴 Mar 05/01 04:00 · ESPN 3 HD · Gran Premio de Aragón, Motorland Aragón
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
@@ -153,7 +147,7 @@ http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-e92312ecba" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mar 05/01 10:52 · ESPN 3 HD · Tapia / Coello vs. Tello / Arce
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-317ed536b7" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mar 05/01 12:00 · Win Sports · Junior FC vs. Jaguares FC
+#EXTINF:-1 tvg-id="evt-4c875a1f3a" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mar 05/01 12:00 · Win Sports · Saint-Pierre Milizac vs. París Saint-Germain
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-2b2587221a" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Mar 05/01 12:20 · ESPN HD · Venezia vs. Roma
 http://190.61.42.218:9000/play/a05t/index.m3u8
@@ -163,9 +157,9 @@ http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-3ed372636e" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Mié 06/01 00:00 · ESPN 3 HD · Países Bajos vs. Argentina
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-4502251e8d" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 06/01 00:00 · Win Sports · Atl. Bucaramanga vs. Ind. Medellín
+#EXTINF:-1 tvg-id="evt-343f0dbe87" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 06/01 00:00 · Win Sports · Santa Clara vs. Sporting CP
 http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-e0a934791a" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 06/01 03:00 · Win Sports · Fortaleza CEIF vs. Junior FC
+#EXTINF:-1 tvg-id="evt-eefb278192" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 06/01 03:00 · Win Sports · Valenciennes vs. Lille
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-fb6e0d0cd1" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Mié 06/01 06:20 · ESPN HD · Juventus vs. Torino
 http://190.61.42.218:9000/play/a05t/index.m3u8
@@ -181,6 +175,12 @@ http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="evt-424e9bc68d" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Mié 06/01 11:53 · ESPN 3 HD · Países Bajos vs. Argentina
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-aa24631e12" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 06/01 12:00 · Win Sports · Atl. Nacional vs. Millonarios FC
+http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-644d6bb5f3" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mié 06/01 14:20 · ESPN 3 HD · Crystal Palace vs. Chelsea
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-e8d974a625" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Mié 06/01 14:45 · ESPN HD · CE Europa vs. Real Madrid
+http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Colombia",Caracol TV
 http://209.14.98.47:8000/play/CanalCaracol/index.m3u8?hls
 #EXTINF:-1 tvg-id="CanalRCN.co" tvg-name="Canal RCN" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Colombia",Canal RCN
