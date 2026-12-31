@@ -1,11 +1,9 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Sin eventos" tvg-logo="" group-title="LIVE NOW",Sin eventos en vivo ahora
-https://invalid.invalid/sin-eventos-en-vivo
-#EXTINF:-1 tvg-id="evt-1b1021a6e0" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 30/12 19:00 · Win Sports · Portugal vs. Uzbekistán
-http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-fbeaa72928" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Mié 30/12 19:00 · ESPN 5 HD · Fútbol Premier League
+#EXTINF:-1 tvg-id="evt-fbeaa72928" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · Fútbol Premier League (hasta 21:00)
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-2d4cb72a43" tvg-name="Señal Colombia" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="COMING SOON",⚾ Mié 30/12 19:15 · Señal Colombia · Vaqueros vs. Leones
+#EXTINF:-1 tvg-id="evt-1b1021a6e0" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="LIVE NOW",⚽ Win Sports · Portugal vs. Uzbekistán (hasta 21:00)
+http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-2d4cb72a43" tvg-name="Señal Colombia" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="LIVE NOW",⚾ Señal Colombia · Vaqueros vs. Leones (hasta 22:30)
 http://190.61.42.218:9000/play/a04s/index.m3u8
 #EXTINF:-1 tvg-id="evt-aaf7607571" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",⚽ Mié 30/12 20:00 · ESPN 3 HD · Josemaria / Gonzalez vs. Sánchez / Ustero
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
@@ -181,6 +179,10 @@ http://190.61.42.218:9000/play/a05t/index.m3u8
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-7cd952e31a" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="COMING SOON",⚽ Mar 05/01 14:30 · TNT · Fútbol Premier League
 http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-3ed372636e" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Mié 06/01 00:00 · ESPN 3 HD · Países Bajos vs. Argentina
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-4502251e8d" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Mié 06/01 00:00 · Win Sports · Atl. Bucaramanga vs. Ind. Medellín
+http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Colombia",Caracol TV
 http://209.14.98.47:8000/play/CanalCaracol/index.m3u8?hls
 #EXTINF:-1 tvg-id="CanalRCN.co" tvg-name="Canal RCN" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Colombia",Canal RCN
