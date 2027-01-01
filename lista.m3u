@@ -1,7 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Sin eventos" tvg-logo="" group-title="LIVE NOW",Sin eventos en vivo ahora
-https://invalid.invalid/sin-eventos-en-vivo
-#EXTINF:-1 tvg-id="evt-7e93f978e5" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚽ Vie 01/01 07:20 · ESPN 5 HD · Fútbol EFL Championship
+#EXTINF:-1 tvg-id="evt-7e93f978e5" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · Fútbol EFL Championship (hasta 09:30)
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-8212abafd2" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Vie 01/01 09:00 · Win Sports · Nice vs. Toulouse
 http://181.78.21.171:8000/play/a05q/index.m3u8
@@ -181,6 +179,8 @@ http://190.61.42.218:9000/play/a05t/index.m3u8
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-27646c28f6" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Jue 07/01 22:00 · Win Sports · Millonarios FC vs. Atl. Nacional
 http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-9b8d8ccaee" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Vie 08/01 00:00 · ESPN HD · Sassuolo vs. Udinese
+http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Colombia",Caracol TV
 http://209.14.98.47:8000/play/CanalCaracol/index.m3u8?hls
 #EXTINF:-1 tvg-id="CanalRCN.co" tvg-name="Canal RCN" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Colombia",Canal RCN
