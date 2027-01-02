@@ -1,12 +1,10 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Sin eventos" tvg-logo="" group-title="LIVE NOW",Sin eventos en vivo ahora
-https://invalid.invalid/sin-eventos-en-vivo
-#EXTINF:-1 tvg-id="evt-2743334ea9" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Vie 01/01 22:00 · ESPN 3 HD · Argentina vs. Australia
-http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-4b0af38122" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Vie 01/01 22:00 · Win Sports · Saint-Pierre Milizac vs. París Saint-Germain
+#EXTINF:-1 tvg-id="evt-4b0af38122" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="LIVE NOW",⚽ Win Sports · Saint-Pierre Milizac vs. París Saint-Germain (hasta 00:00)
 http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-a57a45e1fc" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Vie 01/01 22:00 · Win Sports+ · Fútbol Brasileirao
+#EXTINF:-1 tvg-id="evt-a57a45e1fc" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Brasileirao (hasta 00:00)
 http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-2743334ea9" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="LIVE NOW",🏒 ESPN 3 HD · Argentina vs. Australia (hasta 00:00)
+http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-05a396e205" tvg-name="DSports Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/dsports-plus-lam.png" group-title="COMING SOON",🎾 Vie 01/01 23:00 · DSports Plus · Copa Davis
 http://201.240.104.137:8000/play/dtvmas/index.m3u8
 #EXTINF:-1 tvg-id="evt-0b82268604" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Sáb 02/01 00:00 · ESPN 3 HD · Países Bajos vs. Argentina
