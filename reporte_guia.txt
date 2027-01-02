@@ -1,4 +1,4 @@
-Reporte de guías (2027-01-02 09:21 UTC)
+Reporte de guías (2027-01-02 10:02 UTC)
 
 OK       | Colombia | Caracol TV -> CaracolTV.co (guia_colombia.xml)
 OK       | Colombia | Canal RCN -> CanalRCN.co (guia_colombia.xml)
