@@ -1,13 +1,13 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz" url-tvg="https://raw.githubusercontent.com/Animancia/Mi-TV-y-en-VIVO/main/guia_total.xml.gz"
 #EXTINF:-1 tvg-id="evt-7cf1a1408c" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="LIVE NOW",⚽ ESPN 5 HD · English Premier League (hasta 20:00)
 http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-961844c0f9" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Vie 01/01 19:00 · Win Sports+ · Fútbol Colombiano Primera División
+#EXTINF:-1 tvg-id="evt-df24f593e2" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="LIVE NOW",⚽ Win Sports+ · Fútbol Brasileirao (hasta 21:00)
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-2743334ea9" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Vie 01/01 22:00 · ESPN 3 HD · Argentina vs. Australia
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-4b0af38122" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Vie 01/01 22:00 · Win Sports · Saint-Pierre Milizac vs. París Saint-Germain
 http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-a4a96789ec" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Vie 01/01 22:00 · Win Sports+ · Fútbol Colombiano Primera División
+#EXTINF:-1 tvg-id="evt-a57a45e1fc" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Vie 01/01 22:00 · Win Sports+ · Fútbol Brasileirao
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-05a396e205" tvg-name="DSports Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/dsports-plus-lam.png" group-title="COMING SOON",🎾 Vie 01/01 23:00 · DSports Plus · Copa Davis
 http://201.240.104.137:8000/play/dtvmas/index.m3u8
@@ -15,13 +15,11 @@ http://201.240.104.137:8000/play/dtvmas/index.m3u8
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-abd6292e00" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Sáb 02/01 01:00 · ESPN 2 HD · Soccer ESPN Mundial
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-a36ff6e15b" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 02/01 01:00 · Win Sports+ · Fútbol Colombiano Primera División
+#EXTINF:-1 tvg-id="evt-0ee673ffed" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 02/01 01:00 · Win Sports+ · Fútbol Copa de Francia
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-ab5fe1e4d5" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Sáb 02/01 03:00 · Win Sports · Lannion FC vs. Le Mans FC
 http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-5a58383698" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 02/01 03:00 · Win Sports+ · Fútbol Colombiano Primera División
-http://152.231.29.130:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="evt-74086a8f17" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 02/01 05:00 · Win Sports+ · Fútbol Colombiano Primera División
+#EXTINF:-1 tvg-id="evt-49ae86c486" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 02/01 05:00 · Win Sports+ · Fútbol Copa de Portugal
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-4a51d48b63" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/love-nature-es.png" group-title="COMING SOON",🥊 Sáb 02/01 06:00 · Love Nature · Perros salvajes: Manada vs. orgullo
 http://181.224.255.210:8001/play/a0sr/index.m3u8?hls
@@ -29,7 +27,7 @@ http://181.224.255.210:8001/play/a0sr/index.m3u8?hls
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-b4e0cbc057" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Sáb 02/01 07:20 · ESPN HD · Brighton and Hove Albion vs. Manchester Utd.
 http://190.61.42.218:9000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="evt-aeebd00aaa" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 02/01 08:00 · Win Sports+ · Fútbol Copa de Portugal
+#EXTINF:-1 tvg-id="evt-d975fbfa2d" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Sáb 02/01 08:00 · Win Sports+ · Fútbol Brasileirao
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-b2267db345" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏉 Sáb 02/01 08:20 · ESPN 3 HD · La Rochelle vs. Section Paloise
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
@@ -39,21 +37,19 @@ http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-ff45afbbd5" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Sáb 02/01 09:50 · ESPN HD · Arsenal vs. Ipswich Town
 http://190.61.42.218:9000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="evt-54259ebb1b" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-ar.png" group-title="COMING SOON",⚽ Sáb 02/01 10:00 · TNT · Fútbol Premier League
+http://181.224.255.210:8001/play/a0oa/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-9cac19cd04" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏉 Dom 03/01 00:00 · ESPN 3 HD · Francia vs. Sudáfrica
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-f073d98746" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 03/01 00:00 · Win Sports · Caldas vs. SC Braga
 http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-id="evt-8a30da5dca" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Dom 03/01 00:00 · ESPN 2 HD · Fútbol Premier League
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-0becf655dc" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Dom 03/01 01:00 · Win Sports+ · Fútbol Colombiano Primera División
-http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-d1a5b0bdfd" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 03/01 03:00 · Win Sports · Saint-Pierre Milizac vs. París Saint-Germain
 http://181.78.21.171:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-id="evt-706322a1c8" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Dom 03/01 03:00 · Win Sports+ · Fútbol Colombiano Primera División
-http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-4c7c2e748e" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="COMING SOON",⚽ Dom 03/01 04:55 · ESPN 2 HD · Fútbol LaLiga
 http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-id="evt-d95e049718" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Dom 03/01 05:00 · Win Sports+ · Fútbol Colombiano Primera División
+#EXTINF:-1 tvg-id="evt-a73b89983a" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Dom 03/01 05:00 · Win Sports+ · Fútbol Copa de Portugal
 http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-b2c48b6080" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 03/01 06:20 · ESPN HD · Inter vs. Sassuolo
 http://190.61.42.218:9000/play/a05t/index.m3u8
@@ -67,16 +63,30 @@ http://190.61.42.218:9000/play/a05t/index.m3u8
 http://181.224.255.210:8001/play/a0og/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-fbfac0ef84" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Dom 03/01 11:20 · ESPN HD · Manchester City vs. Tottenham Hotspur
 http://190.61.42.218:9000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="evt-ab8a07217f" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Dom 03/01 12:00 · Win Sports · Gil Vicente vs. SC Braga
+http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-0e00dd8ae6" tvg-name="Las Estrellas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/las-estrellas-mx.png" group-title="COMING SOON",🏈 Dom 03/01 12:00 · Las Estrellas · Más deporte
+http://181.224.255.210:8001/play/a0se/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-39de5ab570" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Lun 04/01 03:00 · Win Sports · Sablé Sarthe vs. Stade Rennais
 http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-014d7e2771" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Lun 04/01 03:00 · Win Sports+ · Fútbol Brasileirao
+http://152.231.29.130:8000/play/a0c3/index.m3u8
+#EXTINF:-1 tvg-id="evt-339ee6ce42" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Lun 04/01 08:00 · Win Sports+ · Fútbol Copa de Francia
+http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-e5e53ec3a3" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🎾 Lun 04/01 09:00 · ESPN 3 HD · Maja Chwalinska (Pol) vs. Mirra Andreeva (Rus)
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-0e88e1bf1b" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🎾 Lun 04/01 11:00 · ESPN 3 HD · K. Muchova (Cze) vs. L. Noskova (Cze)
 http://181.224.255.210:8001/play/a0ps/index.m3u8?hls
+#EXTINF:-1 tvg-id="evt-079a8fbbce" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/love-nature-es.png" group-title="COMING SOON",🥊 Lun 04/01 11:50 · Love Nature · La isla de los macacos
+http://181.224.255.210:8001/play/a0sr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-a4925017da" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="COMING SOON",⚽ Lun 04/01 12:00 · Win Sports · Castanet vs. Marsella
 http://181.78.21.171:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-id="evt-6a6d2b371f" tvg-name="Win Sports+" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="COMING SOON",⚽ Lun 04/01 13:00 · Win Sports+ · Fútbol Brasileirao
+http://152.231.29.130:8000/play/a0c3/index.m3u8
 #EXTINF:-1 tvg-id="evt-c60cd2bb2b" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="COMING SOON",⚽ Lun 04/01 14:50 · ESPN HD · Betis vs. Dep. Alavés
 http://190.61.42.218:9000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="evt-69b69a9689" tvg-name="ESPN 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-5-lam.png" group-title="COMING SOON",⚾ Lun 04/01 17:00 · ESPN 5 HD · Béisbol Colombiano Liga Profesional
+http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
 #EXTINF:-1 tvg-id="evt-55782652e4" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="COMING SOON",🏈 Lun 04/01 19:00 · Claro Sports · Playbook
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="evt-8d1f517ebd" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-3-lam.png" group-title="COMING SOON",🏒 Lun 04/01 19:30 · ESPN 3 HD · Chicago Blackhawks vs. Montreal Canadiens
